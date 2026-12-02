@@ -21,10 +21,10 @@ final class CoupleStore {
     /// Neue eingehende Stupser/Ereignisse.
     var onIncoming: ((NudgeRecord) -> Void)?
 
-    private let cacheURL: URL
-    private let defaults: UserDefaults
-    private var lastSeenIncoming: Date
-    private var pollTask: Task<Void, Never>?
+    @ObservationIgnored private let cacheURL: URL
+    @ObservationIgnored private let defaults: UserDefaults
+    @ObservationIgnored private var lastSeenIncoming: Date
+    @ObservationIgnored private var pollTask: Task<Void, Never>?
 
     init(myID: String, sync: (any CoupleSyncing)?, defaults: UserDefaults = .standard, cacheName: String = "couple.json") {
         self.myID = myID

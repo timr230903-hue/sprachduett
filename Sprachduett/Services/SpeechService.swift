@@ -89,8 +89,9 @@ final class SpeechRecognizerService {
     private var timeout: Task<Void, Never>?
 
     init(localeIdentifier: String) {
-        locale = Locale(identifier: localeIdentifier)
-        recognizer = SFSpeechRecognizer(locale: locale)
+        let loc = Locale(identifier: localeIdentifier)
+        locale = loc
+        recognizer = SFSpeechRecognizer(locale: loc)
     }
 
     /// Grundsätzlich verfügbar (ohne Berechtigungsabfrage).
