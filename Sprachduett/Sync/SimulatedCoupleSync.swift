@@ -16,7 +16,8 @@ actor SimulatedCoupleSync: CoupleSyncing {
     private var world: CoupleSnapshot
     private let worldKey = "sim.world.v1"
 
-    init(defaults: UserDefaults = .standard, chapters: [StoryChapter], reactionDelay: TimeInterval = 12) {
+    init(suiteName: String? = nil, chapters: [StoryChapter], reactionDelay: TimeInterval = 12) {
+        let defaults = suiteName.flatMap { UserDefaults(suiteName: $0) } ?? .standard
         self.defaults = defaults
         self.chapters = chapters
         self.reactionDelay = reactionDelay

@@ -24,9 +24,9 @@ actor CloudKitCoupleSync: CoupleSyncing {
         static let subscribed = "ck.subscribed"
     }
 
-    init(defaults: UserDefaults = .standard) {
+    init(suiteName: String? = nil) {
         container = CKContainer(identifier: Self.containerID)
-        self.defaults = defaults
+        defaults = suiteName.flatMap { UserDefaults(suiteName: $0) } ?? .standard
     }
 
     // MARK: Zustand

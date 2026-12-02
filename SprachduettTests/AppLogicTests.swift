@@ -114,8 +114,9 @@ struct SessionTests {
 struct SimulatedPartnerTests {
     @Test func partnerAnswersDuelsAndStory() async throws {
         let pack = try #require(ContentService.loadDefaultPack())
-        let defaults = try #require(UserDefaults(suiteName: "test-\(UUID().uuidString)"))
-        let sim = SimulatedCoupleSync(defaults: defaults, chapters: pack.chapters, reactionDelay: 0)
+        let suite = "test-\(UUID().uuidString)"
+        let defaults = try #require(UserDefaults(suiteName: suite))
+        let sim = SimulatedCoupleSync(suiteName: suite, chapters: pack.chapters, reactionDelay: 0)
         let couple = CoupleStore(myID: "me", sync: sim, defaults: defaults, cacheName: "couple-unittest-\(UUID().uuidString).json")
         await couple.refresh()
         #expect(couple.partner?.displayName == "Mali")

@@ -73,7 +73,7 @@ final class AppModel {
         simulatedPartnerEnabled = config.simulatedPartner
         let sync: (any CoupleSyncing)?
         if config.simulatedPartner {
-            sync = SimulatedCoupleSync(defaults: config.isUITest ? Self.ephemeralDefaults : .standard,
+            sync = SimulatedCoupleSync(suiteName: config.isUITest ? Self.ephemeralSuite : nil,
                                        chapters: pack.chapters, reactionDelay: config.isUITest ? 2 : 12)
         } else if config.cloudKitEnabled {
             sync = CloudKitCoupleSync()
@@ -92,10 +92,7 @@ final class AppModel {
         Self.current = self
     }
 
-    private static let ephemeralDefaults: UserDefaults = {
-        let d = UserDefaults(suiteName: "uitest-\(UUID().uuidString)") ?? .standard
-        return d
-    }()
+    private static let ephemeralSuite = "uitest-\(UUID().uuidString)"
 
     // MARK: Lebenszyklus
 
