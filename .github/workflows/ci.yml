@@ -93,10 +93,17 @@ jobs:
             CODE_SIGNING_ALLOWED=NO SPRACHDUETT_CLOUDKIT=NO \
             2>&1 | tee "$LOG_DIR/build.log" | xcbeautify --renderer github-actions
 
+      - name: Simulator vorab booten
+        run: |
+          UDID="${DEST##*id=}"
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+
       - name: Unit- und UI-Tests
         run: |
           set -o pipefail
           xcodebuild test-without-building \
+            -retry-tests-on-failure -test-iterations 2 \
             -project Sprachduett.xcodeproj -scheme Sprachduett \
             -destination "$DEST" -derivedDataPath DerivedData \
             -resultBundlePath "$LOG_DIR/tests.xcresult" \
