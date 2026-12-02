@@ -188,7 +188,6 @@ final class SpeechRecognizerService {
     /// Läuft auf dem Audio-Thread – darf nicht MainActor-isoliert sein.
     private nonisolated static func makeTap(request: SFSpeechAudioBufferRecognitionRequest,
                                             level: @escaping @Sendable (Float) -> Void) -> AVAudioNodeTapBlock {
-        nonisolated(unsafe) let request = request
         return { buffer, _ in
             request.append(buffer)
             guard let data = buffer.floatChannelData?[0] else { return }

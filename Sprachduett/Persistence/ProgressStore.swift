@@ -69,6 +69,14 @@ final class ProgressStore {
         return rec
     }
 
+    /// Nur lesen – legt nichts an (sicher während des Renderns).
+    func existingDayRecord(_ key: DayKey) -> DayRecord? {
+        let raw = key.rawValue
+        var descriptor = FetchDescriptor<DayRecord>(predicate: #Predicate { $0.dayKey == raw })
+        descriptor.fetchLimit = 1
+        return try? context.fetch(descriptor).first
+    }
+
     var allDays: [DayRecord] {
         (try? context.fetch(FetchDescriptor<DayRecord>(sortBy: [SortDescriptor(\.dayKey)]))) ?? []
     }
@@ -83,7 +91,7 @@ final class ProgressStore {
     var longestStreak: Int { _ = revision; return Streaks.longest(activeDays: activeDays) }
     var learnedToday: Bool { _ = revision; return activeDays.contains(today) }
 
-    var todaySeconds: Int { _ = revision; return dayRecord(today).seconds }
+    var todaySeconds: Int { _ = revision; return existingDayRecord(today)?.seconds ?? 0 }
     var dailyGoalProgress: Double {
         Double(todaySeconds) / Double(max(1, profile.dailyGoalMinutes * 60))
     }
