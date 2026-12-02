@@ -94,10 +94,12 @@ jobs:
             2>&1 | tee "$LOG_DIR/build.log" | xcbeautify --renderer github-actions
 
       - name: Simulator vorab booten
+        timeout-minutes: 8
+        continue-on-error: true
         run: |
           UDID="${DEST##*id=}"
           xcrun simctl boot "$UDID" || true
-          xcrun simctl bootstatus "$UDID" -b
+          timeout 420 xcrun simctl bootstatus "$UDID" -b || echo "::warning::Simulator-Boot nicht bestätigt – Tests starten trotzdem."
 
       - name: Unit- und UI-Tests
         run: |
