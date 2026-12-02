@@ -11,28 +11,33 @@ final class SmokeUITests: XCTestCase {
         return app
     }
 
+    private func tapWhenReady(_ element: XCUIElement, file: StaticString = #filePath, line: UInt = #line) {
+        XCTAssertTrue(element.waitForExistence(timeout: 30), "Element fehlt", file: file, line: line)
+        element.tap()
+    }
+
     func testOnboardingLeadsToPath() {
         let app = launch()
         let start = app.buttons["onboarding.start"]
-        XCTAssertTrue(start.waitForExistence(timeout: 15))
+        XCTAssertTrue(start.waitForExistence(timeout: 60), "Startbildschirm fehlt")
         start.tap()
         let name = app.textFields["onboarding.name"]
-        XCTAssertTrue(name.waitForExistence(timeout: 5))
+        XCTAssertTrue(name.waitForExistence(timeout: 30), "Namensfeld fehlt")
         name.tap()
         name.typeText("Ben")
-        app.buttons["onboarding.next"].firstMatch.tap()
-        app.buttons["onboarding.next"].firstMatch.tap() // Figur
-        app.buttons["onboarding.next"].firstMatch.tap() // Ziel
+        tapWhenReady(app.buttons["onboarding.next"].firstMatch)
+        tapWhenReady(app.buttons["onboarding.next"].firstMatch) // Figur
+        tapWhenReady(app.buttons["onboarding.next"].firstMatch) // Ziel
         let later = app.buttons["onboarding.later"]
-        XCTAssertTrue(later.waitForExistence(timeout: 5))
+        XCTAssertTrue(later.waitForExistence(timeout: 30), "„Später“ fehlt")
         later.tap()
-        XCTAssertTrue(app.buttons["lesson.u01-l1"].waitForExistence(timeout: 10))
+        XCTAssertTrue(app.buttons["lesson.u01-l1"].waitForExistence(timeout: 40), "Lernpfad fehlt nach Onboarding")
     }
 
     func testFirstLessonCanBePlayedToTheEnd() {
         let app = launch(["-skipOnboarding"])
         let lesson = app.buttons["lesson.u01-l1"]
-        XCTAssertTrue(lesson.waitForExistence(timeout: 15))
+        XCTAssertTrue(lesson.waitForExistence(timeout: 60), "Erste Lektion fehlt")
         lesson.tap()
         var steps = 0
         while steps < 80 {

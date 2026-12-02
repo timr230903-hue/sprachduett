@@ -8,6 +8,12 @@ on:
     paths-ignore: ["**.md"]
   pull_request:
   workflow_dispatch:
+    inputs:
+      runner:
+        description: "macOS-Runner (bei Warteschlange ein älteres Image wählen)"
+        type: choice
+        default: macos-15
+        options: [macos-15, macos-26, macos-15-intel, macos-14]
 
 concurrency:
   group: ci-${{ github.ref }}
@@ -27,7 +33,7 @@ jobs:
 
   app:
     name: Build und Tests (macOS)
-    runs-on: macos-15
+    runs-on: ${{ inputs.runner || 'macos-15' }}
     timeout-minutes: 75
     env:
       LOG_DIR: build-logs
