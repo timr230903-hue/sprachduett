@@ -26,7 +26,7 @@ struct ProgressStoreTests {
     }
 
     @Test func completingLessonAwardsXPAndStreak() throws {
-        let lesson = try #require(pack.allLessons.first)
+        let lesson = try #require(pack.pathLessons.first)
         let answers = lesson.wordIDs.map { ItemAnswer(itemID: $0, correct: true, seconds: 5) }
         let outcome = store.completeLesson(lesson, answers: answers, mistakes: 0, seconds: 200,
                                            newItemIDs: lesson.wordIDs, coupleStreak: 0, pack: pack)
@@ -40,7 +40,7 @@ struct ProgressStoreTests {
     }
 
     @Test func pathUnlocksLinearly() throws {
-        let lessons = pack.allLessons
+        let lessons = pack.pathLessons
         #expect(store.isUnlocked(lessons[0], in: pack))
         #expect(!store.isUnlocked(lessons[1], in: pack))
         _ = store.completeLesson(lessons[0], answers: [], mistakes: 0, seconds: 10, newItemIDs: [], coupleStreak: 0, pack: pack)
@@ -49,7 +49,7 @@ struct ProgressStoreTests {
     }
 
     @Test func reviewSchedulesCards() throws {
-        let lesson = try #require(pack.allLessons.first)
+        let lesson = try #require(pack.pathLessons.first)
         let id = try #require(lesson.wordIDs.first)
         store.now = { Date.now.addingTimeInterval(-2 * 86_400) }
         _ = store.completeLesson(lesson, answers: [ItemAnswer(itemID: id, correct: false, seconds: 3)], mistakes: 1,
@@ -63,7 +63,7 @@ struct ProgressStoreTests {
     }
 
     @Test func memberSnapshotReflectsProgress() throws {
-        let lesson = try #require(pack.allLessons.first)
+        let lesson = try #require(pack.pathLessons.first)
         _ = store.completeLesson(lesson, answers: [], mistakes: 0, seconds: 10, newItemIDs: [], coupleStreak: 0, pack: pack)
         let snap = store.memberSnapshot(role: .a, pack: pack)
         #expect(snap.activeDays.contains(store.today.rawValue))
@@ -77,7 +77,7 @@ struct ProgressStoreTests {
 struct SessionTests {
     @Test func wrongAnswersAreRepeatedInLessons() throws {
         let pack = try #require(ContentService.loadDefaultPack())
-        let lesson = try #require(pack.allLessons.first)
+        let lesson = try #require(pack.pathLessons.first)
         let exercises = ExerciseGenerator(pack: pack).lesson(lesson, seed: 1, speechAvailable: false)
         let vm = SessionViewModel(kind: .lesson(lesson), exercises: exercises)
         var guardCount = 0
@@ -100,7 +100,7 @@ struct SessionTests {
 
     @Test func duelHasNoFeedbackAndRecordsAnswers() throws {
         let pack = try #require(ContentService.loadDefaultPack())
-        let duelEx = ExerciseGenerator(pack: pack).duel(lessonIDs: pack.allLessons.prefix(3).map(\.id), seed: 4)
+        let duelEx = ExerciseGenerator(pack: pack).duel(lessonIDs: pack.pathLessons.prefix(3).map(\.id), seed: 4)
         let duel = DuelRecord(duelID: "d", createdBy: "me", seed: 4, packVersion: "1", lessonIDs: [], createdAt: .now)
         let vm = SessionViewModel(kind: .duel(duel), exercises: duelEx)
         for i in 0..<duelEx.count { vm.submit(correct: i % 2 == 0) }
@@ -123,7 +123,7 @@ struct SimulatedPartnerTests {
         #expect(couple.partner?.displayName == "Mali")
         #expect(couple.isPaired)
 
-        let duel = await couple.createDuel(lessonIDs: pack.allLessons.prefix(2).map(\.id), packVersion: "1")
+        let duel = await couple.createDuel(lessonIDs: pack.pathLessons.prefix(2).map(\.id), packVersion: "1")
         await couple.submit(result: DuelResultRecord(duelID: duel.duelID, memberID: "me", correct: 10, total: 10,
                                                      durationMs: 1000, answers: [], finishedAt: .now))
         try await Task.sleep(nanoseconds: 50_000_000)
@@ -150,7 +150,7 @@ struct LanguageIsolationTests {
         let th = ProgressStore(context: thContainer.mainContext, shared: shared)
         th.profile.name = "Ben"
         th.profile.avatar = "lagoon.cap"
-        let lesson = try #require(thai.allLessons.first)
+        let lesson = try #require(thai.pathLessons.first)
         _ = th.completeLesson(lesson, answers: [], mistakes: 0, seconds: 120, newItemIDs: lesson.wordIDs,
                               coupleStreak: 0, pack: thai)
         #expect(th.profile.totalXP > 0)

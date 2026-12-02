@@ -83,6 +83,8 @@ actor SimulatedCoupleSync: CoupleSyncing {
         out += world.duelResults.map { .upsert(.duelResult($0)) }
         out += world.storyTurns.map { .upsert(.storyTurn($0)) }
         out += world.nudges.map { .upsert(.nudge($0)) }
+        out += world.writings.map { .upsert(.writing($0)) }
+        out += world.feedback.map { .upsert(.feedback($0)) }
         return out
     }
 
@@ -125,6 +127,8 @@ actor SimulatedCoupleSync: CoupleSyncing {
         case .duelResult(let x): world.upsert(result: x)
         case .storyTurn(let t): world.upsert(turn: t)
         case .nudge(let n): world.upsert(nudge: n)
+        case .writing(let w): world.upsert(writing: w)
+        case .feedback(let f): world.upsert(feedback: f)
         }
     }
 
@@ -133,6 +137,20 @@ actor SimulatedCoupleSync: CoupleSyncing {
         answerDuels(now: now)
         playStory(now: now, force: false)
         replyToNudges(now: now)
+        reviewWritings(now: now)
+    }
+
+    /// Mali korrigiert meine Texte (freundlich, ohne echte Sprachkorrektur).
+    private func reviewWritings(now: Date) {
+        for w in world.writings where w.authorID != Self.partnerID && world.feedback(for: w.id) == nil {
+            guard now.timeIntervalSince(w.createdAt) > reactionDelay else { continue }
+            world.upsert(feedback: WritingFeedbackRecord(writingID: w.id, reviewerID: Self.partnerID, stars: 4,
+                                                         correctedText: w.text,
+                                                         comment: "Schön geschrieben! Achte noch auf die Satzzeichen. 💛",
+                                                         createdAt: now))
+            world.upsert(nudge: NudgeRecord(id: UUID().uuidString, fromMemberID: Self.partnerID, toMemberID: w.authorID,
+                                            kind: .cheer, message: "Mali hat deinen Text korrigiert ✅", createdAt: now))
+        }
     }
 
     /// Lernt einmal am Tag ab einer „Lieblingsstunde“, die jeden Tag etwas anders ist.

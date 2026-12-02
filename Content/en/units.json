@@ -26,6 +26,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -48,6 +49,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -70,6 +72,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -92,6 +95,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -114,12 +118,57 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann grüßen, danken und mich verabschieden.",
+      "tip": {
+        "title": "Hi, hello, how are you?",
+        "body": "„How are you?“ ist oft nur ein Gruß – antworte kurz mit „Good, thanks!“ und frag zurück: „And you?“",
+        "examples": [
+          {
+            "script": "How are you?",
+            "romanization": "How are you?",
+            "meaning": "Wie geht's?"
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Am Morgen",
+        "setting": "Ihr trefft euch beim Frühstück.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "Good morning!",
+            "romanization": "Good morning!",
+            "meaning": "Guten Morgen!"
+          },
+          {
+            "role": "B",
+            "script": "Good morning! How are you?",
+            "romanization": "Good morning! How are you?",
+            "meaning": "Guten Morgen! Wie geht's?"
+          },
+          {
+            "role": "A",
+            "script": "Good, thanks. And you?",
+            "romanization": "Good, thanks. And you?",
+            "meaning": "Gut, danke. Und dir?"
+          },
+          {
+            "role": "B",
+            "script": "Good too!",
+            "romanization": "Good too!",
+            "meaning": "Auch gut!"
+          }
+        ]
+      }
     },
     {
       "id": "en-u02",
@@ -147,6 +196,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -169,6 +219,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -191,6 +242,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -213,6 +265,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -235,12 +288,57 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann mich vorstellen und sagen, woher ich komme.",
+      "tip": {
+        "title": "I am – to be",
+        "body": "Das Verb „to be“: I am, you are, he/she is, we/they are. Kurzformen: I'm, you're, she's.",
+        "examples": [
+          {
+            "script": "I'm from Germany.",
+            "romanization": "I'm from Germany.",
+            "meaning": "Ich komme aus Deutschland."
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Kennenlernen",
+        "setting": "Auf einer Party.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "Hi! What's your name?",
+            "romanization": "Hi! What's your name?",
+            "meaning": "Hallo! Wie heißt du?"
+          },
+          {
+            "role": "B",
+            "script": "I'm Mia. And you?",
+            "romanization": "I'm Mia. And you?",
+            "meaning": "Ich heiße Mia. Und du?"
+          },
+          {
+            "role": "A",
+            "script": "I'm Ben. Where are you from?",
+            "romanization": "I'm Ben. Where are you from?",
+            "meaning": "Ich bin Ben. Woher kommst du?"
+          },
+          {
+            "role": "B",
+            "script": "From Germany.",
+            "romanization": "From Germany.",
+            "meaning": "Aus Deutschland."
+          }
+        ]
+      }
     },
     {
       "id": "en-u03",
@@ -267,6 +365,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -289,6 +388,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -311,6 +411,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -333,6 +434,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -355,12 +457,27 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann zählen und nach Preisen fragen.",
+      "tip": {
+        "title": "How much, how many",
+        "body": "„How much“ für Unzählbares und Preise, „how many“ für Zählbares: How many people? How much is it?",
+        "examples": [
+          {
+            "script": "How much is this?",
+            "romanization": "How much is this?",
+            "meaning": "Was kostet das?"
+          }
+        ]
+      },
+      "dialogue": null
     },
     {
       "id": "en-u04",
@@ -388,6 +505,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -411,6 +529,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -433,6 +552,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -455,6 +575,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -477,12 +598,57 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann im Café und Restaurant bestellen.",
+      "tip": {
+        "title": "Höflich bestellen",
+        "body": "„I'd like …“ oder „Can I have …, please?“ klingt freundlicher als „I want“.",
+        "examples": [
+          {
+            "script": "I'd like a coffee, please.",
+            "romanization": "I'd like a coffee, please.",
+            "meaning": "Ich hätte gern einen Kaffee."
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Im Café",
+        "setting": "Ihr bestellt etwas zu trinken.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "What would you like?",
+            "romanization": "What would you like?",
+            "meaning": "Was möchtest du?"
+          },
+          {
+            "role": "B",
+            "script": "A tea, please.",
+            "romanization": "A tea, please.",
+            "meaning": "Einen Tee, bitte."
+          },
+          {
+            "role": "A",
+            "script": "With milk?",
+            "romanization": "With milk?",
+            "meaning": "Mit Milch?"
+          },
+          {
+            "role": "B",
+            "script": "No, thanks.",
+            "romanization": "No, thanks.",
+            "meaning": "Nein, danke."
+          }
+        ]
+      }
     },
     {
       "id": "en-u05",
@@ -509,6 +675,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -531,6 +698,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -553,6 +721,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -574,6 +743,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -595,12 +765,27 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann über meine Familie sprechen.",
+      "tip": {
+        "title": "Besitz mit 's",
+        "body": "Besitz mit 's: my mother's car (das Auto meiner Mutter). Possessivbegleiter: my, your, his, her, our, their.",
+        "examples": [
+          {
+            "script": "my sister's name",
+            "romanization": "my sister's name",
+            "meaning": "der Name meiner Schwester"
+          }
+        ]
+      },
+      "dialogue": null
     },
     {
       "id": "en-u06",
@@ -627,6 +812,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -649,6 +835,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -671,6 +858,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -692,6 +880,7 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -713,12 +902,27 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann sagen, wie ich mich fühle.",
+      "tip": {
+        "title": "I'm tired vs. I'm tiring",
+        "body": "Gefühle beschreibt man mit -ed (I'm bored = mir ist langweilig), Dinge mit -ing (It's boring = es ist langweilig).",
+        "examples": [
+          {
+            "script": "I'm bored.",
+            "romanization": "I'm bored.",
+            "meaning": "Mir ist langweilig."
+          }
+        ]
+      },
+      "dialogue": null
     },
     {
       "id": "en-u07",
@@ -745,8 +949,11 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -767,8 +974,11 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -789,8 +999,11 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -811,8 +1024,11 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -833,12 +1049,59 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A2",
+      "goal": "Ich kann nach dem Weg fragen und Verkehrsmittel nutzen.",
+      "tip": {
+        "title": "Wo ist …? – Where is …?",
+        "body": "Wegbeschreibungen: turn left/right (abbiegen), go straight on (geradeaus), it's near/far.",
+        "examples": [
+          {
+            "script": "Where is the station?",
+            "romanization": "Where is the station?",
+            "meaning": "Wo ist der Bahnhof?"
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Verlaufen",
+        "setting": "Ihr sucht den Bahnhof.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "Excuse me, where is the station?",
+            "romanization": "Excuse me, where is the station?",
+            "meaning": "Entschuldigung, wo ist der Bahnhof?"
+          },
+          {
+            "role": "B",
+            "script": "Straight on and then left.",
+            "romanization": "Straight on and then left.",
+            "meaning": "Geradeaus und dann links."
+          },
+          {
+            "role": "A",
+            "script": "Is it far?",
+            "romanization": "Is it far?",
+            "meaning": "Ist es weit?"
+          },
+          {
+            "role": "B",
+            "script": "No, it's close.",
+            "romanization": "No, it's close.",
+            "meaning": "Nein, es ist nah."
+          }
+        ]
+      }
     },
     {
       "id": "en-u08",
@@ -866,8 +1129,11 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -888,8 +1154,11 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -910,8 +1179,11 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -932,8 +1204,11 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -954,12 +1229,29 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A2",
+      "goal": "Ich kann meinem Partner liebe Dinge sagen.",
+      "tip": {
+        "title": "Kosewörter",
+        "body": "darling, honey, sweetheart – und „I miss you“ heißt „Ich vermisse dich“ (nicht „ich verpasse dich“!).",
+        "examples": [
+          {
+            "script": "I miss you, darling.",
+            "romanization": "I miss you, darling.",
+            "meaning": "Ich vermisse dich, Schatz."
+          }
+        ]
+      },
+      "dialogue": null
     },
     {
       "id": "en-u09",
@@ -986,8 +1278,11 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1008,8 +1303,11 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1030,8 +1328,11 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1052,8 +1353,11 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1074,12 +1378,59 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A2",
+      "goal": "Ich kann einkaufen und Farben und Größen nennen.",
+      "tip": {
+        "title": "Adjektiv vor dem Nomen",
+        "body": "Im Englischen bleibt das Adjektiv immer gleich und steht vor dem Nomen: a red bag, two red bags.",
+        "examples": [
+          {
+            "script": "a red bag",
+            "romanization": "a red bag",
+            "meaning": "eine rote Tasche"
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Auf dem Markt",
+        "setting": "Eine Tasche gefällt euch.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "How much is this?",
+            "romanization": "How much is this?",
+            "meaning": "Was kostet das?"
+          },
+          {
+            "role": "B",
+            "script": "Fifty.",
+            "romanization": "Fifty.",
+            "meaning": "Fünfzig."
+          },
+          {
+            "role": "A",
+            "script": "That's too expensive!",
+            "romanization": "That's too expensive!",
+            "meaning": "Das ist zu teuer!"
+          },
+          {
+            "role": "B",
+            "script": "Okay, forty.",
+            "romanization": "Okay, forty.",
+            "meaning": "Okay, vierzig."
+          }
+        ]
+      }
     },
     {
       "id": "en-u10",
@@ -1107,8 +1458,11 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1130,8 +1484,11 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1152,8 +1509,11 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1174,8 +1534,11 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1196,12 +1559,490 @@
             "flashcard",
             "multipleChoice",
             "listenSelect",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A2",
+      "goal": "Ich kann über Zeit und meinen Alltag sprechen.",
+      "tip": {
+        "title": "Simple Present mit -s",
+        "body": "Bei he/she/it bekommt das Verb ein -s: I work, she works. Für Gewohnheiten benutzt man das Simple Present.",
+        "examples": [
+          {
+            "script": "She works every day.",
+            "romanization": "She works every day.",
+            "meaning": "Sie arbeitet jeden Tag."
+          }
+        ]
+      },
+      "dialogue": null
+    },
+    {
+      "id": "en-u11",
+      "order": 11,
+      "title": "Gestern & morgen",
+      "subtitle": "Vergangenheit und Zukunft",
+      "icon": "clock.arrow.circlepath",
+      "color": "lagoon",
+      "lessons": [
+        {
+          "id": "en-u11-l1",
+          "title": "Schon & noch nicht",
+          "minutes": 3,
+          "wordIDs": [
+            "w-en-schon",
+            "w-en-noch_nicht",
+            "w-en-werden"
+          ],
+          "sentenceIDs": [
+            "s-en-u11-01",
+            "s-en-u11-05"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "en-u11-l2",
+          "title": "Früher",
+          "minutes": 3,
+          "wordIDs": [
+            "w-en-gerade_jetzt",
+            "w-en-frueher",
+            "w-en-bald"
+          ],
+          "sentenceIDs": [
+            "s-en-u11-02",
+            "s-en-u11-06"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "en-u11-l3",
+          "title": "Bald",
+          "minutes": 3,
+          "wordIDs": [
+            "w-en-letzte_woche",
+            "w-en-naechste_woche",
+            "w-en-war"
+          ],
+          "sentenceIDs": [
+            "s-en-u11-03"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "en-u11-l4",
+          "title": "Pläne",
+          "minutes": 3,
+          "wordIDs": [
+            "w-en-gemacht",
+            "w-en-morgen_frueh",
+            "w-en-plan"
+          ],
+          "sentenceIDs": [
+            "s-en-u11-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
+            "speakRepeat"
+          ]
+        }
+      ],
+      "level": "A2",
+      "goal": "Ich kann über Vergangenes und Zukünftiges sprechen.",
+      "tip": {
+        "title": "Past und Future",
+        "body": "Vergangenheit: -ed oder unregelmäßig (go → went, eat → ate). Zukunft: will + Verb oder going to. „Already“ und „yet“ mit Present Perfect: I have already eaten.",
+        "examples": [
+          {
+            "script": "I went home.",
+            "romanization": "I went home.",
+            "meaning": "Ich ging nach Hause."
+          },
+          {
+            "script": "We will go tomorrow.",
+            "romanization": "We will go tomorrow.",
+            "meaning": "Wir gehen morgen."
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Das Wochenende",
+        "setting": "Ihr erzählt euch vom Wochenende.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "What did you do yesterday?",
+            "romanization": "What did you do yesterday?",
+            "meaning": "Was hast du gestern gemacht?"
+          },
+          {
+            "role": "B",
+            "script": "I went to the cinema.",
+            "romanization": "I went to the cinema.",
+            "meaning": "Ich war im Kino."
+          },
+          {
+            "role": "A",
+            "script": "And what will you do tomorrow?",
+            "romanization": "And what will you do tomorrow?",
+            "meaning": "Und was machst du morgen?"
+          },
+          {
+            "role": "B",
+            "script": "Tomorrow I'll study with you!",
+            "romanization": "Tomorrow I'll study with you!",
+            "meaning": "Morgen lerne ich mit dir!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-u12",
+      "order": 12,
+      "title": "Vergleichen & planen",
+      "subtitle": "Besser, mehr, müssen, möchten",
+      "icon": "chart.bar.fill",
+      "color": "orchid",
+      "lessons": [
+        {
+          "id": "en-u12-l1",
+          "title": "Besser & mehr",
+          "minutes": 3,
+          "wordIDs": [
+            "w-en-besser",
+            "w-en-mehr",
+            "w-en-weniger"
+          ],
+          "sentenceIDs": [
+            "s-en-u12-01",
+            "s-en-u12-05"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "en-u12-l2",
+          "title": "Am besten",
+          "minutes": 3,
+          "wordIDs": [
+            "w-en-am_besten",
+            "w-en-als_vergleich",
+            "w-en-gleich"
+          ],
+          "sentenceIDs": [
+            "s-en-u12-02",
+            "s-en-u12-06"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "en-u12-l3",
+          "title": "Gleich & anders",
+          "minutes": 3,
+          "wordIDs": [
+            "w-en-anders",
+            "w-en-interessant",
+            "w-en-schwierig"
+          ],
+          "sentenceIDs": [
+            "s-en-u12-03"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "en-u12-l4",
+          "title": "Müssen & möchten",
+          "minutes": 3,
+          "wordIDs": [
+            "w-en-einfach",
+            "w-en-muessen",
+            "w-en-moechten"
+          ],
+          "sentenceIDs": [
+            "s-en-u12-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
+            "speakRepeat"
+          ]
+        }
+      ],
+      "level": "A2",
+      "goal": "Ich kann vergleichen und Pläne machen.",
+      "tip": {
+        "title": "Vergleichen",
+        "body": "Kurze Adjektive: -er/-est (bigger, the biggest), lange: more/most (more interesting). Unregelmäßig: good – better – best. „Als“ = than.",
+        "examples": [
+          {
+            "script": "Tea is better than coffee.",
+            "romanization": "Tea is better than coffee.",
+            "meaning": "Tee ist besser als Kaffee."
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Pläne fürs Date",
+        "setting": "Ihr plant den Abend.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "Cinema or restaurant?",
+            "romanization": "Cinema or restaurant?",
+            "meaning": "Kino oder Restaurant?"
+          },
+          {
+            "role": "B",
+            "script": "Restaurant is better.",
+            "romanization": "Restaurant is better.",
+            "meaning": "Restaurant ist besser."
+          },
+          {
+            "role": "A",
+            "script": "We have to be there at seven.",
+            "romanization": "We have to be there at seven.",
+            "meaning": "Wir müssen um sieben dort sein."
+          },
+          {
+            "role": "B",
+            "script": "Perfect, I can't wait!",
+            "romanization": "Perfect, I can't wait!",
+            "meaning": "Perfekt, ich freue mich!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-u13",
+      "order": 13,
+      "title": "Erzählen & Meinung",
+      "subtitle": "Weil, wenn, aber, deshalb",
+      "icon": "text.bubble.fill",
+      "color": "deepblue",
+      "lessons": [
+        {
+          "id": "en-u13-l1",
+          "title": "Ich denke …",
+          "minutes": 3,
+          "wordIDs": [
+            "w-en-ich_denke",
+            "w-en-weil",
+            "w-en-deshalb"
+          ],
+          "sentenceIDs": [
+            "s-en-u13-01",
+            "s-en-u13-05"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "en-u13-l2",
+          "title": "Weil & deshalb",
+          "minutes": 3,
+          "wordIDs": [
+            "w-en-wenn",
+            "w-en-aber",
+            "w-en-vielleicht"
+          ],
+          "sentenceIDs": [
+            "s-en-u13-02",
+            "s-en-u13-06"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "en-u13-l3",
+          "title": "Wenn & aber",
+          "minutes": 3,
+          "wordIDs": [
+            "w-en-natuerlich",
+            "w-en-meinung",
+            "w-en-erfahrung"
+          ],
+          "sentenceIDs": [
+            "s-en-u13-03"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "en-u13-l4",
+          "title": "Erzählen",
+          "minutes": 3,
+          "wordIDs": [
+            "w-en-erzaehlen",
+            "w-en-geschichte",
+            "w-en-reise"
+          ],
+          "sentenceIDs": [
+            "s-en-u13-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
+            "speakRepeat"
+          ]
+        }
+      ],
+      "level": "B1",
+      "goal": "Ich kann erzählen, begründen und meine Meinung sagen.",
+      "tip": {
+        "title": "Begründen und Bedingungen",
+        "body": "because (weil), so (deshalb), if (wenn), but (aber). If-Sätze: If it rains, we'll stay home – im if-Teil kein „will“.",
+        "examples": [
+          {
+            "script": "If it rains, we'll stay home.",
+            "romanization": "If it rains, we'll stay home.",
+            "meaning": "Wenn es regnet, bleiben wir zu Hause."
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Warum lernst du?",
+        "setting": "Ein ruhiger Abend zu zweit.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "Why are you learning this language?",
+            "romanization": "Why are you learning this language?",
+            "meaning": "Warum lernst du diese Sprache?"
+          },
+          {
+            "role": "B",
+            "script": "Because I want to travel.",
+            "romanization": "Because I want to travel.",
+            "meaning": "Weil ich reisen möchte."
+          },
+          {
+            "role": "A",
+            "script": "Is it difficult?",
+            "romanization": "Is it difficult?",
+            "meaning": "Ist es schwierig?"
+          },
+          {
+            "role": "B",
+            "script": "A bit, but it's fun.",
+            "romanization": "A bit, but it's fun.",
+            "meaning": "Ein bisschen, aber es macht Spaß."
+          }
+        ]
+      }
     }
   ]
 }

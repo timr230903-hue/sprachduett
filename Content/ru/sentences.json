@@ -1100,6 +1100,567 @@
       "note": null,
       "audio": null,
       "reviewed": false
+    },
+    {
+      "id": "s-ru-u11-01",
+      "script": "Вчера я был дома.",
+      "romanization": "vchera ya byl doma",
+      "meaning": "Gestern war ich zu Hause.",
+      "tokens": [
+        {
+          "script": "Вчера",
+          "romanization": "vchera"
+        },
+        {
+          "script": "я",
+          "romanization": "ya"
+        },
+        {
+          "script": "был",
+          "romanization": "byl"
+        },
+        {
+          "script": "дома.",
+          "romanization": "doma"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-ich"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u11-02",
+      "script": "Я уже поел.",
+      "romanization": "ya uzhe poyel",
+      "meaning": "Ich habe schon gegessen.",
+      "tokens": [
+        {
+          "script": "Я",
+          "romanization": "ya"
+        },
+        {
+          "script": "уже",
+          "romanization": "uzhe"
+        },
+        {
+          "script": "поел.",
+          "romanization": "poyel"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-schon"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u11-03",
+      "script": "Завтра мы поедем на море.",
+      "romanization": "zavtra my poyedem na more",
+      "meaning": "Morgen fahren wir ans Meer.",
+      "tokens": [
+        {
+          "script": "Завтра",
+          "romanization": "zavtra"
+        },
+        {
+          "script": "мы",
+          "romanization": "my"
+        },
+        {
+          "script": "поедем",
+          "romanization": "poyedem"
+        },
+        {
+          "script": "на",
+          "romanization": "na"
+        },
+        {
+          "script": "море.",
+          "romanization": "more"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-wir"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u11-04",
+      "script": "Он сейчас готовит.",
+      "romanization": "on seychas gotovit",
+      "meaning": "Er kocht gerade.",
+      "tokens": [
+        {
+          "script": "Он",
+          "romanization": "on"
+        },
+        {
+          "script": "сейчас",
+          "romanization": "seychas"
+        },
+        {
+          "script": "готовит.",
+          "romanization": "gotovit"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-jetzt"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u11-05",
+      "script": "На следующей неделе мы учимся вместе.",
+      "romanization": "na sleduyushchey nedele my uchimsya vmeste",
+      "meaning": "Nächste Woche lernen wir zusammen.",
+      "tokens": [
+        {
+          "script": "На",
+          "romanization": "na"
+        },
+        {
+          "script": "следующей",
+          "romanization": "sleduyushchey"
+        },
+        {
+          "script": "неделе",
+          "romanization": "nedele"
+        },
+        {
+          "script": "мы",
+          "romanization": "my"
+        },
+        {
+          "script": "учимся",
+          "romanization": "uchimsya"
+        },
+        {
+          "script": "вместе.",
+          "romanization": "vmeste"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-wir",
+        "w-ru-zusammen"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u11-06",
+      "script": "Я ещё никогда там не был.",
+      "romanization": "ya yeshchyo nikogda tam ne byl",
+      "meaning": "Ich war noch nie dort.",
+      "tokens": [
+        {
+          "script": "Я",
+          "romanization": "ya"
+        },
+        {
+          "script": "ещё",
+          "romanization": "yeshchyo"
+        },
+        {
+          "script": "никогда",
+          "romanization": "nikogda"
+        },
+        {
+          "script": "там",
+          "romanization": "tam"
+        },
+        {
+          "script": "не",
+          "romanization": "ne"
+        },
+        {
+          "script": "был.",
+          "romanization": "byl"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-dort"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u12-01",
+      "script": "Это лучше.",
+      "romanization": "eto luchshe",
+      "meaning": "Das hier ist besser.",
+      "tokens": [
+        {
+          "script": "Это",
+          "romanization": "eto"
+        },
+        {
+          "script": "лучше.",
+          "romanization": "luchshe"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-besser"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u12-02",
+      "script": "Чай лучше, чем кофе.",
+      "romanization": "chay luchshe chem kofe",
+      "meaning": "Tee ist besser als Kaffee.",
+      "tokens": [
+        {
+          "script": "Чай",
+          "romanization": "chay"
+        },
+        {
+          "script": "лучше,",
+          "romanization": "luchshe"
+        },
+        {
+          "script": "чем",
+          "romanization": "chem"
+        },
+        {
+          "script": "кофе.",
+          "romanization": "kofe"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-besser",
+        "w-ru-als_vergleich",
+        "w-ru-kaffee"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u12-03",
+      "script": "Это очень интересно.",
+      "romanization": "eto ochen' interesno",
+      "meaning": "Das ist sehr interessant.",
+      "tokens": [
+        {
+          "script": "Это",
+          "romanization": "eto"
+        },
+        {
+          "script": "очень",
+          "romanization": "ochen'"
+        },
+        {
+          "script": "интересно.",
+          "romanization": "interesno"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-interessant"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u12-04",
+      "script": "Нам надо выйти рано.",
+      "romanization": "nam nado vyyti rano",
+      "meaning": "Wir müssen früh los.",
+      "tokens": [
+        {
+          "script": "Нам",
+          "romanization": "nam"
+        },
+        {
+          "script": "надо",
+          "romanization": "nado"
+        },
+        {
+          "script": "выйти",
+          "romanization": "vyyti"
+        },
+        {
+          "script": "рано.",
+          "romanization": "rano"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u12-05",
+      "script": "Я хочу пойти в кино.",
+      "romanization": "ya khochu poyti v kino",
+      "meaning": "Ich möchte ins Kino gehen.",
+      "tokens": [
+        {
+          "script": "Я",
+          "romanization": "ya"
+        },
+        {
+          "script": "хочу",
+          "romanization": "khochu"
+        },
+        {
+          "script": "пойти",
+          "romanization": "poyti"
+        },
+        {
+          "script": "в",
+          "romanization": "v"
+        },
+        {
+          "script": "кино.",
+          "romanization": "kino"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u12-06",
+      "script": "Лучше всего пойдём вместе.",
+      "romanization": "luchshe vsego poydyom vmeste",
+      "meaning": "Am besten gehen wir zusammen.",
+      "tokens": [
+        {
+          "script": "Лучше",
+          "romanization": "luchshe"
+        },
+        {
+          "script": "всего",
+          "romanization": "vsego"
+        },
+        {
+          "script": "пойдём",
+          "romanization": "poydyom"
+        },
+        {
+          "script": "вместе.",
+          "romanization": "vmeste"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-zusammen"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u13-01",
+      "script": "Я думаю, это весело.",
+      "romanization": "ya dumayu eto veselo",
+      "meaning": "Ich denke, das macht Spaß.",
+      "tokens": [
+        {
+          "script": "Я",
+          "romanization": "ya"
+        },
+        {
+          "script": "думаю,",
+          "romanization": "dumayu"
+        },
+        {
+          "script": "это",
+          "romanization": "eto"
+        },
+        {
+          "script": "весело.",
+          "romanization": "veselo"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u13-02",
+      "script": "Я учу язык, потому что люблю тебя.",
+      "romanization": "ya uchu yazyk potomu-chto lyublyu tebya",
+      "meaning": "Ich lerne, weil ich dich liebe.",
+      "tokens": [
+        {
+          "script": "Я",
+          "romanization": "ya"
+        },
+        {
+          "script": "учу",
+          "romanization": "uchu"
+        },
+        {
+          "script": "язык,",
+          "romanization": "yazyk"
+        },
+        {
+          "script": "потому что",
+          "romanization": "potomu-chto"
+        },
+        {
+          "script": "люблю",
+          "romanization": "lyublyu"
+        },
+        {
+          "script": "тебя.",
+          "romanization": "tebya"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-sprache",
+        "w-ru-weil"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u13-03",
+      "script": "Если будет дождь, мы останемся дома.",
+      "romanization": "yesli budet dozhd' my ostanemsya doma",
+      "meaning": "Wenn es regnet, bleiben wir zu Hause.",
+      "tokens": [
+        {
+          "script": "Если",
+          "romanization": "yesli"
+        },
+        {
+          "script": "будет",
+          "romanization": "budet"
+        },
+        {
+          "script": "дождь,",
+          "romanization": "dozhd'"
+        },
+        {
+          "script": "мы",
+          "romanization": "my"
+        },
+        {
+          "script": "останемся",
+          "romanization": "ostanemsya"
+        },
+        {
+          "script": "дома.",
+          "romanization": "doma"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-wir"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u13-04",
+      "script": "Может быть, мы поедем завтра.",
+      "romanization": "mozhet-byt' my poyedem zavtra",
+      "meaning": "Vielleicht fahren wir morgen.",
+      "tokens": [
+        {
+          "script": "Может быть,",
+          "romanization": "mozhet-byt'"
+        },
+        {
+          "script": "мы",
+          "romanization": "my"
+        },
+        {
+          "script": "поедем",
+          "romanization": "poyedem"
+        },
+        {
+          "script": "завтра.",
+          "romanization": "zavtra"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-wir",
+        "w-ru-morgen"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u13-05",
+      "script": "Расскажи мне о своём путешествии.",
+      "romanization": "rasskazhi mne o svoyom puteshestvii",
+      "meaning": "Erzähl mir von deiner Reise.",
+      "tokens": [
+        {
+          "script": "Расскажи",
+          "romanization": "rasskazhi"
+        },
+        {
+          "script": "мне",
+          "romanization": "mne"
+        },
+        {
+          "script": "о",
+          "romanization": "o"
+        },
+        {
+          "script": "своём",
+          "romanization": "svoyom"
+        },
+        {
+          "script": "путешествии.",
+          "romanization": "puteshestvii"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u13-06",
+      "script": "Было хорошо, но тяжело.",
+      "romanization": "bylo khorosho no tyazhelo",
+      "meaning": "Es war schön, aber anstrengend.",
+      "tokens": [
+        {
+          "script": "Было",
+          "romanization": "bylo"
+        },
+        {
+          "script": "хорошо,",
+          "romanization": "khorosho"
+        },
+        {
+          "script": "но",
+          "romanization": "no"
+        },
+        {
+          "script": "тяжело.",
+          "romanization": "tyazhelo"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-aber"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
     }
   ]
 }

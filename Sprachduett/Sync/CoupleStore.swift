@@ -144,6 +144,8 @@ final class CoupleStore {
         case .duelResult(let x): snapshot.upsert(result: x)
         case .storyTurn(let t): snapshot.upsert(turn: t)
         case .nudge(let n): snapshot.upsert(nudge: n)
+        case .writing(let w): snapshot.upsert(writing: w)
+        case .feedback(let f): snapshot.upsert(feedback: f)
         }
     }
 
@@ -250,6 +252,28 @@ final class CoupleStore {
                                               createdAt: .now)))
         }
         await send(records)
+    }
+
+    var writings: [WritingRecord] { snapshot.writings(packID: packID) }
+
+    func submitWriting(promptID: String, text: String) async {
+        let w = WritingRecord(id: UUID().uuidString, packID: packID, promptID: promptID, authorID: myID, text: text,
+                              createdAt: .now)
+        var records: [SyncRecord] = [.writing(w)]
+        if let partner {
+            records.append(.nudge(NudgeRecord(id: UUID().uuidString, fromMemberID: myID, toMemberID: partner.memberID,
+                                              kind: .cheer, message: String(localized: "Neuer Text zum Korrigieren ✍️"),
+                                              createdAt: .now)))
+        }
+        await send(records)
+    }
+
+    func submitFeedback(for writing: WritingRecord, stars: Int, correctedText: String, comment: String) async {
+        let f = WritingFeedbackRecord(writingID: writing.id, reviewerID: myID, stars: stars, correctedText: correctedText,
+                                      comment: comment, createdAt: .now)
+        await send([.feedback(f), .nudge(NudgeRecord(id: UUID().uuidString, fromMemberID: myID, toMemberID: writing.authorID,
+                                                     kind: .cheer, message: String(localized: "Dein Text wurde korrigiert ✅"),
+                                                     createdAt: .now))])
     }
 
     func sendNudge(message: String) async {

@@ -9,6 +9,10 @@ enum SessionKind: Equatable {
     case review
     case duel(DuelRecord)
     case couch(names: [String])
+    /// Abschlusstest einer Stufe.
+    case checkpoint(level: String)
+    /// Einstufungstest; `levels` gehört parallel zu den Übungen.
+    case placement(levels: [String])
 
     var title: String {
         switch self {
@@ -16,6 +20,8 @@ enum SessionKind: Equatable {
         case .review: String(localized: "Auffrischen")
         case .duel: String(localized: "Duell-Challenge")
         case .couch: String(localized: "Couch-Modus")
+        case .checkpoint(let level): String(localized: "Test \(level)")
+        case .placement: String(localized: "Einstufungstest")
         }
     }
 
@@ -23,7 +29,7 @@ enum SessionKind: Equatable {
     var repeatsMistakes: Bool {
         switch self {
         case .lesson, .review: true
-        case .duel, .couch: false
+        case .duel, .couch, .checkpoint, .placement: false
         }
     }
 
@@ -50,6 +56,8 @@ final class SessionViewModel {
     /// Je Duell-Frage: 1 = richtig, 0 = falsch.
     private(set) var duelAnswers: [Int] = []
     private(set) var mistakes = 0
+    /// Ergebnis je gewerteter Übung (für Einstufung).
+    private(set) var outcomes: [String: Bool] = [:]
     private(set) var correctCount = 0
     private(set) var scoredCount = 0
     let originalCount: Int
@@ -91,6 +99,7 @@ final class SessionViewModel {
         guard phase == .answering, let ex = current else { return }
         let seconds = Date.now.timeIntervalSince(exerciseStartedAt)
         if ex.isScored {
+            outcomes[ex.id] = correct
             scoredCount += 1
             if correct { correctCount += 1 } else { mistakes += 1 }
             if case .duel = kind { duelAnswers.append(correct ? 1 : 0) }

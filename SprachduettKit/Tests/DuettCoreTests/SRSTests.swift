@@ -55,3 +55,20 @@ struct SRSTests {
         #expect(SpacedRepetition.dueItems(cards, at: now, limit: 1) == ["b"])
     }
 }
+
+@Suite("Antworten tippen")
+struct AnswerCheckTests {
+    @Test func ignoresCaseToneMarksAndPunctuation() {
+        #expect(AnswerCheck.check("Sawatdii", answers: ["สวัสดี", "sà-wàt-dii"]) == .correct)
+        #expect(AnswerCheck.check("สวัสดี", answers: ["สวัสดี", "sà-wàt-dii"]) == .correct)
+        #expect(AnswerCheck.check("ni hao ma?", answers: ["你好吗", "nǐ hǎo ma"]) == .correct)
+        #expect(AnswerCheck.check("Hello, how are you", answers: ["Hello how are you?"]) == .correct)
+    }
+
+    @Test func forgivesSmallTyposInLongAnswers() {
+        #expect(AnswerCheck.check("spasiba", answers: ["Спасибо", "spasibo"]) == .almost)
+        #expect(AnswerCheck.check("da", answers: ["Да", "da"]) == .correct)
+        #expect(AnswerCheck.check("de", answers: ["Да", "da"]) == .wrong)
+        #expect(AnswerCheck.check("", answers: ["x"]) == .wrong)
+    }
+}

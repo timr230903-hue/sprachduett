@@ -7849,6 +7849,582 @@
       "note": null,
       "audio": null,
       "reviewed": false
+    },
+    {
+      "id": "w-u16-01",
+      "script": "แล้ว",
+      "romanization": "lɛ́ɛo",
+      "tones": [
+        "high"
+      ],
+      "meaning": "schon, bereits (abgeschlossen)",
+      "category": "u16",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u16-02",
+      "script": "จะ",
+      "romanization": "jà",
+      "tones": [
+        "low"
+      ],
+      "meaning": "werden (Zukunft)",
+      "category": "u16",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u16-03",
+      "script": "กำลัง",
+      "romanization": "gam-lang",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "gerade dabei (Verlaufsform)",
+      "category": "u16",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u16-04",
+      "script": "ยังไม่",
+      "romanization": "yang mâi",
+      "tones": [
+        "mid",
+        "falling"
+      ],
+      "meaning": "noch nicht",
+      "category": "u16",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u16-05",
+      "script": "เพิ่ง",
+      "romanization": "phə̂ng",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "gerade erst",
+      "category": "u16",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u16-06",
+      "script": "อาทิตย์หน้า",
+      "romanization": "aa-thít nâa",
+      "tones": [
+        "mid",
+        "high",
+        "falling"
+      ],
+      "meaning": "nächste Woche",
+      "category": "u16",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u16-07",
+      "script": "อาทิตย์ที่แล้ว",
+      "romanization": "aa-thít thîi lɛ́ɛo",
+      "tones": [
+        "mid",
+        "high",
+        "falling",
+        "high"
+      ],
+      "meaning": "letzte Woche",
+      "category": "u16",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u16-08",
+      "script": "ปีหน้า",
+      "romanization": "bpii nâa",
+      "tones": [
+        "mid",
+        "falling"
+      ],
+      "meaning": "nächstes Jahr",
+      "category": "u16",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u16-09",
+      "script": "เมื่อก่อน",
+      "romanization": "mʉ̂a-gɔ̀ɔn",
+      "tones": [
+        "falling",
+        "low"
+      ],
+      "meaning": "früher",
+      "category": "u16",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u16-10",
+      "script": "เรียน",
+      "romanization": "rian",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "lernen, studieren",
+      "category": "u16",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u16-11",
+      "script": "เร็วๆนี้",
+      "romanization": "reo reo níi",
+      "tones": [
+        "mid",
+        "mid",
+        "high"
+      ],
+      "meaning": "bald",
+      "category": "u16",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u17-01",
+      "script": "กว่า",
+      "romanization": "gwàa",
+      "tones": [
+        "low"
+      ],
+      "meaning": "als (Vergleich)",
+      "category": "u17",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u17-02",
+      "script": "ที่สุด",
+      "romanization": "thîi-sùt",
+      "tones": [
+        "falling",
+        "low"
+      ],
+      "meaning": "am meisten, am …-sten",
+      "category": "u17",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u17-03",
+      "script": "เหมือน",
+      "romanization": "mʉ̌an",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "wie, gleich wie",
+      "category": "u17",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u17-04",
+      "script": "ต่าง",
+      "romanization": "dtàang",
+      "tones": [
+        "low"
+      ],
+      "meaning": "anders, verschieden",
+      "category": "u17",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u17-05",
+      "script": "เท่ากัน",
+      "romanization": "thâo-gan",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "meaning": "gleich viel",
+      "category": "u17",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u17-06",
+      "script": "ดีกว่า",
+      "romanization": "dii gwàa",
+      "tones": [
+        "mid",
+        "low"
+      ],
+      "meaning": "besser",
+      "category": "u17",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u17-07",
+      "script": "น่าสนใจ",
+      "romanization": "nâa-sǒn-jai",
+      "tones": [
+        "falling",
+        "rising",
+        "mid"
+      ],
+      "meaning": "interessant",
+      "category": "u17",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u17-08",
+      "script": "ดอกไม้",
+      "romanization": "dɔ̀ɔk-máai",
+      "tones": [
+        "low",
+        "high"
+      ],
+      "meaning": "Blume",
+      "category": "u17",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u17-09",
+      "script": "ภาษาอังกฤษ",
+      "romanization": "phaa-sǎa ang-grìt",
+      "tones": [
+        "mid",
+        "rising",
+        "mid",
+        "low"
+      ],
+      "meaning": "Englisch (Sprache)",
+      "category": "u17",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u17-10",
+      "script": "สูง",
+      "romanization": "sǔung",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "groß (Körper), hoch",
+      "category": "u17",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u18-01",
+      "script": "ต้อง",
+      "romanization": "dtɔ̂ng",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "müssen",
+      "category": "u18",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u18-02",
+      "script": "ควร",
+      "romanization": "khuan",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "sollte",
+      "category": "u18",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u18-03",
+      "script": "นัด",
+      "romanization": "nát",
+      "tones": [
+        "high"
+      ],
+      "meaning": "sich verabreden, Termin",
+      "category": "u18",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u18-04",
+      "script": "ยกเลิก",
+      "romanization": "yók-lə̂ək",
+      "tones": [
+        "high",
+        "falling"
+      ],
+      "meaning": "absagen",
+      "category": "u18",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u18-05",
+      "script": "เลื่อน",
+      "romanization": "lʉ̂an",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "verschieben",
+      "category": "u18",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u18-06",
+      "script": "วางแผน",
+      "romanization": "waang-phɛ̌ɛn",
+      "tones": [
+        "mid",
+        "rising"
+      ],
+      "meaning": "planen",
+      "category": "u18",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u18-07",
+      "script": "พัก",
+      "romanization": "phák",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Pause machen, sich ausruhen",
+      "category": "u18",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u18-08",
+      "script": "บ้าง",
+      "romanization": "bâang",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "ein bisschen, mal",
+      "category": "u18",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u18-09",
+      "script": "เสาร์นี้",
+      "romanization": "sǎo níi",
+      "tones": [
+        "rising",
+        "high"
+      ],
+      "meaning": "diesen Samstag",
+      "category": "u18",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u19-01",
+      "script": "คิดว่า",
+      "romanization": "khít-wâa",
+      "tones": [
+        "high",
+        "falling"
+      ],
+      "meaning": "denken, dass; finden",
+      "category": "u19",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u19-02",
+      "script": "เพราะ",
+      "romanization": "phrɔ́",
+      "tones": [
+        "high"
+      ],
+      "meaning": "weil",
+      "category": "u19",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u19-03",
+      "script": "ถ้า",
+      "romanization": "thâa",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "wenn, falls",
+      "category": "u19",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u19-04",
+      "script": "ก็",
+      "romanization": "gɔ̂ɔ",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "dann, auch",
+      "category": "u19",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u19-05",
+      "script": "แต่",
+      "romanization": "dtɛ̀ɛ",
+      "tones": [
+        "low"
+      ],
+      "meaning": "aber",
+      "category": "u19",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u19-06",
+      "script": "เลย",
+      "romanization": "ləəi",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "deshalb; wirklich",
+      "category": "u19",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u19-07",
+      "script": "อาจจะ",
+      "romanization": "àat-jà",
+      "tones": [
+        "low",
+        "low"
+      ],
+      "meaning": "vielleicht",
+      "category": "u19",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u19-08",
+      "script": "แน่นอน",
+      "romanization": "nɛ̂ɛ-nɔɔn",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "meaning": "natürlich, sicher",
+      "category": "u19",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u19-09",
+      "script": "ประสบการณ์",
+      "romanization": "bprà-sòp-gaan",
+      "tones": [
+        "low",
+        "low",
+        "mid"
+      ],
+      "meaning": "Erfahrung",
+      "category": "u19",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u19-10",
+      "script": "เล่า",
+      "romanization": "lâo",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "erzählen",
+      "category": "u19",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u19-11",
+      "script": "เรื่อง",
+      "romanization": "rʉ̂ang",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Geschichte, Thema",
+      "category": "u19",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-u19-12",
+      "script": "ความคิดเห็น",
+      "romanization": "khwaam-khít-hěn",
+      "tones": [
+        "mid",
+        "high",
+        "rising"
+      ],
+      "meaning": "Meinung",
+      "category": "u19",
+      "note": null,
+      "audio": null,
+      "reviewed": false
     }
   ]
 }

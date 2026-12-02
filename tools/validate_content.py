@@ -24,7 +24,9 @@ SCHEMA_DIR = CONTENT / "schema"
 TONES = ["mid", "low", "falling", "high", "rising", "level", "dipping", "neutral"]
 MANDARIN = {"\u0304": "level", "\u0301": "rising", "\u030c": "dipping", "\u0300": "falling"}
 KINDS = ["flashcard", "multipleChoice", "listenSelect", "wordOrder", "scriptRecognition",
-         "toneDiscrimination", "cloze", "speakRepeat"]
+         "toneDiscrimination", "cloze", "speakRepeat", "typeAnswer", "dictation", "translate", "dialogue",
+         "letterSound", "trace"]
+LEVELS = ["A0", "A1", "A2", "B1", "B2", "C1"]
 MARKS = {"̀": "low", "̂": "falling", "́": "high", "̌": "rising"}
 
 ID = {"type": "string", "pattern": r"^[A-Za-z0-9][A-Za-z0-9_.\-]*$"}
@@ -52,7 +54,7 @@ SCHEMAS = {
         "language": TEXT, "languageName": TEXT, "locale": TEXT, "sourceLanguage": TEXT, "romanization": TEXT,
         "toneSystem": {"enum": ["thai", "mandarin", None]}, "hasTones": {"type": "boolean"}, "hasScript": {"type": "boolean"}, "scriptName": OPT_TEXT,
         "files": obj({"words": TEXT, "sentences": TEXT, "units": TEXT, "story": TEXT,
-                      "tones": OPT_TEXT, "script": OPT_TEXT}, ["words", "sentences", "units", "story"]),
+                      "tones": OPT_TEXT, "script": OPT_TEXT, "writing": OPT_TEXT}, ["words", "sentences", "units", "story"]),
         "reviewed": {"type": "boolean"},
     }, ["id", "schemaVersion", "version", "language", "languageName", "locale", "sourceLanguage", "romanization",
         "hasTones", "hasScript", "files", "reviewed"]),
@@ -68,13 +70,22 @@ SCHEMAS = {
     })),
     "units": wrap("units", obj({
         "id": ID, "order": {"type": "integer"}, "title": TEXT, "subtitle": TEXT, "icon": TEXT, "color": TEXT,
+        "level": {"enum": LEVELS}, "goal": OPT_TEXT,
+        "tip": {"oneOf": [{"type": "null"}, obj({"title": TEXT, "body": TEXT, "examples": {"type": "array", "items": obj({
+            "script": TEXT, "romanization": TEXT, "meaning": TEXT})}})]},
+        "dialogue": {"oneOf": [{"type": "null"}, obj({"title": TEXT, "setting": TEXT, "lines": {
+            "type": "array", "minItems": 2, "items": obj({"role": {"enum": ["A", "B"]}, "script": TEXT,
+                                                         "romanization": TEXT, "meaning": TEXT})}})]},
         "lessons": {"type": "array", "minItems": 1, "items": obj({
             "id": ID, "title": TEXT, "minutes": {"type": "integer", "minimum": 1, "maximum": 10},
-            "wordIDs": {"type": "array", "minItems": 1, "items": ID},
+            "wordIDs": {"type": "array", "items": ID},
             "sentenceIDs": {"type": "array", "items": ID},
             "exerciseTypes": {"type": "array", "minItems": 1, "items": {"enum": KINDS}},
-        })},
-    })),
+            "characterIDs": {"type": "array", "items": ID},
+        }, ["id", "title", "minutes", "wordIDs", "sentenceIDs", "exerciseTypes"])},
+    }, ["id", "order", "title", "subtitle", "icon", "color", "lessons"])),
+    "writing": wrap("prompts", obj({"id": ID, "level": {"enum": LEVELS}, "title": TEXT, "prompt": TEXT,
+                                     "hints": {"type": "array", "items": TEXT}})),
     "tones": obj({
         "schemaVersion": {"type": "integer"},
         "tones": {"type": "array", "items": obj({
@@ -177,7 +188,7 @@ def validate_pack(entry, rep):
         rep.error(where, f"Manifest-ID {manifest.get('id')} ≠ Index-ID {entry['id']}")
     files = manifest.get("files", {})
     data = {}
-    for key in ["words", "sentences", "units", "story", "tones", "script"]:
+    for key in ["words", "sentences", "units", "story", "tones", "script", "writing"]:
         name = files.get(key)
         if not name:
             continue
@@ -240,7 +251,13 @@ def validate_pack(entry, rep):
             for ref in l.get("sentenceIDs", []):
                 if ref not in sentence_ids:
                     rep.error(f"{where}/units {l.get('id')}", f"unbekannte Satz-ID {ref}")
-            if not l.get("sentenceIDs"):
+            if not l.get("wordIDs") and not l.get("characterIDs"):
+                rep.error(f"{where}/units {l.get('id')}", "Lektion ohne Wörter und ohne Schriftzeichen")
+            char_ids = {c.get("id") for c in data.get("script", {}).get("characters", [])}
+            for ref in l.get("characterIDs", []) or []:
+                if ref not in char_ids:
+                    rep.error(f"{where}/units {l.get('id')}", f"unbekanntes Schriftzeichen {ref}")
+            if not l.get("sentenceIDs") and not l.get("characterIDs"):
                 rep.warn(f"{where}/units {l.get('id')}", "Lektion ohne Sätze (kein Satzbau/Lückentext)")
     missing = len(word_ids - in_lessons)
     if missing:

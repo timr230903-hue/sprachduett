@@ -8,6 +8,8 @@ enum SyncRecord: Sendable, Hashable {
     case duelResult(DuelResultRecord)
     case storyTurn(StoryTurnRecord)
     case nudge(NudgeRecord)
+    case writing(WritingRecord)
+    case feedback(WritingFeedbackRecord)
 
     var recordName: String {
         switch self {
@@ -16,6 +18,8 @@ enum SyncRecord: Sendable, Hashable {
         case .duelResult(let r): "duelresult-\(r.duelID)-\(r.memberID)"
         case .storyTurn(let t): t.recordName
         case .nudge(let n): "nudge-\(n.id)"
+        case .writing(let w): w.recordName
+        case .feedback(let f): f.recordName
         }
     }
 }

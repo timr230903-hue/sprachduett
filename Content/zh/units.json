@@ -2,6 +2,94 @@
   "schemaVersion": 1,
   "units": [
     {
+      "id": "zh-a0",
+      "order": 0,
+      "title": "Erste Schriftzeichen",
+      "subtitle": "Hanzi Schritt für Schritt",
+      "icon": "character.book.closed.fill",
+      "color": "deepblue",
+      "level": "A0",
+      "goal": "Ich kann die Schrift lesen und die Laute zuordnen.",
+      "tip": {
+        "title": "Hanzi und Strichfolge",
+        "body": "Zeichen schreibt man in fester Strichfolge: von oben nach unten, von links nach rechts, waagerecht vor senkrecht. Viele Zeichen setzen sich aus Bausteinen zusammen: 女 + 子 = 好.",
+        "examples": [
+          {
+            "script": "好",
+            "romanization": "hǎo",
+            "meaning": "gut – Frau + Kind"
+          },
+          {
+            "script": "人",
+            "romanization": "rén",
+            "meaning": "Mensch"
+          }
+        ]
+      },
+      "dialogue": null,
+      "lessons": [
+        {
+          "id": "zh-a0-1",
+          "title": "Zahlen & Menschen",
+          "minutes": 4,
+          "wordIDs": [],
+          "sentenceIDs": [],
+          "exerciseTypes": [
+            "trace",
+            "letterSound"
+          ],
+          "characterIDs": [
+            "ch-zh-yi",
+            "ch-zh-er",
+            "ch-zh-san",
+            "ch-zh-ren",
+            "ch-zh-da",
+            "ch-zh-xiao"
+          ]
+        },
+        {
+          "id": "zh-a0-2",
+          "title": "Natur",
+          "minutes": 4,
+          "wordIDs": [],
+          "sentenceIDs": [],
+          "exerciseTypes": [
+            "trace",
+            "letterSound"
+          ],
+          "characterIDs": [
+            "ch-zh-kou",
+            "ch-zh-ri",
+            "ch-zh-yue",
+            "ch-zh-shan",
+            "ch-zh-shui",
+            "ch-zh-huo",
+            "ch-zh-mu"
+          ]
+        },
+        {
+          "id": "zh-a0-3",
+          "title": "Herz & Familie",
+          "minutes": 4,
+          "wordIDs": [],
+          "sentenceIDs": [],
+          "exerciseTypes": [
+            "trace",
+            "letterSound"
+          ],
+          "characterIDs": [
+            "ch-zh-nv",
+            "ch-zh-zi",
+            "ch-zh-hao",
+            "ch-zh-zhong",
+            "ch-zh-xin",
+            "ch-zh-ai",
+            "ch-zh-jia"
+          ]
+        }
+      ]
+    },
+    {
       "id": "zh-u01",
       "order": 1,
       "title": "Begrüßung",
@@ -28,6 +116,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -51,6 +140,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -75,6 +165,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -98,6 +189,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -122,12 +214,62 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann grüßen, danken und mich verabschieden.",
+      "tip": {
+        "title": "Töne zählen",
+        "body": "Jede Silbe hat einen Ton: nǐ hǎo – zwei 3. Töne hintereinander, der erste wird zum 2. Ton (ní hǎo). Pinyin-Zeichen zeigen den Ton.",
+        "examples": [
+          {
+            "script": "你好",
+            "romanization": "nǐ hǎo",
+            "meaning": "Hallo"
+          },
+          {
+            "script": "谢谢",
+            "romanization": "xiè xie",
+            "meaning": "Danke"
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Am Morgen",
+        "setting": "Ihr trefft euch beim Frühstück.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "早上好！",
+            "romanization": "zǎo shang hǎo",
+            "meaning": "Guten Morgen!"
+          },
+          {
+            "role": "B",
+            "script": "早上好！你好吗？",
+            "romanization": "zǎo shang hǎo! nǐ hǎo ma",
+            "meaning": "Guten Morgen! Wie geht's?"
+          },
+          {
+            "role": "A",
+            "script": "很好，谢谢。你呢？",
+            "romanization": "hěn hǎo, xiè xie. nǐ ne",
+            "meaning": "Gut, danke. Und dir?"
+          },
+          {
+            "role": "B",
+            "script": "我也很好！",
+            "romanization": "wǒ yě hěn hǎo",
+            "meaning": "Auch gut!"
+          }
+        ]
+      }
     },
     {
       "id": "zh-u02",
@@ -157,6 +299,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -180,6 +323,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -204,6 +348,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -227,6 +372,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -251,12 +397,57 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann mich vorstellen und sagen, woher ich komme.",
+      "tip": {
+        "title": "Ja/Nein-Fragen mit 吗",
+        "body": "Hänge 吗 ma an einen Satz, und er wird zur Frage. Verben ändern sich nie: 我是, 你是, 他是.",
+        "examples": [
+          {
+            "script": "你是德国人吗？",
+            "romanization": "nǐ shì dé guó rén ma",
+            "meaning": "Bist du Deutscher?"
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Kennenlernen",
+        "setting": "Auf einer Party.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "你好！你叫什么名字？",
+            "romanization": "nǐ hǎo! nǐ jiào shén me míng zi",
+            "meaning": "Hallo! Wie heißt du?"
+          },
+          {
+            "role": "B",
+            "script": "我叫米娅。你呢？",
+            "romanization": "wǒ jiào mǐ yà. nǐ ne",
+            "meaning": "Ich heiße Mia. Und du?"
+          },
+          {
+            "role": "A",
+            "script": "我叫本。你是哪里人？",
+            "romanization": "wǒ jiào běn. nǐ shì nǎ lǐ rén",
+            "meaning": "Ich bin Ben. Woher kommst du?"
+          },
+          {
+            "role": "B",
+            "script": "我是德国人。",
+            "romanization": "wǒ shì dé guó rén",
+            "meaning": "Aus Deutschland."
+          }
+        ]
+      }
     },
     {
       "id": "zh-u03",
@@ -285,6 +476,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -308,6 +500,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -332,6 +525,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -355,6 +549,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -379,12 +574,27 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann zählen und nach Preisen fragen.",
+      "tip": {
+        "title": "Zahl + Zählwort",
+        "body": "Zwischen Zahl und Nomen steht ein Zählwort: 一个人, 两杯茶. Für „zwei“ vor Zählwörtern sagt man 两 liǎng statt 二.",
+        "examples": [
+          {
+            "script": "两杯咖啡",
+            "romanization": "liǎng bēi kā fēi",
+            "meaning": "zwei Tassen Kaffee"
+          }
+        ]
+      },
+      "dialogue": null
     },
     {
       "id": "zh-u04",
@@ -414,6 +624,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -438,6 +649,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -462,6 +674,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -485,6 +698,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -509,12 +723,57 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann im Café und Restaurant bestellen.",
+      "tip": {
+        "title": "Bestellen mit 要 und 请",
+        "body": "要 yào (möchte), 请 qǐng (bitte). Die Rechnung: 买单 mǎi dān.",
+        "examples": [
+          {
+            "script": "我要一杯茶。",
+            "romanization": "wǒ yào yì bēi chá",
+            "meaning": "Ich möchte einen Tee."
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Im Café",
+        "setting": "Ihr bestellt etwas zu trinken.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "你要什么？",
+            "romanization": "nǐ yào shén me",
+            "meaning": "Was möchtest du?"
+          },
+          {
+            "role": "B",
+            "script": "一杯茶，谢谢。",
+            "romanization": "yì bēi chá, xiè xie",
+            "meaning": "Einen Tee, bitte."
+          },
+          {
+            "role": "A",
+            "script": "加牛奶吗？",
+            "romanization": "jiā niú nǎi ma",
+            "meaning": "Mit Milch?"
+          },
+          {
+            "role": "B",
+            "script": "不用，谢谢。",
+            "romanization": "bú yòng, xiè xie",
+            "meaning": "Nein, danke."
+          }
+        ]
+      }
     },
     {
       "id": "zh-u05",
@@ -543,6 +802,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -566,6 +826,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -590,6 +851,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -612,6 +874,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -635,12 +898,27 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann über meine Familie sprechen.",
+      "tip": {
+        "title": "Besitz mit 的",
+        "body": "的 de verbindet Besitzer und Besessenes: 我的书 (mein Buch). Bei Familie fällt 的 oft weg: 我妈妈.",
+        "examples": [
+          {
+            "script": "我妈妈",
+            "romanization": "wǒ mā ma",
+            "meaning": "meine Mutter"
+          }
+        ]
+      },
+      "dialogue": null
     },
     {
       "id": "zh-u06",
@@ -669,6 +947,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -692,6 +971,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -716,6 +996,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -738,6 +1019,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -761,12 +1043,27 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann sagen, wie ich mich fühle.",
+      "tip": {
+        "title": "Adjektive mit 很",
+        "body": "Adjektive brauchen kein „sein“, aber meist 很 hěn davor: 我很累 (ich bin müde). 很 heißt hier nicht unbedingt „sehr“.",
+        "examples": [
+          {
+            "script": "我很高兴。",
+            "romanization": "wǒ hěn gāo xìng",
+            "meaning": "Ich bin froh."
+          }
+        ]
+      },
+      "dialogue": null
     },
     {
       "id": "zh-u07",
@@ -795,8 +1092,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -818,8 +1118,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -842,8 +1145,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -865,8 +1171,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -889,12 +1198,59 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A2",
+      "goal": "Ich kann nach dem Weg fragen und Verkehrsmittel nutzen.",
+      "tip": {
+        "title": "Wo ist …? – … 在哪儿？",
+        "body": "Ort mit 在 zài + 哪儿 nǎr: 火车站在哪儿？ Das Fragewort steht dort, wo die Antwort stehen würde.",
+        "examples": [
+          {
+            "script": "厕所在哪儿？",
+            "romanization": "cè suǒ zài nǎr",
+            "meaning": "Wo ist die Toilette?"
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Verlaufen",
+        "setting": "Ihr sucht den Bahnhof.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "请问，火车站在哪儿？",
+            "romanization": "qǐng wèn, huǒ chē zhàn zài nǎr",
+            "meaning": "Entschuldigung, wo ist der Bahnhof?"
+          },
+          {
+            "role": "B",
+            "script": "一直走，然后左转。",
+            "romanization": "yì zhí zǒu, rán hòu zuǒ zhuǎn",
+            "meaning": "Geradeaus und dann links."
+          },
+          {
+            "role": "A",
+            "script": "远吗？",
+            "romanization": "yuǎn ma",
+            "meaning": "Ist es weit?"
+          },
+          {
+            "role": "B",
+            "script": "不远，很近。",
+            "romanization": "bù yuǎn, hěn jìn",
+            "meaning": "Nein, es ist nah."
+          }
+        ]
+      }
     },
     {
       "id": "zh-u08",
@@ -924,8 +1280,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -947,8 +1306,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -971,8 +1333,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -994,8 +1359,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1018,12 +1386,29 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A2",
+      "goal": "Ich kann meinem Partner liebe Dinge sagen.",
+      "tip": {
+        "title": "我爱你 und 我想你",
+        "body": "我爱你 – ich liebe dich; 我想你 – ich vermisse dich (wörtlich: ich denke an dich). 亲爱的 – Liebling.",
+        "examples": [
+          {
+            "script": "我想你。",
+            "romanization": "wǒ xiǎng nǐ",
+            "meaning": "Ich vermisse dich."
+          }
+        ]
+      },
+      "dialogue": null
     },
     {
       "id": "zh-u09",
@@ -1052,8 +1437,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1075,8 +1463,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1099,8 +1490,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1122,8 +1516,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1146,12 +1543,59 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A2",
+      "goal": "Ich kann einkaufen und Farben und Größen nennen.",
+      "tip": {
+        "title": "太 … 了",
+        "body": "太 tài + Adjektiv + 了 le = „zu …“: 太贵了 (zu teuer). 有 yǒu heißt „haben, es gibt“.",
+        "examples": [
+          {
+            "script": "太贵了！",
+            "romanization": "tài guì le",
+            "meaning": "Zu teuer!"
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Auf dem Markt",
+        "setting": "Eine Tasche gefällt euch.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "这个多少钱？",
+            "romanization": "zhè ge duō shao qián",
+            "meaning": "Was kostet das?"
+          },
+          {
+            "role": "B",
+            "script": "五十块。",
+            "romanization": "wǔ shí kuài",
+            "meaning": "Fünfzig."
+          },
+          {
+            "role": "A",
+            "script": "太贵了！",
+            "romanization": "tài guì le",
+            "meaning": "Das ist zu teuer!"
+          },
+          {
+            "role": "B",
+            "script": "好吧，四十。",
+            "romanization": "hǎo ba, sì shí",
+            "meaning": "Okay, vierzig."
+          }
+        ]
+      }
     },
     {
       "id": "zh-u10",
@@ -1181,8 +1625,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1205,8 +1652,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1229,8 +1679,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1252,8 +1705,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1276,12 +1732,508 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A2",
+      "goal": "Ich kann über Zeit und meinen Alltag sprechen.",
+      "tip": {
+        "title": "Zeit steht vorne",
+        "body": "Zeitangaben stehen vor dem Verb, oft ganz am Anfang: 明天我工作 (morgen arbeite ich).",
+        "examples": [
+          {
+            "script": "明天我工作。",
+            "romanization": "míng tiān wǒ gōng zuò",
+            "meaning": "Morgen arbeite ich."
+          }
+        ]
+      },
+      "dialogue": null
+    },
+    {
+      "id": "zh-u11",
+      "order": 11,
+      "title": "Gestern & morgen",
+      "subtitle": "Vergangenheit und Zukunft",
+      "icon": "clock.arrow.circlepath",
+      "color": "lagoon",
+      "lessons": [
+        {
+          "id": "zh-u11-l1",
+          "title": "Schon & noch nicht",
+          "minutes": 3,
+          "wordIDs": [
+            "w-zh-schon",
+            "w-zh-noch_nicht",
+            "w-zh-werden"
+          ],
+          "sentenceIDs": [
+            "s-zh-u11-01",
+            "s-zh-u11-05"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "toneDiscrimination",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "zh-u11-l2",
+          "title": "Früher",
+          "minutes": 3,
+          "wordIDs": [
+            "w-zh-gerade_jetzt",
+            "w-zh-frueher",
+            "w-zh-bald"
+          ],
+          "sentenceIDs": [
+            "s-zh-u11-02",
+            "s-zh-u11-06"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "zh-u11-l3",
+          "title": "Bald",
+          "minutes": 3,
+          "wordIDs": [
+            "w-zh-letzte_woche",
+            "w-zh-naechste_woche",
+            "w-zh-war"
+          ],
+          "sentenceIDs": [
+            "s-zh-u11-03"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "toneDiscrimination",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "zh-u11-l4",
+          "title": "Pläne",
+          "minutes": 3,
+          "wordIDs": [
+            "w-zh-gemacht",
+            "w-zh-morgen_frueh",
+            "w-zh-plan"
+          ],
+          "sentenceIDs": [
+            "s-zh-u11-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
+            "speakRepeat"
+          ]
+        }
+      ],
+      "level": "A2",
+      "goal": "Ich kann über Vergangenes und Zukünftiges sprechen.",
+      "tip": {
+        "title": "Zeit ohne Konjugation",
+        "body": "了 le zeigt Abgeschlossenes, 过 guo Erfahrung („schon einmal“), 正在 zhèng zài Verlauf, 会 huì oder 要 yào Zukunft.",
+        "examples": [
+          {
+            "script": "我吃了。",
+            "romanization": "wǒ chī le",
+            "meaning": "Ich habe gegessen."
+          },
+          {
+            "script": "我去过北京。",
+            "romanization": "wǒ qù guo běi jīng",
+            "meaning": "Ich war schon in Peking."
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Das Wochenende",
+        "setting": "Ihr erzählt euch vom Wochenende.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "你昨天做了什么？",
+            "romanization": "nǐ zuó tiān zuò le shén me",
+            "meaning": "Was hast du gestern gemacht?"
+          },
+          {
+            "role": "B",
+            "script": "我去看电影了。",
+            "romanization": "wǒ qù kàn diàn yǐng le",
+            "meaning": "Ich war im Kino."
+          },
+          {
+            "role": "A",
+            "script": "明天你做什么？",
+            "romanization": "míng tiān nǐ zuò shén me",
+            "meaning": "Und was machst du morgen?"
+          },
+          {
+            "role": "B",
+            "script": "明天我和你一起学习！",
+            "romanization": "míng tiān wǒ hé nǐ yì qǐ xué xí",
+            "meaning": "Morgen lerne ich mit dir!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zh-u12",
+      "order": 12,
+      "title": "Vergleichen & planen",
+      "subtitle": "Besser, mehr, müssen, möchten",
+      "icon": "chart.bar.fill",
+      "color": "orchid",
+      "lessons": [
+        {
+          "id": "zh-u12-l1",
+          "title": "Besser & mehr",
+          "minutes": 3,
+          "wordIDs": [
+            "w-zh-besser",
+            "w-zh-mehr",
+            "w-zh-weniger"
+          ],
+          "sentenceIDs": [
+            "s-zh-u12-01",
+            "s-zh-u12-05"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "toneDiscrimination",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "zh-u12-l2",
+          "title": "Am besten",
+          "minutes": 3,
+          "wordIDs": [
+            "w-zh-am_besten",
+            "w-zh-als_vergleich",
+            "w-zh-gleich"
+          ],
+          "sentenceIDs": [
+            "s-zh-u12-02",
+            "s-zh-u12-06"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "zh-u12-l3",
+          "title": "Gleich & anders",
+          "minutes": 3,
+          "wordIDs": [
+            "w-zh-anders",
+            "w-zh-interessant",
+            "w-zh-schwierig"
+          ],
+          "sentenceIDs": [
+            "s-zh-u12-03"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "toneDiscrimination",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "zh-u12-l4",
+          "title": "Müssen & möchten",
+          "minutes": 3,
+          "wordIDs": [
+            "w-zh-einfach",
+            "w-zh-muessen",
+            "w-zh-moechten"
+          ],
+          "sentenceIDs": [
+            "s-zh-u12-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
+            "speakRepeat"
+          ]
+        }
+      ],
+      "level": "A2",
+      "goal": "Ich kann vergleichen und Pläne machen.",
+      "tip": {
+        "title": "Vergleichen mit 比",
+        "body": "A 比 bǐ B + Adjektiv: 茶比咖啡好 (Tee ist besser als Kaffee). 最 zuì = am meisten. 一样 = gleich.",
+        "examples": [
+          {
+            "script": "茶比咖啡好。",
+            "romanization": "chá bǐ kā fēi hǎo",
+            "meaning": "Tee ist besser als Kaffee."
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Pläne fürs Date",
+        "setting": "Ihr plant den Abend.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "看电影还是去饭馆？",
+            "romanization": "kàn diàn yǐng hái shì qù fàn guǎn",
+            "meaning": "Kino oder Restaurant?"
+          },
+          {
+            "role": "B",
+            "script": "饭馆更好。",
+            "romanization": "fàn guǎn gèng hǎo",
+            "meaning": "Restaurant ist besser."
+          },
+          {
+            "role": "A",
+            "script": "我们七点必须到。",
+            "romanization": "wǒ men qī diǎn bì xū dào",
+            "meaning": "Wir müssen um sieben dort sein."
+          },
+          {
+            "role": "B",
+            "script": "太好了，我很期待！",
+            "romanization": "tài hǎo le, wǒ hěn qī dài",
+            "meaning": "Perfekt, ich freue mich!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zh-u13",
+      "order": 13,
+      "title": "Erzählen & Meinung",
+      "subtitle": "Weil, wenn, aber, deshalb",
+      "icon": "text.bubble.fill",
+      "color": "deepblue",
+      "lessons": [
+        {
+          "id": "zh-u13-l1",
+          "title": "Ich denke …",
+          "minutes": 3,
+          "wordIDs": [
+            "w-zh-ich_denke",
+            "w-zh-weil",
+            "w-zh-deshalb"
+          ],
+          "sentenceIDs": [
+            "s-zh-u13-01",
+            "s-zh-u13-05"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "toneDiscrimination",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "zh-u13-l2",
+          "title": "Weil & deshalb",
+          "minutes": 3,
+          "wordIDs": [
+            "w-zh-wenn",
+            "w-zh-aber",
+            "w-zh-vielleicht"
+          ],
+          "sentenceIDs": [
+            "s-zh-u13-02",
+            "s-zh-u13-06"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "zh-u13-l3",
+          "title": "Wenn & aber",
+          "minutes": 3,
+          "wordIDs": [
+            "w-zh-natuerlich",
+            "w-zh-meinung",
+            "w-zh-erfahrung"
+          ],
+          "sentenceIDs": [
+            "s-zh-u13-03"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "toneDiscrimination",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "zh-u13-l4",
+          "title": "Erzählen",
+          "minutes": 3,
+          "wordIDs": [
+            "w-zh-erzaehlen",
+            "w-zh-geschichte",
+            "w-zh-reise"
+          ],
+          "sentenceIDs": [
+            "s-zh-u13-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
+            "speakRepeat"
+          ]
+        }
+      ],
+      "level": "B1",
+      "goal": "Ich kann erzählen, begründen und meine Meinung sagen.",
+      "tip": {
+        "title": "Paarwörter für Sätze",
+        "body": "因为 … 所以 … (weil … deshalb), 如果 … 就 … (wenn … dann), 虽然 … 但是 … (obwohl … aber). Beide Teile werden oft zusammen benutzt.",
+        "examples": [
+          {
+            "script": "如果下雨，我们就在家。",
+            "romanization": "rú guǒ xià yǔ, wǒ men jiù zài jiā",
+            "meaning": "Wenn es regnet, bleiben wir zu Hause."
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Warum lernst du?",
+        "setting": "Ein ruhiger Abend zu zweit.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "你为什么学这门语言？",
+            "romanization": "nǐ wèi shén me xué zhè mén yǔ yán",
+            "meaning": "Warum lernst du diese Sprache?"
+          },
+          {
+            "role": "B",
+            "script": "因为我想去旅行。",
+            "romanization": "yīn wèi wǒ xiǎng qù lǚ xíng",
+            "meaning": "Weil ich reisen möchte."
+          },
+          {
+            "role": "A",
+            "script": "难吗？",
+            "romanization": "nán ma",
+            "meaning": "Ist es schwierig?"
+          },
+          {
+            "role": "B",
+            "script": "有一点，但是很好玩。",
+            "romanization": "yǒu yì diǎn, dàn shì hěn hǎo wán",
+            "meaning": "Ein bisschen, aber es macht Spaß."
+          }
+        ]
+      }
     }
   ]
 }

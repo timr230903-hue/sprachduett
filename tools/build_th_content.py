@@ -17,8 +17,10 @@ import unicodedata
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
+import th_course  # noqa: E402
 import th_data  # noqa: E402
 import th_story  # noqa: E402
+import writing_prompts  # noqa: E402
 
 OUT = ROOT / "Content" / "th"
 LEGACY = ROOT / "tools" / "legacy" / "thai_v1.json"
@@ -209,6 +211,86 @@ def build_units(topic_items, sentence_ids):
     return units
 
 
+def apply_course(words, sentences, units, by_script):
+    """Stufen, Tipps, Dialoge, neue A2/B1-Einheiten und den Schrift-Kurs (A0) ergänzen."""
+    C = th_course
+    legacy = json.loads(LEGACY.read_text())
+    scenes = {sc["id"]: sc for sc in legacy["scenes"]}
+    for (uid, level, title, subtitle, icon, color, lesson_titles, rows_words, rows_sent) in C.NEW_UNITS:
+        ids = []
+        for n, (script, roman, meaning) in enumerate(rows_words, 1):
+            if script in by_script:
+                ids.append(by_script[script])
+                continue
+            roman = nfc(roman)
+            wid = f"w-{uid}-{n:02d}"
+            words.append({"id": wid, "script": script, "romanization": roman, "tones": tones(roman), "meaning": meaning,
+                          "category": uid, "note": None, "audio": None, "reviewed": False})
+            by_script[script] = wid
+            ids.append(wid)
+        sids = []
+        for n, (thai, roman, meaning) in enumerate(rows_sent, 1):
+            parts, romans = thai.split("|"), nfc(roman).split()
+            if len(parts) != len(romans):
+                raise SystemExit(f"Token-Anzahl passt nicht: {thai} / {roman}")
+            sid = f"s-{uid}-{n:02d}"
+            sentences.append({"id": sid, "script": "".join(parts), "romanization": " ".join(romans), "meaning": meaning,
+                              "tokens": [{"script": a, "romanization": b} for a, b in zip(parts, romans)],
+                              "wordIDs": [by_script[p] for p in dict.fromkeys(parts) if p in by_script],
+                              "note": None, "audio": None, "reviewed": False})
+            sids.append(sid)
+        groups = chunk(ids, len(lesson_titles))
+        lessons = []
+        for i, (lt, group) in enumerate(zip(lesson_titles, groups), 1):
+            lessons.append({"id": f"{uid}-l{i}", "title": lt, "minutes": 4, "wordIDs": group,
+                            "sentenceIDs": [sids[(i - 1) * 2 % len(sids)], sids[((i - 1) * 2 + 1) % len(sids)]],
+                            "exerciseTypes": []})
+        units.append({"id": uid, "order": int(uid[1:]), "title": title, "subtitle": subtitle, "icon": icon,
+                      "color": color, "lessons": lessons, "level": level})
+    for u in units:
+        u.setdefault("level", C.LEVELS.get(u["id"], "A1"))
+        u["goal"] = C.GOALS.get(u["id"])
+        tip = C.TIPS.get(u["id"])
+        u["tip"] = {"title": tip[0], "body": tip[1], "examples": [{**e, "romanization": nfc(e["romanization"])} for e in tip[2]]} if tip else None
+        scene_id = C.DIALOGUES.get(u["id"])
+        u["dialogue"] = None
+        if scene_id:
+            sc = scenes[scene_id]
+            lines = []
+            for line in sc["lines"]:
+                roman = line["roman"]
+                for a, b in C.DIALOGUE_FIXES.items():
+                    roman = roman.replace(a, b)
+                lines.append({"role": line["role"].upper(), "script": line["thai"], "romanization": nfc(roman),
+                              "meaning": line["german"]})
+            u["dialogue"] = {"title": sc["title"], "setting": sc["setting"], "lines": lines}
+        advanced = u["level"] in ("A2", "B1", "B2", "C1")
+        for i, lesson in enumerate(u["lessons"]):
+            kinds = ["flashcard", "multipleChoice", "listenSelect", "scriptRecognition"]
+            if u.get("id") == "u15" or i % 2 == 1:
+                kinds.append("toneDiscrimination")
+            kinds += ["typeAnswer", "wordOrder", "cloze"]
+            if advanced:
+                kinds += ["dictation", "translate"]
+            if u["dialogue"] and i == len(u["lessons"]) - 1:
+                kinds.append("dialogue")
+            kinds.append("speakRepeat")
+            lesson["exerciseTypes"] = kinds
+    # Schrift-Kurs A0
+    script_lessons = []
+    for lid, title, char_ids in C.SCRIPT_LESSONS:
+        script_lessons.append({"id": lid, "title": title, "minutes": 4, "wordIDs": [], "sentenceIDs": [],
+                               "exerciseTypes": ["trace", "letterSound"], "characterIDs": char_ids})
+    first_tip = C.TIPS["a0-1"]
+    units.insert(0, {"id": "a0", "order": 0, "title": "Thai-Schrift", "subtitle": "Konsonanten, Vokale und Tonzeichen",
+                     "icon": "character.book.closed.fill", "color": "deepblue", "lessons": script_lessons, "level": "A0",
+                     "goal": "Ich kann Thai-Zeichen erkennen und ihren Laut nennen.",
+                     "tip": {"title": first_tip[0], "body": first_tip[1],
+                             "examples": [{**e, "romanization": nfc(e["romanization"])} for e in first_tip[2]]},
+                     "dialogue": None})
+    return units
+
+
 def write(name, payload):
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / name).write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
@@ -218,6 +300,7 @@ def main():
     words, topic_items, by_script = build_words()
     sentences, sentence_ids = build_sentences(by_script)
     units = build_units(topic_items, sentence_ids)
+    units = apply_course(words, sentences, units, by_script)
     write("manifest.json", {
         "id": "th-de",
         "schemaVersion": SCHEMA_VERSION,
@@ -238,6 +321,7 @@ def main():
             "story": "story.json",
             "tones": "tones.json",
             "script": "script.json",
+            "writing": "writing.json",
         },
         "reviewed": False,
     })
@@ -247,6 +331,7 @@ def main():
     write("tones.json", {"schemaVersion": SCHEMA_VERSION, **th_data.tones_payload(by_script)})
     write("script.json", {"schemaVersion": SCHEMA_VERSION, "characters": th_data.SCRIPT})
     write("story.json", {"schemaVersion": SCHEMA_VERSION, "chapters": th_story.chapters()})
+    write("writing.json", writing_prompts.payload())
     import build_multi_content  # Index über alle Packs neu schreiben
     build_multi_content.write_index()
     used = {w for u in units for l in u["lessons"] for w in l["wordIDs"]}

@@ -24,6 +24,7 @@ public struct PackManifest: Codable, Sendable, Hashable {
         public var story: String
         public var tones: String?
         public var script: String?
+        public var writing: String?
     }
     public var id: String
     public var schemaVersion: Int
@@ -141,6 +142,18 @@ public enum ExerciseKind: String, Codable, Sendable, CaseIterable, Hashable {
     case toneDiscrimination
     case cloze
     case speakRepeat
+    /// Bedeutung sehen, Antwort selbst tippen.
+    case typeAnswer
+    /// Satz hören und aufschreiben.
+    case dictation
+    /// Ganzen Satz Deutsch → Zielsprache tippen.
+    case translate
+    /// Dialog: die passende nächste Zeile wählen.
+    case dialogue
+    /// Buchstabe/Zeichen ↔ Laut.
+    case letterSound
+    /// Zeichen nachzeichnen.
+    case trace
 
     public var germanName: String {
         switch self {
@@ -152,6 +165,12 @@ public enum ExerciseKind: String, Codable, Sendable, CaseIterable, Hashable {
         case .toneDiscrimination: "Töne unterscheiden"
         case .cloze: "Lückentext"
         case .speakRepeat: "Nachsprechen"
+        case .typeAnswer: "Eintippen"
+        case .dictation: "Diktat"
+        case .translate: "Übersetzen"
+        case .dialogue: "Dialog"
+        case .letterSound: "Buchstaben & Laute"
+        case .trace: "Nachzeichnen"
         }
     }
 }
@@ -163,6 +182,42 @@ public struct Lesson: Codable, Sendable, Hashable, Identifiable {
     public var wordIDs: [String]
     public var sentenceIDs: [String]
     public var exerciseTypes: [ExerciseKind]
+    /// Schrift-Kurs: Zeichen dieser Lektion (IDs aus script.json).
+    public var characterIDs: [String]?
+}
+
+/// Kurze Grammatik- oder Aussprache-Erklärung zu einer Einheit.
+public struct Tip: Codable, Sendable, Hashable {
+    public struct Example: Codable, Sendable, Hashable {
+        public var script: String
+        public var romanization: String
+        public var meaning: String
+    }
+    public var title: String
+    public var body: String
+    public var examples: [Example]
+}
+
+public struct DialogueLine: Codable, Sendable, Hashable {
+    public var role: StoryRole
+    public var script: String
+    public var romanization: String
+    public var meaning: String
+}
+
+public struct Dialogue: Codable, Sendable, Hashable {
+    public var title: String
+    public var setting: String
+    public var lines: [DialogueLine]
+}
+
+/// Schreibaufgabe, die der Partner korrigiert.
+public struct WritingPrompt: Codable, Sendable, Hashable, Identifiable {
+    public var id: String
+    public var level: String
+    public var title: String
+    public var prompt: String
+    public var hints: [String]
 }
 
 public struct Unit: Codable, Sendable, Hashable, Identifiable {
@@ -173,6 +228,15 @@ public struct Unit: Codable, Sendable, Hashable, Identifiable {
     public var icon: String
     public var color: String
     public var lessons: [Lesson]
+    /// GER-Stufe: A0 (Schrift & Aussprache), A1, A2, B1, B2, C1. Nil = A1.
+    public var level: String?
+    /// Lernziel („Ich kann …“).
+    public var goal: String?
+    public var tip: Tip?
+    public var dialogue: Dialogue?
+
+    public var cefr: String { level ?? "A1" }
+    public var isScriptCourse: Bool { cefr == "A0" }
 }
 
 // MARK: - Töne & Schrift
@@ -286,4 +350,5 @@ struct SentencesFile: Codable { var schemaVersion: Int; var sentences: [Sentence
 struct UnitsFile: Codable { var schemaVersion: Int; var units: [Unit] }
 struct StoryFile: Codable { var schemaVersion: Int; var chapters: [StoryChapter] }
 struct ScriptFile: Codable { var schemaVersion: Int; var characters: [ScriptCharacter] }
+struct WritingFile: Codable { var schemaVersion: Int; var prompts: [WritingPrompt] }
 struct TonesFile: Codable { var schemaVersion: Int; var tones: [ToneInfo]; var minimalPairs: [MinimalPair] }

@@ -37,6 +37,134 @@
             "type": "string",
             "minLength": 1
           },
+          "level": {
+            "enum": [
+              "A0",
+              "A1",
+              "A2",
+              "B1",
+              "B2",
+              "C1"
+            ]
+          },
+          "goal": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "tip": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "body": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "examples": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "script": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "romanization": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "meaning": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "required": [
+                        "script",
+                        "romanization",
+                        "meaning"
+                      ]
+                    }
+                  }
+                },
+                "required": [
+                  "title",
+                  "body",
+                  "examples"
+                ]
+              }
+            ]
+          },
+          "dialogue": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "setting": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "lines": {
+                    "type": "array",
+                    "minItems": 2,
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "role": {
+                          "enum": [
+                            "A",
+                            "B"
+                          ]
+                        },
+                        "script": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "romanization": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "meaning": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "required": [
+                        "role",
+                        "script",
+                        "romanization",
+                        "meaning"
+                      ]
+                    }
+                  }
+                },
+                "required": [
+                  "title",
+                  "setting",
+                  "lines"
+                ]
+              }
+            ]
+          },
           "lessons": {
             "type": "array",
             "minItems": 1,
@@ -59,7 +187,6 @@
                 },
                 "wordIDs": {
                   "type": "array",
-                  "minItems": 1,
                   "items": {
                     "type": "string",
                     "pattern": "^[A-Za-z0-9][A-Za-z0-9_.\\-]*$"
@@ -84,8 +211,21 @@
                       "scriptRecognition",
                       "toneDiscrimination",
                       "cloze",
-                      "speakRepeat"
+                      "speakRepeat",
+                      "typeAnswer",
+                      "dictation",
+                      "translate",
+                      "dialogue",
+                      "letterSound",
+                      "trace"
                     ]
+                  }
+                },
+                "characterIDs": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_.\\-]*$"
                   }
                 }
               },

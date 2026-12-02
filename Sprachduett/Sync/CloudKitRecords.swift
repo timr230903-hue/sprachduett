@@ -9,6 +9,8 @@ enum CloudKitRecordType {
     static let duelResult = "DuelResult"
     static let storyTurn = "StoryTurn"
     static let nudge = "Nudge"
+    static let writing = "Writing"
+    static let feedback = "WritingFeedback"
 }
 
 enum CloudKitMapping {
@@ -71,6 +73,24 @@ enum CloudKitMapping {
             r["message"] = n.message
             r["createdAt"] = n.createdAt
             return r
+        case .writing(let w):
+            let r = CKRecord(recordType: CloudKitRecordType.writing, recordID: id)
+            r["writingID"] = w.id
+            r["packID"] = w.packID
+            r["promptID"] = w.promptID
+            r["authorID"] = w.authorID
+            r["text"] = w.text
+            r["createdAt"] = w.createdAt
+            return r
+        case .feedback(let f):
+            let r = CKRecord(recordType: CloudKitRecordType.feedback, recordID: id)
+            r["writingID"] = f.writingID
+            r["reviewerID"] = f.reviewerID
+            r["stars"] = f.stars
+            r["correctedText"] = f.correctedText
+            r["comment"] = f.comment
+            r["createdAt"] = f.createdAt
+            return r
         }
     }
 
@@ -128,6 +148,18 @@ enum CloudKitMapping {
                 toMemberID: r["toMemberID"] as? String ?? "",
                 kind: NudgeRecord.Kind(rawValue: r["kind"] as? String ?? "") ?? .nudge,
                 message: r["message"] as? String ?? "",
+                createdAt: r["createdAt"] as? Date ?? .now))
+        case CloudKitRecordType.writing:
+            guard let id = r["writingID"] as? String else { return nil }
+            return .writing(WritingRecord(
+                id: id, packID: r["packID"] as? String ?? "th-de", promptID: r["promptID"] as? String ?? "",
+                authorID: r["authorID"] as? String ?? "", text: r["text"] as? String ?? "",
+                createdAt: r["createdAt"] as? Date ?? .now))
+        case CloudKitRecordType.feedback:
+            guard let wid = r["writingID"] as? String, let reviewer = r["reviewerID"] as? String else { return nil }
+            return .feedback(WritingFeedbackRecord(
+                writingID: wid, reviewerID: reviewer, stars: int(r["stars"]) ?? 0,
+                correctedText: r["correctedText"] as? String ?? "", comment: r["comment"] as? String ?? "",
                 createdAt: r["createdAt"] as? Date ?? .now))
         default:
             return nil

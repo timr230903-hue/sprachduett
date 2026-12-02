@@ -49,6 +49,13 @@ final class SmokeUITests: XCTestCase {
                 app.buttons["flashcard.next"].tap()
             } else if app.buttons["option.0"].exists {
                 app.buttons["option.0"].tap()
+            } else if app.textFields["typing.field"].exists {
+                let field = app.textFields["typing.field"]
+                field.tap()
+                field.typeText("x")
+                tapWhenReady(app.buttons["typing.check"])
+            } else if app.buttons["trace.next"].exists {
+                app.buttons["trace.next"].tap()
             } else if app.buttons["tile.0"].exists {
                 var i = 0
                 while app.buttons["tile.\(i)"].exists {

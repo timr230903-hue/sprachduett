@@ -204,7 +204,7 @@ struct DeveloperSection: View {
                 Task { await model.afterActivity() }
             }
             Button("Alle Lektionen freischalten") {
-                for lesson in model.pack.allLessons.prefix(model.pack.allLessons.count - 1) {
+                for lesson in model.pack.pathLessons.prefix(model.pack.pathLessons.count - 1) {
                     _ = model.progress.completeLesson(lesson, answers: [], mistakes: 1, seconds: 0, newItemIDs: [],
                                                       coupleStreak: 0, pack: model.pack)
                 }

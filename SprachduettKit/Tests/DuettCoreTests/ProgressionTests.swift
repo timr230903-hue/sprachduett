@@ -198,3 +198,21 @@ struct PerLanguageCoupleTests {
         #expect(snap.storyTurns(packID: "zh-de").isEmpty)
     }
 }
+
+@Suite("Schreiben zu zweit")
+struct WritingExchangeTests {
+    @Test func feedbackIsLinkedAndOldCacheDecodes() throws {
+        var snap = CoupleSnapshot()
+        snap.upsert(writing: WritingRecord(id: "w1", packID: "ru-de", promptID: "w-a1-1", authorID: "a", text: "Привет", createdAt: .now))
+        snap.upsert(feedback: WritingFeedbackRecord(writingID: "w1", reviewerID: "b", stars: 4, correctedText: "Привет!",
+                                                    comment: "Super", createdAt: .now))
+        #expect(snap.writings(packID: "ru-de").count == 1)
+        #expect(snap.writings(packID: "th-de").isEmpty)
+        #expect(snap.feedback(for: "w1")?.stars == 4)
+        let old = Data(#"{"members":[],"duels":[],"duelResults":[],"storyTurns":[],"nudges":[]}"#.utf8)
+        let decoded = try JSONDecoder().decode(CoupleSnapshot.self, from: old)
+        #expect(decoded.writings.isEmpty)
+        let roundTrip = try JSONDecoder().decode(CoupleSnapshot.self, from: JSONEncoder().encode(snap))
+        #expect(roundTrip == snap)
+    }
+}

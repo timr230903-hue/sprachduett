@@ -2,6 +2,133 @@
   "schemaVersion": 1,
   "units": [
     {
+      "id": "ru-a0",
+      "order": 0,
+      "title": "Kyrillisch",
+      "subtitle": "Buchstaben und Laute",
+      "icon": "character.book.closed.fill",
+      "color": "deepblue",
+      "level": "A0",
+      "goal": "Ich kann die Schrift lesen und die Laute zuordnen.",
+      "tip": {
+        "title": "Das kyrillische Alphabet",
+        "body": "33 Buchstaben – einige sehen aus wie lateinische, klingen aber anders: Р = r, Н = n, В = w, С = s. Lerne sie in kleinen Gruppen.",
+        "examples": [
+          {
+            "script": "Р",
+            "romanization": "r",
+            "meaning": "wie r"
+          },
+          {
+            "script": "Н",
+            "romanization": "n",
+            "meaning": "wie n"
+          }
+        ]
+      },
+      "dialogue": null,
+      "lessons": [
+        {
+          "id": "ru-a0-1",
+          "title": "Wie im Deutschen",
+          "minutes": 4,
+          "wordIDs": [],
+          "sentenceIDs": [],
+          "exerciseTypes": [
+            "trace",
+            "letterSound"
+          ],
+          "characterIDs": [
+            "ch-ru-a",
+            "ch-ru-k",
+            "ch-ru-m",
+            "ch-ru-o",
+            "ch-ru-t"
+          ]
+        },
+        {
+          "id": "ru-a0-2",
+          "title": "Falsche Freunde",
+          "minutes": 4,
+          "wordIDs": [],
+          "sentenceIDs": [],
+          "exerciseTypes": [
+            "trace",
+            "letterSound"
+          ],
+          "characterIDs": [
+            "ch-ru-v",
+            "ch-ru-ye",
+            "ch-ru-n",
+            "ch-ru-r",
+            "ch-ru-s",
+            "ch-ru-u",
+            "ch-ru-kh"
+          ]
+        },
+        {
+          "id": "ru-a0-3",
+          "title": "Neue Buchstaben I",
+          "minutes": 4,
+          "wordIDs": [],
+          "sentenceIDs": [],
+          "exerciseTypes": [
+            "trace",
+            "letterSound"
+          ],
+          "characterIDs": [
+            "ch-ru-b",
+            "ch-ru-g",
+            "ch-ru-d",
+            "ch-ru-z",
+            "ch-ru-i",
+            "ch-ru-l",
+            "ch-ru-p"
+          ]
+        },
+        {
+          "id": "ru-a0-4",
+          "title": "Neue Buchstaben II",
+          "minutes": 4,
+          "wordIDs": [],
+          "sentenceIDs": [],
+          "exerciseTypes": [
+            "trace",
+            "letterSound"
+          ],
+          "characterIDs": [
+            "ch-ru-f",
+            "ch-ru-zh",
+            "ch-ru-ts",
+            "ch-ru-ch",
+            "ch-ru-sh",
+            "ch-ru-shch",
+            "ch-ru-y_short"
+          ]
+        },
+        {
+          "id": "ru-a0-5",
+          "title": "Vokale & Zeichen",
+          "minutes": 4,
+          "wordIDs": [],
+          "sentenceIDs": [],
+          "exerciseTypes": [
+            "trace",
+            "letterSound"
+          ],
+          "characterIDs": [
+            "ch-ru-yo",
+            "ch-ru-e",
+            "ch-ru-yu",
+            "ch-ru-ya",
+            "ch-ru-yery",
+            "ch-ru-hard",
+            "ch-ru-soft"
+          ]
+        }
+      ]
+    },
+    {
       "id": "ru-u01",
       "order": 1,
       "title": "Begrüßung",
@@ -27,6 +154,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -50,6 +178,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -73,6 +202,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -96,6 +226,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -119,12 +250,62 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann grüßen, danken und mich verabschieden.",
+      "tip": {
+        "title": "Du oder Sie?",
+        "body": "Привет ist locker, Здравствуйте höflich. Unter Freunden und Paaren sagt man ты (du), sonst вы (Sie).",
+        "examples": [
+          {
+            "script": "Привет!",
+            "romanization": "privet",
+            "meaning": "Hallo!"
+          },
+          {
+            "script": "Здравствуйте!",
+            "romanization": "zdravstvuyte",
+            "meaning": "Guten Tag!"
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Am Morgen",
+        "setting": "Ihr trefft euch beim Frühstück.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "Доброе утро!",
+            "romanization": "dobroye utro",
+            "meaning": "Guten Morgen!"
+          },
+          {
+            "role": "B",
+            "script": "Доброе утро! Как дела?",
+            "romanization": "dobroye utro! kak dela",
+            "meaning": "Guten Morgen! Wie geht's?"
+          },
+          {
+            "role": "A",
+            "script": "Хорошо, спасибо. А у тебя?",
+            "romanization": "khorosho, spasibo. a u tebya",
+            "meaning": "Gut, danke. Und dir?"
+          },
+          {
+            "role": "B",
+            "script": "Тоже хорошо!",
+            "romanization": "tozhe khorosho",
+            "meaning": "Auch gut!"
+          }
+        ]
+      }
     },
     {
       "id": "ru-u02",
@@ -153,6 +334,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -176,6 +358,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -199,6 +382,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -222,6 +406,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -245,12 +430,57 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann mich vorstellen und sagen, woher ich komme.",
+      "tip": {
+        "title": "Kein „sein“ im Präsens",
+        "body": "Russisch lässt „sein“ in der Gegenwart weg: Я студент – „Ich (bin) Student“. Herkunft: Я из Германии.",
+        "examples": [
+          {
+            "script": "Я из Германии.",
+            "romanization": "ya iz Germanii",
+            "meaning": "Ich komme aus Deutschland."
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Kennenlernen",
+        "setting": "Auf einer Party.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "Привет! Как тебя зовут?",
+            "romanization": "privet! kak tebya zovut",
+            "meaning": "Hallo! Wie heißt du?"
+          },
+          {
+            "role": "B",
+            "script": "Меня зовут Мия. А тебя?",
+            "romanization": "menya zovut Miya. a tebya",
+            "meaning": "Ich heiße Mia. Und du?"
+          },
+          {
+            "role": "A",
+            "script": "Я Бен. Откуда ты?",
+            "romanization": "ya Ben. otkuda ty",
+            "meaning": "Ich bin Ben. Woher kommst du?"
+          },
+          {
+            "role": "B",
+            "script": "Из Германии.",
+            "romanization": "iz Germanii",
+            "meaning": "Aus Deutschland."
+          }
+        ]
+      }
     },
     {
       "id": "ru-u03",
@@ -278,6 +508,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -301,6 +532,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -324,6 +556,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -347,6 +580,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -370,12 +604,32 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann zählen und nach Preisen fragen.",
+      "tip": {
+        "title": "Zahlen und Fälle",
+        "body": "Nach 2–4 steht das Nomen im Genitiv Singular, ab 5 im Genitiv Plural: два билета, пять билетов. Merk dir das erst einmal als Muster.",
+        "examples": [
+          {
+            "script": "два кофе",
+            "romanization": "dva kofe",
+            "meaning": "zwei Kaffee"
+          },
+          {
+            "script": "пять рублей",
+            "romanization": "pyat' rubley",
+            "meaning": "fünf Rubel"
+          }
+        ]
+      },
+      "dialogue": null
     },
     {
       "id": "ru-u04",
@@ -404,6 +658,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -428,6 +683,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -451,6 +707,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -474,6 +731,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -497,12 +755,57 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann im Café und Restaurant bestellen.",
+      "tip": {
+        "title": "Bitte mit пожалуйста",
+        "body": "Bestellen ist einfach: Ding + пожалуйста. Für „ich möchte“ sagt man Я хочу … oder höflicher Мне, пожалуйста, …",
+        "examples": [
+          {
+            "script": "Чай, пожалуйста.",
+            "romanization": "chay pozhaluysta",
+            "meaning": "Einen Tee, bitte."
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Im Café",
+        "setting": "Ihr bestellt etwas zu trinken.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "Что ты хочешь?",
+            "romanization": "chto ty khochesh'",
+            "meaning": "Was möchtest du?"
+          },
+          {
+            "role": "B",
+            "script": "Чай, пожалуйста.",
+            "romanization": "chay, pozhaluysta",
+            "meaning": "Einen Tee, bitte."
+          },
+          {
+            "role": "A",
+            "script": "С молоком?",
+            "romanization": "s molokom",
+            "meaning": "Mit Milch?"
+          },
+          {
+            "role": "B",
+            "script": "Нет, спасибо.",
+            "romanization": "net, spasibo",
+            "meaning": "Nein, danke."
+          }
+        ]
+      }
     },
     {
       "id": "ru-u05",
@@ -530,6 +833,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -553,6 +857,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -576,6 +881,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -598,6 +904,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -620,12 +927,32 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann über meine Familie sprechen.",
+      "tip": {
+        "title": "Mein, meine, mein",
+        "body": "Besitz richtet sich nach dem Geschlecht des Nomens: мой брат (m), моя сестра (w), моё имя (n).",
+        "examples": [
+          {
+            "script": "моя мама",
+            "romanization": "moya mama",
+            "meaning": "meine Mutter"
+          },
+          {
+            "script": "мой папа",
+            "romanization": "moy papa",
+            "meaning": "mein Vater"
+          }
+        ]
+      },
+      "dialogue": null
     },
     {
       "id": "ru-u06",
@@ -653,6 +980,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -676,6 +1004,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -699,6 +1028,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -721,6 +1051,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -743,12 +1074,27 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann sagen, wie ich mich fühle.",
+      "tip": {
+        "title": "Gefühle und Geschlecht",
+        "body": "Kurzformen von Adjektiven ändern sich mit dem Geschlecht: он рад, она рада (er/sie ist froh). Я устал (m) – Я устала (w).",
+        "examples": [
+          {
+            "script": "Я рада.",
+            "romanization": "ya rada",
+            "meaning": "Ich bin froh. (Frau)"
+          }
+        ]
+      },
+      "dialogue": null
     },
     {
       "id": "ru-u07",
@@ -776,8 +1122,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -799,8 +1148,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -822,8 +1174,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -845,8 +1200,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -868,12 +1226,59 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A2",
+      "goal": "Ich kann nach dem Weg fragen und Verkehrsmittel nutzen.",
+      "tip": {
+        "title": "Wo? – Где?",
+        "body": "Где …? fragt nach dem Ort. Richtung: налево (links), направо (rechts), прямо (geradeaus).",
+        "examples": [
+          {
+            "script": "Где метро?",
+            "romanization": "gde metro",
+            "meaning": "Wo ist die U-Bahn?"
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Verlaufen",
+        "setting": "Ihr sucht den Bahnhof.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "Извините, где вокзал?",
+            "romanization": "izvinite, gde vokzal",
+            "meaning": "Entschuldigung, wo ist der Bahnhof?"
+          },
+          {
+            "role": "B",
+            "script": "Прямо и потом налево.",
+            "romanization": "pryamo i potom nalevo",
+            "meaning": "Geradeaus und dann links."
+          },
+          {
+            "role": "A",
+            "script": "Это далеко?",
+            "romanization": "eto daleko",
+            "meaning": "Ist es weit?"
+          },
+          {
+            "role": "B",
+            "script": "Нет, близко.",
+            "romanization": "net, blizko",
+            "meaning": "Nein, es ist nah."
+          }
+        ]
+      }
     },
     {
       "id": "ru-u08",
@@ -902,8 +1307,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -925,8 +1333,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -948,8 +1359,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -971,8 +1385,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -994,12 +1411,29 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A2",
+      "goal": "Ich kann meinem Partner liebe Dinge sagen.",
+      "tip": {
+        "title": "Я тебя люблю",
+        "body": "Im Russischen steht das Objekt oft vor dem Verb: Я тебя люблю – wörtlich „Ich dich liebe“. Kosename: милый (m), милая (w).",
+        "examples": [
+          {
+            "script": "Я тебя люблю.",
+            "romanization": "ya tebya lyublyu",
+            "meaning": "Ich liebe dich."
+          }
+        ]
+      },
+      "dialogue": null
     },
     {
       "id": "ru-u09",
@@ -1027,8 +1461,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1050,8 +1487,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1073,8 +1513,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1096,8 +1539,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1119,12 +1565,59 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A2",
+      "goal": "Ich kann einkaufen und Farben und Größen nennen.",
+      "tip": {
+        "title": "Adjektive passen sich an",
+        "body": "Adjektive tragen die Endung des Nomens: красный шарф (m), красная сумка (w), красное платье (n).",
+        "examples": [
+          {
+            "script": "красная сумка",
+            "romanization": "krasnaya sumka",
+            "meaning": "rote Tasche"
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Auf dem Markt",
+        "setting": "Eine Tasche gefällt euch.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "Сколько это стоит?",
+            "romanization": "skol'ko eto stoit",
+            "meaning": "Was kostet das?"
+          },
+          {
+            "role": "B",
+            "script": "Пятьдесят.",
+            "romanization": "pyat'desyat",
+            "meaning": "Fünfzig."
+          },
+          {
+            "role": "A",
+            "script": "Это слишком дорого!",
+            "romanization": "eto slishkom dorogo",
+            "meaning": "Das ist zu teuer!"
+          },
+          {
+            "role": "B",
+            "script": "Ладно, сорок.",
+            "romanization": "ladno, sorok",
+            "meaning": "Okay, vierzig."
+          }
+        ]
+      }
     },
     {
       "id": "ru-u10",
@@ -1153,8 +1646,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1177,8 +1673,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1200,8 +1699,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1223,8 +1725,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1246,12 +1751,502 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A2",
+      "goal": "Ich kann über Zeit und meinen Alltag sprechen.",
+      "tip": {
+        "title": "Verben mit Personalendungen",
+        "body": "Verben ändern die Endung je nach Person: я работаю, ты работаешь, мы работаем.",
+        "examples": [
+          {
+            "script": "Я работаю.",
+            "romanization": "ya rabotayu",
+            "meaning": "Ich arbeite."
+          }
+        ]
+      },
+      "dialogue": null
+    },
+    {
+      "id": "ru-u11",
+      "order": 11,
+      "title": "Gestern & morgen",
+      "subtitle": "Vergangenheit und Zukunft",
+      "icon": "clock.arrow.circlepath",
+      "color": "lagoon",
+      "lessons": [
+        {
+          "id": "ru-u11-l1",
+          "title": "Schon & noch nicht",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-schon",
+            "w-ru-noch_nicht",
+            "w-ru-werden"
+          ],
+          "sentenceIDs": [
+            "s-ru-u11-01",
+            "s-ru-u11-05"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u11-l2",
+          "title": "Früher",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-gerade_jetzt",
+            "w-ru-frueher",
+            "w-ru-bald"
+          ],
+          "sentenceIDs": [
+            "s-ru-u11-02",
+            "s-ru-u11-06"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u11-l3",
+          "title": "Bald",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-letzte_woche",
+            "w-ru-naechste_woche",
+            "w-ru-war"
+          ],
+          "sentenceIDs": [
+            "s-ru-u11-03"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u11-l4",
+          "title": "Pläne",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-gemacht",
+            "w-ru-morgen_frueh",
+            "w-ru-plan"
+          ],
+          "sentenceIDs": [
+            "s-ru-u11-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
+            "speakRepeat"
+          ]
+        }
+      ],
+      "level": "A2",
+      "goal": "Ich kann über Vergangenes und Zukünftiges sprechen.",
+      "tip": {
+        "title": "Vergangenheit nach Geschlecht",
+        "body": "Die Vergangenheit endet auf -л (m), -ла (w), -ли (Plural): я был / я была, мы были. Zukunft: буду + Infinitiv.",
+        "examples": [
+          {
+            "script": "Я была дома.",
+            "romanization": "ya byla doma",
+            "meaning": "Ich war zu Hause. (Frau)"
+          },
+          {
+            "script": "Я буду учить.",
+            "romanization": "ya budu uchit'",
+            "meaning": "Ich werde lernen."
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Das Wochenende",
+        "setting": "Ihr erzählt euch vom Wochenende.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "Что ты делал вчера?",
+            "romanization": "chto ty delal vchera",
+            "meaning": "Was hast du gestern gemacht?"
+          },
+          {
+            "role": "B",
+            "script": "Я был в кино.",
+            "romanization": "ya byl v kino",
+            "meaning": "Ich war im Kino."
+          },
+          {
+            "role": "A",
+            "script": "А что ты будешь делать завтра?",
+            "romanization": "a chto ty budesh' delat' zavtra",
+            "meaning": "Und was machst du morgen?"
+          },
+          {
+            "role": "B",
+            "script": "Завтра я буду учиться с тобой!",
+            "romanization": "zavtra ya budu uchit'sya s toboy",
+            "meaning": "Morgen lerne ich mit dir!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ru-u12",
+      "order": 12,
+      "title": "Vergleichen & planen",
+      "subtitle": "Besser, mehr, müssen, möchten",
+      "icon": "chart.bar.fill",
+      "color": "orchid",
+      "lessons": [
+        {
+          "id": "ru-u12-l1",
+          "title": "Besser & mehr",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-besser",
+            "w-ru-mehr",
+            "w-ru-weniger"
+          ],
+          "sentenceIDs": [
+            "s-ru-u12-01",
+            "s-ru-u12-05"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u12-l2",
+          "title": "Am besten",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-am_besten",
+            "w-ru-als_vergleich",
+            "w-ru-gleich"
+          ],
+          "sentenceIDs": [
+            "s-ru-u12-02",
+            "s-ru-u12-06"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u12-l3",
+          "title": "Gleich & anders",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-anders",
+            "w-ru-interessant",
+            "w-ru-schwierig"
+          ],
+          "sentenceIDs": [
+            "s-ru-u12-03"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u12-l4",
+          "title": "Müssen & möchten",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-einfach",
+            "w-ru-muessen",
+            "w-ru-moechten"
+          ],
+          "sentenceIDs": [
+            "s-ru-u12-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
+            "speakRepeat"
+          ]
+        }
+      ],
+      "level": "A2",
+      "goal": "Ich kann vergleichen und Pläne machen.",
+      "tip": {
+        "title": "Vergleich mit чем",
+        "body": "Komparativ oft auf -ее oder unregelmäßig (лучше, больше). „Als“ heißt чем: лучше, чем кофе.",
+        "examples": [
+          {
+            "script": "Чай лучше, чем кофе.",
+            "romanization": "chay luchshe chem kofe",
+            "meaning": "Tee ist besser als Kaffee."
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Pläne fürs Date",
+        "setting": "Ihr plant den Abend.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "Кино или ресторан?",
+            "romanization": "kino ili restoran",
+            "meaning": "Kino oder Restaurant?"
+          },
+          {
+            "role": "B",
+            "script": "Ресторан лучше.",
+            "romanization": "restoran luchshe",
+            "meaning": "Restaurant ist besser."
+          },
+          {
+            "role": "A",
+            "script": "Нам надо быть там в семь.",
+            "romanization": "nam nado byt' tam v sem'",
+            "meaning": "Wir müssen um sieben dort sein."
+          },
+          {
+            "role": "B",
+            "script": "Отлично, я рада!",
+            "romanization": "otlichno, ya rada",
+            "meaning": "Perfekt, ich freue mich!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ru-u13",
+      "order": 13,
+      "title": "Erzählen & Meinung",
+      "subtitle": "Weil, wenn, aber, deshalb",
+      "icon": "text.bubble.fill",
+      "color": "deepblue",
+      "lessons": [
+        {
+          "id": "ru-u13-l1",
+          "title": "Ich denke …",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-ich_denke",
+            "w-ru-weil",
+            "w-ru-deshalb"
+          ],
+          "sentenceIDs": [
+            "s-ru-u13-01",
+            "s-ru-u13-05"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u13-l2",
+          "title": "Weil & deshalb",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-wenn",
+            "w-ru-aber",
+            "w-ru-vielleicht"
+          ],
+          "sentenceIDs": [
+            "s-ru-u13-02",
+            "s-ru-u13-06"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u13-l3",
+          "title": "Wenn & aber",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-natuerlich",
+            "w-ru-meinung",
+            "w-ru-erfahrung"
+          ],
+          "sentenceIDs": [
+            "s-ru-u13-03"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u13-l4",
+          "title": "Erzählen",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-erzaehlen",
+            "w-ru-geschichte",
+            "w-ru-reise"
+          ],
+          "sentenceIDs": [
+            "s-ru-u13-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
+            "speakRepeat"
+          ]
+        }
+      ],
+      "level": "B1",
+      "goal": "Ich kann erzählen, begründen und meine Meinung sagen.",
+      "tip": {
+        "title": "Sätze verbinden",
+        "body": "потому что (weil), поэтому (deshalb), если (wenn), но (aber). Vor что und но steht ein Komma.",
+        "examples": [
+          {
+            "script": "Я учу русский, потому что люблю тебя.",
+            "romanization": "ya uchu russkiy potomu chto lyublyu tebya",
+            "meaning": "Ich lerne Russisch, weil ich dich liebe."
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Warum lernst du?",
+        "setting": "Ein ruhiger Abend zu zweit.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "Почему ты учишь этот язык?",
+            "romanization": "pochemu ty uchish' etot yazyk",
+            "meaning": "Warum lernst du diese Sprache?"
+          },
+          {
+            "role": "B",
+            "script": "Потому что я хочу путешествовать.",
+            "romanization": "potomu chto ya khochu puteshestvovat'",
+            "meaning": "Weil ich reisen möchte."
+          },
+          {
+            "role": "A",
+            "script": "Это трудно?",
+            "romanization": "eto trudno",
+            "meaning": "Ist es schwierig?"
+          },
+          {
+            "role": "B",
+            "script": "Немного, но это весело.",
+            "romanization": "nemnogo, no eto veselo",
+            "meaning": "Ein bisschen, aber es macht Spaß."
+          }
+        ]
+      }
     }
   ]
 }

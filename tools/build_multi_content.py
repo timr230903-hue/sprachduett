@@ -11,7 +11,12 @@ import unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+import multi_course as K  # noqa: E402
 import multi_data as D  # noqa: E402
+import writing_prompts  # noqa: E402
+
+ALL_UNITS = D.UNITS + K.NEW_UNITS
+ALL_SENTENCES = {**D.SENTENCES, **K.NEW_SENTENCES}
 
 CONTENT = ROOT / "Content"
 SCHEMA_VERSION = 1
@@ -60,7 +65,7 @@ def build(lang):
     out = CONTENT / lang
     out.mkdir(parents=True, exist_ok=True)
     words, by_script, units = [], {}, []
-    for order, (uid, title, subtitle, icon, color, lesson_titles, concepts) in enumerate(D.UNITS, 1):
+    for order, (uid, title, subtitle, icon, color, lesson_titles, concepts) in enumerate(ALL_UNITS, 1):
         ids = []
         for concept in concepts:
             script, roman = entry(lang, concept)
@@ -79,6 +84,9 @@ def build(lang):
             end = start + size + (1 if i < rest else 0)
             groups.append(ids[start:end])
             start = end
+        level = K.LEVELS[uid]
+        advanced = level != "A1"
+        dlg = K.DIALOGUES.get(uid)
         lessons = []
         for i, (lt, group) in enumerate(zip(lesson_titles, groups), 1):
             kinds = ["flashcard", "multipleChoice", "listenSelect"]
@@ -86,14 +94,30 @@ def build(lang):
                 kinds.append("scriptRecognition")
             if meta["hasTones"] and i % 2 == 1:
                 kinds.append("toneDiscrimination")
-            kinds += ["wordOrder", "cloze", "speakRepeat"]
+            kinds += ["typeAnswer", "wordOrder", "cloze"]
+            if advanced:
+                kinds += ["dictation", "translate"]
+            if dlg and i == len(lesson_titles):
+                kinds.append("dialogue")
+            kinds.append("speakRepeat")
             lessons.append({"id": f"{lang}-{uid}-l{i}", "title": lt, "minutes": 3 if len(group) <= 4 else 4,
                             "wordIDs": group, "sentenceIDs": [], "exerciseTypes": kinds})
+        tip = K.TIPS[lang].get(uid)
+        dialogue = None
+        if dlg:
+            dlines = []
+            for role, de, ru, en, zh in dlg[2]:
+                s_, r_ = (ru if lang == "ru" else (en, en) if lang == "en" else (zh[0], nfc(zh[1])))
+                dlines.append({"role": role, "script": s_, "romanization": r_, "meaning": de})
+            dialogue = {"title": dlg[0], "setting": dlg[1], "lines": dlines}
         units.append({"id": f"{lang}-{uid}", "order": order, "title": title, "subtitle": subtitle,
-                      "icon": icon, "color": color, "lessons": lessons})
+                      "icon": icon, "color": color, "lessons": lessons, "level": level, "goal": K.GOALS[uid],
+                      "tip": {"title": tip[0], "body": tip[1],
+                              "examples": [{**e, "romanization": nfc(e["romanization"])} for e in tip[2]]} if tip else None,
+                      "dialogue": dialogue})
 
     sentences = []
-    for uid, rows in D.SENTENCES.items():
+    for uid, rows in ALL_SENTENCES.items():
         unit = next(u for u in units if u["id"] == f"{lang}-{uid}")
         for n, (de, ru_t, ru_r, en_t, zh_t, zh_p) in enumerate(rows, 1):
             if lang == "ru":
@@ -157,8 +181,23 @@ def build(lang):
             "scenes": chapter_scenes, "reviewed": False,
         })
 
+    # Schrift-Kurs (A0)
+    if lang in K.SCRIPT_LESSONS:
+        a0_tip = K.TIPS[lang]["a0"]
+        units.insert(0, {
+            "id": f"{lang}-a0", "order": 0, "title": "Kyrillisch" if lang == "ru" else "Erste Schriftzeichen",
+            "subtitle": "Buchstaben und Laute" if lang == "ru" else "Hanzi Schritt für Schritt",
+            "icon": "character.book.closed.fill", "color": "deepblue", "level": "A0",
+            "goal": "Ich kann die Schrift lesen und die Laute zuordnen.",
+            "tip": {"title": a0_tip[0], "body": a0_tip[1],
+                    "examples": [{**e, "romanization": nfc(e["romanization"])} for e in a0_tip[2]]},
+            "dialogue": None,
+            "lessons": [{"id": f"{lang}-{lid}", "title": t, "minutes": 4, "wordIDs": [], "sentenceIDs": [],
+                         "exerciseTypes": ["trace", "letterSound"], "characterIDs": [f"ch-{lang}-{c}" for c in chars]}
+                        for lid, t, chars in K.SCRIPT_LESSONS[lang]]})
+
     files = {"words": "words.json", "sentences": "sentences.json", "units": "units.json", "story": "story.json",
-             "tones": None, "script": None}
+             "tones": None, "script": None, "writing": "writing.json"}
 
     def write(name, payload):
         (out / name).write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
@@ -167,6 +206,7 @@ def build(lang):
     write("sentences.json", {"schemaVersion": SCHEMA_VERSION, "sentences": sentences})
     write("units.json", {"schemaVersion": SCHEMA_VERSION, "units": units})
     write("story.json", {"schemaVersion": SCHEMA_VERSION, "chapters": chapters})
+    write("writing.json", writing_prompts.payload())
     if lang == "zh":
         files["tones"] = "tones.json"
         write("tones.json", {"schemaVersion": SCHEMA_VERSION,

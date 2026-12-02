@@ -2789,6 +2789,514 @@
       "note": null,
       "audio": null,
       "reviewed": false
+    },
+    {
+      "id": "w-zh-schon",
+      "script": "已经",
+      "romanization": "yǐ jīng",
+      "tones": [
+        "dipping",
+        "level"
+      ],
+      "meaning": "schon, bereits",
+      "category": "u11",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-noch_nicht",
+      "script": "还没",
+      "romanization": "hái méi",
+      "tones": [
+        "rising",
+        "rising"
+      ],
+      "meaning": "noch nicht",
+      "category": "u11",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-werden",
+      "script": "会",
+      "romanization": "huì",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "werden (Zukunft)",
+      "category": "u11",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-gerade_jetzt",
+      "script": "正在",
+      "romanization": "zhèng zài",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "meaning": "gerade, im Moment",
+      "category": "u11",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-frueher",
+      "script": "以前",
+      "romanization": "yǐ qián",
+      "tones": [
+        "dipping",
+        "rising"
+      ],
+      "meaning": "früher",
+      "category": "u11",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-bald",
+      "script": "很快",
+      "romanization": "hěn kuài",
+      "tones": [
+        "dipping",
+        "falling"
+      ],
+      "meaning": "bald",
+      "category": "u11",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-letzte_woche",
+      "script": "上个星期",
+      "romanization": "shàng ge xīng qī",
+      "tones": [
+        "falling",
+        "neutral",
+        "level",
+        "level"
+      ],
+      "meaning": "letzte Woche",
+      "category": "u11",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-naechste_woche",
+      "script": "下个星期",
+      "romanization": "xià ge xīng qī",
+      "tones": [
+        "falling",
+        "neutral",
+        "level",
+        "level"
+      ],
+      "meaning": "nächste Woche",
+      "category": "u11",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-war",
+      "script": "了",
+      "romanization": "le",
+      "tones": [
+        "neutral"
+      ],
+      "meaning": "war (Vergangenheit)",
+      "category": "u11",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-gemacht",
+      "script": "做了",
+      "romanization": "zuò le",
+      "tones": [
+        "falling",
+        "neutral"
+      ],
+      "meaning": "habe gemacht",
+      "category": "u11",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-morgen_frueh",
+      "script": "明天早上",
+      "romanization": "míng tiān zǎo shang",
+      "tones": [
+        "rising",
+        "level",
+        "dipping",
+        "neutral"
+      ],
+      "meaning": "morgen früh",
+      "category": "u11",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-plan",
+      "script": "计划",
+      "romanization": "jì huà",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "meaning": "Plan",
+      "category": "u11",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-besser",
+      "script": "更好",
+      "romanization": "gèng hǎo",
+      "tones": [
+        "falling",
+        "dipping"
+      ],
+      "meaning": "besser",
+      "category": "u12",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-mehr",
+      "script": "更多",
+      "romanization": "gèng duō",
+      "tones": [
+        "falling",
+        "level"
+      ],
+      "meaning": "mehr",
+      "category": "u12",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-weniger",
+      "script": "更少",
+      "romanization": "gèng shǎo",
+      "tones": [
+        "falling",
+        "dipping"
+      ],
+      "meaning": "weniger",
+      "category": "u12",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-am_besten",
+      "script": "最好",
+      "romanization": "zuì hǎo",
+      "tones": [
+        "falling",
+        "dipping"
+      ],
+      "meaning": "am besten",
+      "category": "u12",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-als_vergleich",
+      "script": "比",
+      "romanization": "bǐ",
+      "tones": [
+        "dipping"
+      ],
+      "meaning": "als (Vergleich)",
+      "category": "u12",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-gleich",
+      "script": "一样",
+      "romanization": "yí yàng",
+      "tones": [
+        "rising",
+        "falling"
+      ],
+      "meaning": "gleich, genauso",
+      "category": "u12",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-anders",
+      "script": "不一样",
+      "romanization": "bù yí yàng",
+      "tones": [
+        "falling",
+        "rising",
+        "falling"
+      ],
+      "meaning": "anders",
+      "category": "u12",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-interessant",
+      "script": "有意思",
+      "romanization": "yǒu yì si",
+      "tones": [
+        "dipping",
+        "falling",
+        "neutral"
+      ],
+      "meaning": "interessant",
+      "category": "u12",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-schwierig",
+      "script": "难",
+      "romanization": "nán",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "schwierig",
+      "category": "u12",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-einfach",
+      "script": "容易",
+      "romanization": "róng yì",
+      "tones": [
+        "rising",
+        "falling"
+      ],
+      "meaning": "einfach, leicht",
+      "category": "u12",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-muessen",
+      "script": "必须",
+      "romanization": "bì xū",
+      "tones": [
+        "falling",
+        "level"
+      ],
+      "meaning": "müssen",
+      "category": "u12",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-moechten",
+      "script": "想要",
+      "romanization": "xiǎng yào",
+      "tones": [
+        "dipping",
+        "falling"
+      ],
+      "meaning": "möchten, wollen",
+      "category": "u12",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-ich_denke",
+      "script": "我觉得",
+      "romanization": "wǒ jué de",
+      "tones": [
+        "dipping",
+        "rising",
+        "neutral"
+      ],
+      "meaning": "ich denke, dass",
+      "category": "u13",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-weil",
+      "script": "因为",
+      "romanization": "yīn wèi",
+      "tones": [
+        "level",
+        "falling"
+      ],
+      "meaning": "weil",
+      "category": "u13",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-deshalb",
+      "script": "所以",
+      "romanization": "suǒ yǐ",
+      "tones": [
+        "dipping",
+        "dipping"
+      ],
+      "meaning": "deshalb",
+      "category": "u13",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-wenn",
+      "script": "如果",
+      "romanization": "rú guǒ",
+      "tones": [
+        "rising",
+        "dipping"
+      ],
+      "meaning": "wenn, falls",
+      "category": "u13",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-aber",
+      "script": "但是",
+      "romanization": "dàn shì",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "meaning": "aber",
+      "category": "u13",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-vielleicht",
+      "script": "也许",
+      "romanization": "yě xǔ",
+      "tones": [
+        "dipping",
+        "dipping"
+      ],
+      "meaning": "vielleicht",
+      "category": "u13",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-natuerlich",
+      "script": "当然",
+      "romanization": "dāng rán",
+      "tones": [
+        "level",
+        "rising"
+      ],
+      "meaning": "natürlich",
+      "category": "u13",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-meinung",
+      "script": "意见",
+      "romanization": "yì jiàn",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "meaning": "Meinung",
+      "category": "u13",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-erfahrung",
+      "script": "经验",
+      "romanization": "jīng yàn",
+      "tones": [
+        "level",
+        "falling"
+      ],
+      "meaning": "Erfahrung",
+      "category": "u13",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-erzaehlen",
+      "script": "讲",
+      "romanization": "jiǎng",
+      "tones": [
+        "dipping"
+      ],
+      "meaning": "erzählen",
+      "category": "u13",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-geschichte",
+      "script": "故事",
+      "romanization": "gù shi",
+      "tones": [
+        "falling",
+        "neutral"
+      ],
+      "meaning": "Geschichte",
+      "category": "u13",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-reise",
+      "script": "旅行",
+      "romanization": "lǚ xíng",
+      "tones": [
+        "dipping",
+        "rising"
+      ],
+      "meaning": "Reise",
+      "category": "u13",
+      "note": null,
+      "audio": null,
+      "reviewed": false
     }
   ]
 }

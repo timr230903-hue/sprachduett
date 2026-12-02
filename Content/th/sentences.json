@@ -3717,6 +3717,812 @@
       "note": null,
       "audio": null,
       "reviewed": false
+    },
+    {
+      "id": "s-u16-01",
+      "script": "ผมกินข้าวแล้ว",
+      "romanization": "phǒm gin khâao lɛ́ɛo",
+      "meaning": "Ich habe schon gegessen. (Mann spricht)",
+      "tokens": [
+        {
+          "script": "ผม",
+          "romanization": "phǒm"
+        },
+        {
+          "script": "กิน",
+          "romanization": "gin"
+        },
+        {
+          "script": "ข้าว",
+          "romanization": "khâao"
+        },
+        {
+          "script": "แล้ว",
+          "romanization": "lɛ́ɛo"
+        }
+      ],
+      "wordIDs": [
+        "w-pro-01",
+        "w-vrb-03",
+        "w-food-01",
+        "w-u16-01"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u16-02",
+      "script": "พรุ่งนี้เราจะไปทะเล",
+      "romanization": "phrûng-níi rao jà bpai thá-lee",
+      "meaning": "Morgen fahren wir ans Meer.",
+      "tokens": [
+        {
+          "script": "พรุ่งนี้",
+          "romanization": "phrûng-níi"
+        },
+        {
+          "script": "เรา",
+          "romanization": "rao"
+        },
+        {
+          "script": "จะ",
+          "romanization": "jà"
+        },
+        {
+          "script": "ไป",
+          "romanization": "bpai"
+        },
+        {
+          "script": "ทะเล",
+          "romanization": "thá-lee"
+        }
+      ],
+      "wordIDs": [
+        "w-tim-02",
+        "w-pro-03",
+        "w-u16-02",
+        "w-vrb-01",
+        "w-plc-14"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u16-03",
+      "script": "เขากำลังทำอาหาร",
+      "romanization": "khǎo gam-lang tham-aa-hǎan",
+      "meaning": "Er kocht gerade.",
+      "tokens": [
+        {
+          "script": "เขา",
+          "romanization": "khǎo"
+        },
+        {
+          "script": "กำลัง",
+          "romanization": "gam-lang"
+        },
+        {
+          "script": "ทำอาหาร",
+          "romanization": "tham-aa-hǎan"
+        }
+      ],
+      "wordIDs": [
+        "w-pro-06",
+        "w-u16-03",
+        "w-liebe-25"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u16-04",
+      "script": "ฉันยังไม่เคยไปเชียงใหม่",
+      "romanization": "chǎn yang mâi khəəi bpai chiang-mài",
+      "meaning": "Ich war noch nie in Chiang Mai.",
+      "tokens": [
+        {
+          "script": "ฉัน",
+          "romanization": "chǎn"
+        },
+        {
+          "script": "ยัง",
+          "romanization": "yang"
+        },
+        {
+          "script": "ไม่",
+          "romanization": "mâi"
+        },
+        {
+          "script": "เคย",
+          "romanization": "khəəi"
+        },
+        {
+          "script": "ไป",
+          "romanization": "bpai"
+        },
+        {
+          "script": "เชียงใหม่",
+          "romanization": "chiang-mài"
+        }
+      ],
+      "wordIDs": [
+        "w-pro-02",
+        "w-ton-03",
+        "w-tim-25",
+        "w-vrb-01",
+        "w-geo-06"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u16-05",
+      "script": "เพิ่งตื่น",
+      "romanization": "phə̂ng dtʉ̀ʉn",
+      "meaning": "Ich bin gerade erst aufgewacht.",
+      "tokens": [
+        {
+          "script": "เพิ่ง",
+          "romanization": "phə̂ng"
+        },
+        {
+          "script": "ตื่น",
+          "romanization": "dtʉ̀ʉn"
+        }
+      ],
+      "wordIDs": [
+        "w-u16-05",
+        "w-liebe-29"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u16-06",
+      "script": "อาทิตย์หน้าจะเรียนภาษาไทย",
+      "romanization": "aa-thít-nâa jà rian phaa-sǎa-thai",
+      "meaning": "Nächste Woche lerne ich Thai.",
+      "tokens": [
+        {
+          "script": "อาทิตย์หน้า",
+          "romanization": "aa-thít-nâa"
+        },
+        {
+          "script": "จะ",
+          "romanization": "jà"
+        },
+        {
+          "script": "เรียน",
+          "romanization": "rian"
+        },
+        {
+          "script": "ภาษาไทย",
+          "romanization": "phaa-sǎa-thai"
+        }
+      ],
+      "wordIDs": [
+        "w-u16-06",
+        "w-u16-02",
+        "w-u16-10",
+        "w-geo-02"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u17-01",
+      "script": "กรุงเทพใหญ่กว่าเชียงใหม่",
+      "romanization": "grung-thêep yài gwàa chiang-mài",
+      "meaning": "Bangkok ist größer als Chiang Mai.",
+      "tokens": [
+        {
+          "script": "กรุงเทพ",
+          "romanization": "grung-thêep"
+        },
+        {
+          "script": "ใหญ่",
+          "romanization": "yài"
+        },
+        {
+          "script": "กว่า",
+          "romanization": "gwàa"
+        },
+        {
+          "script": "เชียงใหม่",
+          "romanization": "chiang-mài"
+        }
+      ],
+      "wordIDs": [
+        "w-geo-05",
+        "w-clo-09",
+        "w-u17-01",
+        "w-geo-06"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u17-02",
+      "script": "ส้มตำอร่อยที่สุด",
+      "romanization": "sôm-dtàm à-rɔ̀i thîi-sùt",
+      "meaning": "Som Tam ist am leckersten.",
+      "tokens": [
+        {
+          "script": "ส้มตำ",
+          "romanization": "sôm-dtàm"
+        },
+        {
+          "script": "อร่อย",
+          "romanization": "à-rɔ̀i"
+        },
+        {
+          "script": "ที่สุด",
+          "romanization": "thîi-sùt"
+        }
+      ],
+      "wordIDs": [
+        "w-food-06",
+        "w-tas-01",
+        "w-u17-02"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u17-03",
+      "script": "เธอสวยเหมือนดอกไม้",
+      "romanization": "thəə sǔai mʉ̌an dɔ̀ɔk-máai",
+      "meaning": "Du bist schön wie eine Blume.",
+      "tokens": [
+        {
+          "script": "เธอ",
+          "romanization": "thəə"
+        },
+        {
+          "script": "สวย",
+          "romanization": "sǔai"
+        },
+        {
+          "script": "เหมือน",
+          "romanization": "mʉ̌an"
+        },
+        {
+          "script": "ดอกไม้",
+          "romanization": "dɔ̀ɔk-máai"
+        }
+      ],
+      "wordIDs": [
+        "w-pro-07",
+        "w-mar-12",
+        "w-u17-03",
+        "w-u17-08"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u17-04",
+      "script": "ภาษาไทยยากกว่าภาษาอังกฤษ",
+      "romanization": "phaa-sǎa-thai yâak gwàa phaa-sǎa-ang-grìt",
+      "meaning": "Thai ist schwerer als Englisch.",
+      "tokens": [
+        {
+          "script": "ภาษาไทย",
+          "romanization": "phaa-sǎa-thai"
+        },
+        {
+          "script": "ยาก",
+          "romanization": "yâak"
+        },
+        {
+          "script": "กว่า",
+          "romanization": "gwàa"
+        },
+        {
+          "script": "ภาษาอังกฤษ",
+          "romanization": "phaa-sǎa-ang-grìt"
+        }
+      ],
+      "wordIDs": [
+        "w-geo-02",
+        "w-adj-10",
+        "w-u17-01",
+        "w-u17-09"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u17-05",
+      "script": "อันนี้ดีกว่า",
+      "romanization": "an-níi dii-gwàa",
+      "meaning": "Das hier ist besser.",
+      "tokens": [
+        {
+          "script": "อันนี้",
+          "romanization": "an-níi"
+        },
+        {
+          "script": "ดีกว่า",
+          "romanization": "dii-gwàa"
+        }
+      ],
+      "wordIDs": [
+        "w-mar-07",
+        "w-u17-06"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u17-06",
+      "script": "ฉันชอบทะเลที่สุด",
+      "romanization": "chǎn chɔ̂ɔp thá-lee thîi-sùt",
+      "meaning": "Ich mag das Meer am liebsten.",
+      "tokens": [
+        {
+          "script": "ฉัน",
+          "romanization": "chǎn"
+        },
+        {
+          "script": "ชอบ",
+          "romanization": "chɔ̂ɔp"
+        },
+        {
+          "script": "ทะเล",
+          "romanization": "thá-lee"
+        },
+        {
+          "script": "ที่สุด",
+          "romanization": "thîi-sùt"
+        }
+      ],
+      "wordIDs": [
+        "w-pro-02",
+        "w-vrb-30",
+        "w-plc-14",
+        "w-u17-02"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u18-01",
+      "script": "เสาร์นี้ว่างไหม",
+      "romanization": "sǎo-níi wâang mǎi",
+      "meaning": "Hast du diesen Samstag Zeit?",
+      "tokens": [
+        {
+          "script": "เสาร์นี้",
+          "romanization": "sǎo-níi"
+        },
+        {
+          "script": "ว่าง",
+          "romanization": "wâang"
+        },
+        {
+          "script": "ไหม",
+          "romanization": "mǎi"
+        }
+      ],
+      "wordIDs": [
+        "w-u18-09",
+        "w-adj-15",
+        "w-fra-01"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u18-02",
+      "script": "เราต้องไปสนามบินเช้า",
+      "romanization": "rao dtɔ̂ng bpai sà-naam-bin châao",
+      "meaning": "Wir müssen früh zum Flughafen.",
+      "tokens": [
+        {
+          "script": "เรา",
+          "romanization": "rao"
+        },
+        {
+          "script": "ต้อง",
+          "romanization": "dtɔ̂ng"
+        },
+        {
+          "script": "ไป",
+          "romanization": "bpai"
+        },
+        {
+          "script": "สนามบิน",
+          "romanization": "sà-naam-bin"
+        },
+        {
+          "script": "เช้า",
+          "romanization": "châao"
+        }
+      ],
+      "wordIDs": [
+        "w-pro-03",
+        "w-u18-01",
+        "w-vrb-01",
+        "w-plc-10",
+        "w-tim-06"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u18-03",
+      "script": "อยากจะไปดูหนัง",
+      "romanization": "yàak jà bpai duu-nǎng",
+      "meaning": "Ich möchte gern einen Film schauen.",
+      "tokens": [
+        {
+          "script": "อยาก",
+          "romanization": "yàak"
+        },
+        {
+          "script": "จะ",
+          "romanization": "jà"
+        },
+        {
+          "script": "ไป",
+          "romanization": "bpai"
+        },
+        {
+          "script": "ดูหนัง",
+          "romanization": "duu-nǎng"
+        }
+      ],
+      "wordIDs": [
+        "w-vrb-10",
+        "w-u16-02",
+        "w-vrb-01",
+        "w-liebe-24"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u18-04",
+      "script": "นัดกันกี่โมง",
+      "romanization": "nát gan gìi moong",
+      "meaning": "Um wie viel Uhr treffen wir uns?",
+      "tokens": [
+        {
+          "script": "นัด",
+          "romanization": "nát"
+        },
+        {
+          "script": "กัน",
+          "romanization": "gan"
+        },
+        {
+          "script": "กี่",
+          "romanization": "gìi"
+        },
+        {
+          "script": "โมง",
+          "romanization": "moong"
+        }
+      ],
+      "wordIDs": [
+        "w-u18-03",
+        "w-fra-03",
+        "w-tim-34"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u18-05",
+      "script": "ขอเลื่อนเป็นพรุ่งนี้ได้ไหม",
+      "romanization": "khɔ̌ɔ lʉ̂an bpen phrûng-níi dâai-mǎi",
+      "meaning": "Können wir es auf morgen verschieben?",
+      "tokens": [
+        {
+          "script": "ขอ",
+          "romanization": "khɔ̌ɔ"
+        },
+        {
+          "script": "เลื่อน",
+          "romanization": "lʉ̂an"
+        },
+        {
+          "script": "เป็น",
+          "romanization": "bpen"
+        },
+        {
+          "script": "พรุ่งนี้",
+          "romanization": "phrûng-níi"
+        },
+        {
+          "script": "ได้ไหม",
+          "romanization": "dâai-mǎi"
+        }
+      ],
+      "wordIDs": [
+        "w-u18-05",
+        "w-tim-02",
+        "w-fra-08"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u18-06",
+      "script": "เราควรพักบ้าง",
+      "romanization": "rao khuan phák bâang",
+      "meaning": "Wir sollten mal eine Pause machen.",
+      "tokens": [
+        {
+          "script": "เรา",
+          "romanization": "rao"
+        },
+        {
+          "script": "ควร",
+          "romanization": "khuan"
+        },
+        {
+          "script": "พัก",
+          "romanization": "phák"
+        },
+        {
+          "script": "บ้าง",
+          "romanization": "bâang"
+        }
+      ],
+      "wordIDs": [
+        "w-pro-03",
+        "w-u18-02",
+        "w-u18-07",
+        "w-u18-08"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u19-01",
+      "script": "ฉันคิดว่าภาษาไทยสนุก",
+      "romanization": "chǎn khít-wâa phaa-sǎa-thai sà-nùk",
+      "meaning": "Ich finde, Thai macht Spaß.",
+      "tokens": [
+        {
+          "script": "ฉัน",
+          "romanization": "chǎn"
+        },
+        {
+          "script": "คิดว่า",
+          "romanization": "khít-wâa"
+        },
+        {
+          "script": "ภาษาไทย",
+          "romanization": "phaa-sǎa-thai"
+        },
+        {
+          "script": "สนุก",
+          "romanization": "sà-nùk"
+        }
+      ],
+      "wordIDs": [
+        "w-pro-02",
+        "w-u19-01",
+        "w-geo-02",
+        "w-adj-17"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u19-02",
+      "script": "ผมเรียนภาษาไทยเพราะรักคุณ",
+      "romanization": "phǒm rian phaa-sǎa-thai phrɔ́ rák khun",
+      "meaning": "Ich lerne Thai, weil ich dich liebe.",
+      "tokens": [
+        {
+          "script": "ผม",
+          "romanization": "phǒm"
+        },
+        {
+          "script": "เรียน",
+          "romanization": "rian"
+        },
+        {
+          "script": "ภาษาไทย",
+          "romanization": "phaa-sǎa-thai"
+        },
+        {
+          "script": "เพราะ",
+          "romanization": "phrɔ́"
+        },
+        {
+          "script": "รัก",
+          "romanization": "rák"
+        },
+        {
+          "script": "คุณ",
+          "romanization": "khun"
+        }
+      ],
+      "wordIDs": [
+        "w-pro-01",
+        "w-u16-10",
+        "w-geo-02",
+        "w-u19-02",
+        "w-vrb-29",
+        "w-pro-04"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u19-03",
+      "script": "ถ้าฝนตกเราก็อยู่บ้าน",
+      "romanization": "thâa fǒn-dtòk rao gɔ̂ɔ yùu bâan",
+      "meaning": "Wenn es regnet, bleiben wir zu Hause.",
+      "tokens": [
+        {
+          "script": "ถ้า",
+          "romanization": "thâa"
+        },
+        {
+          "script": "ฝนตก",
+          "romanization": "fǒn-dtòk"
+        },
+        {
+          "script": "เรา",
+          "romanization": "rao"
+        },
+        {
+          "script": "ก็",
+          "romanization": "gɔ̂ɔ"
+        },
+        {
+          "script": "อยู่",
+          "romanization": "yùu"
+        },
+        {
+          "script": "บ้าน",
+          "romanization": "bâan"
+        }
+      ],
+      "wordIDs": [
+        "w-u19-03",
+        "w-wea-06",
+        "w-pro-03",
+        "w-u19-04",
+        "w-plc-01"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u19-04",
+      "script": "เมื่อวานเหนื่อยมากเลยนอนเร็ว",
+      "romanization": "mʉ̂a-waan nʉ̀ai mâak ləəi nɔɔn reo",
+      "meaning": "Gestern war ich sehr müde, deshalb bin ich früh schlafen gegangen.",
+      "tokens": [
+        {
+          "script": "เมื่อวาน",
+          "romanization": "mʉ̂a-waan"
+        },
+        {
+          "script": "เหนื่อย",
+          "romanization": "nʉ̀ai"
+        },
+        {
+          "script": "มาก",
+          "romanization": "mâak"
+        },
+        {
+          "script": "เลย",
+          "romanization": "ləəi"
+        },
+        {
+          "script": "นอน",
+          "romanization": "nɔɔn"
+        },
+        {
+          "script": "เร็ว",
+          "romanization": "reo"
+        }
+      ],
+      "wordIDs": [
+        "w-tim-03",
+        "w-emo-09",
+        "w-adj-13",
+        "w-u19-06",
+        "w-liebe-28",
+        "w-adj-07"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u19-05",
+      "script": "อาจจะไปพรุ่งนี้",
+      "romanization": "àat-jà bpai phrûng-níi",
+      "meaning": "Vielleicht gehen wir morgen.",
+      "tokens": [
+        {
+          "script": "อาจจะ",
+          "romanization": "àat-jà"
+        },
+        {
+          "script": "ไป",
+          "romanization": "bpai"
+        },
+        {
+          "script": "พรุ่งนี้",
+          "romanization": "phrûng-níi"
+        }
+      ],
+      "wordIDs": [
+        "w-u19-07",
+        "w-vrb-01",
+        "w-tim-02"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-u19-06",
+      "script": "เล่าเรื่องให้ฟังหน่อย",
+      "romanization": "lâo rʉ̂ang hâi fang nɔ̀i",
+      "meaning": "Erzähl mir mal eine Geschichte.",
+      "tokens": [
+        {
+          "script": "เล่า",
+          "romanization": "lâo"
+        },
+        {
+          "script": "เรื่อง",
+          "romanization": "rʉ̂ang"
+        },
+        {
+          "script": "ให้",
+          "romanization": "hâi"
+        },
+        {
+          "script": "ฟัง",
+          "romanization": "fang"
+        },
+        {
+          "script": "หน่อย",
+          "romanization": "nɔ̀i"
+        }
+      ],
+      "wordIDs": [
+        "w-u19-10",
+        "w-u19-11",
+        "w-vrb-08",
+        "w-vrb-13"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
     }
   ]
 }

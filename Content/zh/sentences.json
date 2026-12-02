@@ -341,7 +341,8 @@
         }
       ],
       "wordIDs": [
-        "w-zh-teuer"
+        "w-zh-teuer",
+        "w-zh-war"
       ],
       "note": null,
       "audio": null,
@@ -421,7 +422,8 @@
         }
       ],
       "wordIDs": [
-        "w-zh-ich"
+        "w-zh-ich",
+        "w-zh-war"
       ],
       "note": null,
       "audio": null,
@@ -629,7 +631,8 @@
       ],
       "wordIDs": [
         "w-zh-ich",
-        "w-zh-muede"
+        "w-zh-muede",
+        "w-zh-war"
       ],
       "note": null,
       "audio": null,
@@ -1006,7 +1009,8 @@
         }
       ],
       "wordIDs": [
-        "w-zh-teuer"
+        "w-zh-teuer",
+        "w-zh-war"
       ],
       "note": null,
       "audio": null,
@@ -1199,6 +1203,595 @@
       "wordIDs": [
         "w-zh-warten",
         "w-zh-ich"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u11-01",
+      "script": "昨天我在家。",
+      "romanization": "zuó-tiān wǒ zài jiā",
+      "meaning": "Gestern war ich zu Hause.",
+      "tokens": [
+        {
+          "script": "昨天",
+          "romanization": "zuó-tiān"
+        },
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "在",
+          "romanization": "zài"
+        },
+        {
+          "script": "家。",
+          "romanization": "jiā"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-gestern",
+        "w-zh-ich",
+        "w-zh-zuhause"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u11-02",
+      "script": "我已经吃了。",
+      "romanization": "wǒ yǐ-jīng chī le",
+      "meaning": "Ich habe schon gegessen.",
+      "tokens": [
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "已经",
+          "romanization": "yǐ-jīng"
+        },
+        {
+          "script": "吃",
+          "romanization": "chī"
+        },
+        {
+          "script": "了。",
+          "romanization": "le"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-ich",
+        "w-zh-schon",
+        "w-zh-essen_v",
+        "w-zh-war"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u11-03",
+      "script": "明天我们去海边。",
+      "romanization": "míng-tiān wǒ-men qù hǎi-biān",
+      "meaning": "Morgen fahren wir ans Meer.",
+      "tokens": [
+        {
+          "script": "明天",
+          "romanization": "míng-tiān"
+        },
+        {
+          "script": "我们",
+          "romanization": "wǒ-men"
+        },
+        {
+          "script": "去",
+          "romanization": "qù"
+        },
+        {
+          "script": "海边。",
+          "romanization": "hǎi-biān"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-morgen",
+        "w-zh-wir",
+        "w-zh-gehen"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u11-04",
+      "script": "他正在做饭。",
+      "romanization": "tā zhèng-zài zuò-fàn",
+      "meaning": "Er kocht gerade.",
+      "tokens": [
+        {
+          "script": "他",
+          "romanization": "tā"
+        },
+        {
+          "script": "正在",
+          "romanization": "zhèng-zài"
+        },
+        {
+          "script": "做饭。",
+          "romanization": "zuò-fàn"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-er",
+        "w-zh-gerade_jetzt",
+        "w-zh-kochen"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u11-05",
+      "script": "下个星期我们一起学习。",
+      "romanization": "xià-ge-xīng-qī wǒ-men yì-qǐ xué-xí",
+      "meaning": "Nächste Woche lernen wir zusammen.",
+      "tokens": [
+        {
+          "script": "下个星期",
+          "romanization": "xià-ge-xīng-qī"
+        },
+        {
+          "script": "我们",
+          "romanization": "wǒ-men"
+        },
+        {
+          "script": "一起",
+          "romanization": "yì-qǐ"
+        },
+        {
+          "script": "学习。",
+          "romanization": "xué-xí"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-naechste_woche",
+        "w-zh-wir",
+        "w-zh-zusammen",
+        "w-zh-lernen"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u11-06",
+      "script": "我还没去过那里。",
+      "romanization": "wǒ hái méi qù-guo nà-lǐ",
+      "meaning": "Ich war noch nie dort.",
+      "tokens": [
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "还",
+          "romanization": "hái"
+        },
+        {
+          "script": "没",
+          "romanization": "méi"
+        },
+        {
+          "script": "去过",
+          "romanization": "qù-guo"
+        },
+        {
+          "script": "那里。",
+          "romanization": "nà-lǐ"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-ich",
+        "w-zh-dort"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u12-01",
+      "script": "这个更好。",
+      "romanization": "zhè-ge gèng hǎo",
+      "meaning": "Das hier ist besser.",
+      "tokens": [
+        {
+          "script": "这个",
+          "romanization": "zhè-ge"
+        },
+        {
+          "script": "更",
+          "romanization": "gèng"
+        },
+        {
+          "script": "好。",
+          "romanization": "hǎo"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-gut"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u12-02",
+      "script": "茶比咖啡好。",
+      "romanization": "chá bǐ kā-fēi hǎo",
+      "meaning": "Tee ist besser als Kaffee.",
+      "tokens": [
+        {
+          "script": "茶",
+          "romanization": "chá"
+        },
+        {
+          "script": "比",
+          "romanization": "bǐ"
+        },
+        {
+          "script": "咖啡",
+          "romanization": "kā-fēi"
+        },
+        {
+          "script": "好。",
+          "romanization": "hǎo"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-tee",
+        "w-zh-als_vergleich",
+        "w-zh-kaffee",
+        "w-zh-gut"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u12-03",
+      "script": "这很有意思。",
+      "romanization": "zhè hěn yǒu-yì-si",
+      "meaning": "Das ist sehr interessant.",
+      "tokens": [
+        {
+          "script": "这",
+          "romanization": "zhè"
+        },
+        {
+          "script": "很",
+          "romanization": "hěn"
+        },
+        {
+          "script": "有意思。",
+          "romanization": "yǒu-yì-si"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-interessant"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u12-04",
+      "script": "我们必须早走。",
+      "romanization": "wǒ-men bì-xū zǎo zǒu",
+      "meaning": "Wir müssen früh los.",
+      "tokens": [
+        {
+          "script": "我们",
+          "romanization": "wǒ-men"
+        },
+        {
+          "script": "必须",
+          "romanization": "bì-xū"
+        },
+        {
+          "script": "早",
+          "romanization": "zǎo"
+        },
+        {
+          "script": "走。",
+          "romanization": "zǒu"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-wir",
+        "w-zh-muessen"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u12-05",
+      "script": "我想去看电影。",
+      "romanization": "wǒ xiǎng qù kàn diàn-yǐng",
+      "meaning": "Ich möchte ins Kino gehen.",
+      "tokens": [
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "想",
+          "romanization": "xiǎng"
+        },
+        {
+          "script": "去",
+          "romanization": "qù"
+        },
+        {
+          "script": "看",
+          "romanization": "kàn"
+        },
+        {
+          "script": "电影。",
+          "romanization": "diàn-yǐng"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-ich",
+        "w-zh-gehen",
+        "w-zh-film"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u12-06",
+      "script": "我们最好一起去。",
+      "romanization": "wǒ-men zuì-hǎo yì-qǐ qù",
+      "meaning": "Am besten gehen wir zusammen.",
+      "tokens": [
+        {
+          "script": "我们",
+          "romanization": "wǒ-men"
+        },
+        {
+          "script": "最好",
+          "romanization": "zuì-hǎo"
+        },
+        {
+          "script": "一起",
+          "romanization": "yì-qǐ"
+        },
+        {
+          "script": "去。",
+          "romanization": "qù"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-wir",
+        "w-zh-am_besten",
+        "w-zh-zusammen",
+        "w-zh-gehen"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u13-01",
+      "script": "我觉得很好玩。",
+      "romanization": "wǒ jué-de hěn hǎo-wán",
+      "meaning": "Ich denke, das macht Spaß.",
+      "tokens": [
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "觉得",
+          "romanization": "jué-de"
+        },
+        {
+          "script": "很",
+          "romanization": "hěn"
+        },
+        {
+          "script": "好玩。",
+          "romanization": "hǎo-wán"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-ich"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u13-02",
+      "script": "我学习，因为我爱你。",
+      "romanization": "wǒ xué-xí yīn-wèi wǒ ài nǐ",
+      "meaning": "Ich lerne, weil ich dich liebe.",
+      "tokens": [
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "学习，",
+          "romanization": "xué-xí"
+        },
+        {
+          "script": "因为",
+          "romanization": "yīn-wèi"
+        },
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "爱",
+          "romanization": "ài"
+        },
+        {
+          "script": "你。",
+          "romanization": "nǐ"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-ich",
+        "w-zh-lernen",
+        "w-zh-weil",
+        "w-zh-lieben",
+        "w-zh-du"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u13-03",
+      "script": "如果下雨，我们就在家。",
+      "romanization": "rú-guǒ xià-yǔ wǒ-men jiù zài-jiā",
+      "meaning": "Wenn es regnet, bleiben wir zu Hause.",
+      "tokens": [
+        {
+          "script": "如果",
+          "romanization": "rú-guǒ"
+        },
+        {
+          "script": "下雨，",
+          "romanization": "xià-yǔ"
+        },
+        {
+          "script": "我们",
+          "romanization": "wǒ-men"
+        },
+        {
+          "script": "就",
+          "romanization": "jiù"
+        },
+        {
+          "script": "在家。",
+          "romanization": "zài-jiā"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-wenn",
+        "w-zh-wir"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u13-04",
+      "script": "也许我们明天去。",
+      "romanization": "yě-xǔ wǒ-men míng-tiān qù",
+      "meaning": "Vielleicht fahren wir morgen.",
+      "tokens": [
+        {
+          "script": "也许",
+          "romanization": "yě-xǔ"
+        },
+        {
+          "script": "我们",
+          "romanization": "wǒ-men"
+        },
+        {
+          "script": "明天",
+          "romanization": "míng-tiān"
+        },
+        {
+          "script": "去。",
+          "romanization": "qù"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-vielleicht",
+        "w-zh-wir",
+        "w-zh-morgen",
+        "w-zh-gehen"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u13-05",
+      "script": "跟我讲讲你的旅行。",
+      "romanization": "gēn wǒ jiǎng-jiang nǐ-de lǚ-xíng",
+      "meaning": "Erzähl mir von deiner Reise.",
+      "tokens": [
+        {
+          "script": "跟",
+          "romanization": "gēn"
+        },
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "讲讲",
+          "romanization": "jiǎng-jiang"
+        },
+        {
+          "script": "你的",
+          "romanization": "nǐ-de"
+        },
+        {
+          "script": "旅行。",
+          "romanization": "lǚ-xíng"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-ich",
+        "w-zh-reise"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u13-06",
+      "script": "很好，但是很累。",
+      "romanization": "hěn hǎo dàn-shì hěn lèi",
+      "meaning": "Es war schön, aber anstrengend.",
+      "tokens": [
+        {
+          "script": "很",
+          "romanization": "hěn"
+        },
+        {
+          "script": "好，",
+          "romanization": "hǎo"
+        },
+        {
+          "script": "但是",
+          "romanization": "dàn-shì"
+        },
+        {
+          "script": "很",
+          "romanization": "hěn"
+        },
+        {
+          "script": "累。",
+          "romanization": "lèi"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-gut",
+        "w-zh-aber",
+        "w-zh-muede"
       ],
       "note": null,
       "audio": null,

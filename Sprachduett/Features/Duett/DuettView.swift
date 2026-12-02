@@ -32,8 +32,8 @@ struct DuettView: View {
                 CouchSetupView { names in
                     showCouchSetup = false
                     let lessons = Array(model.progress.completedLessonIDs.isEmpty
-                                        ? model.pack.allLessons.prefix(3).map(\.id)
-                                        : model.pack.allLessons.filter { model.progress.completedLessonIDs.contains($0.id) }.map(\.id))
+                                        ? model.pack.pathLessons.prefix(3).map(\.id)
+                                        : model.pack.pathLessons.filter { model.progress.completedLessonIDs.contains($0.id) }.map(\.id))
                     let ex = model.generator.couch(lessonIDs: lessons, seed: UInt64(Date.now.timeIntervalSince1970))
                     activeSession = SessionViewModel(kind: .couch(names: names), exercises: ex)
                 }
@@ -74,6 +74,21 @@ struct DuettView: View {
         CoupleGoalCard(summary: s)
 
         nudgeCard(partnerName: partner?.displayName ?? "", partnerLearned: s.partnerLearnedToday)
+
+        NavigationLink { WritingHubView() } label: {
+            HStack(spacing: 14) {
+                Image(systemName: "pencil.and.scribble").font(.title).foregroundStyle(Theme.orchid)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Schreiben zu zweit").font(.duettHeadline).foregroundStyle(Theme.ink)
+                    Text("Texte schreiben und euch gegenseitig korrigieren").font(.duettCaption).foregroundStyle(Theme.inkSoft)
+                }
+                Spacer()
+                Image(systemName: "chevron.right").foregroundStyle(Theme.inkSoft)
+            }
+            .duettCard(padding: 14)
+        }
+        .buttonStyle(.plain)
+        .accessibilityIdentifier("duett.writing")
 
         DuelSection { duel in play(duel) }
     }

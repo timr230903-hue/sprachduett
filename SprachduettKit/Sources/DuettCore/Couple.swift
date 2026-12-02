@@ -158,6 +158,49 @@ public struct NudgeRecord: Codable, Sendable, Hashable, Identifiable {
     }
 }
 
+/// Ein geschriebener Text zu einer Schreibaufgabe – der Partner korrigiert ihn.
+public struct WritingRecord: Codable, Sendable, Hashable, Identifiable {
+    public var id: String
+    public var packID: String
+    public var promptID: String
+    public var authorID: String
+    public var text: String
+    public var createdAt: Date
+
+    public init(id: String, packID: String, promptID: String, authorID: String, text: String, createdAt: Date) {
+        self.id = id
+        self.packID = packID
+        self.promptID = promptID
+        self.authorID = authorID
+        self.text = text
+        self.createdAt = createdAt
+    }
+
+    public var recordName: String { "writing-\(id)" }
+}
+
+/// Korrektur des Partners: Sterne, verbesserter Text, Kommentar.
+public struct WritingFeedbackRecord: Codable, Sendable, Hashable, Identifiable {
+    public var id: String { "\(writingID)-\(reviewerID)" }
+    public var writingID: String
+    public var reviewerID: String
+    public var stars: Int
+    public var correctedText: String
+    public var comment: String
+    public var createdAt: Date
+
+    public init(writingID: String, reviewerID: String, stars: Int, correctedText: String, comment: String, createdAt: Date) {
+        self.writingID = writingID
+        self.reviewerID = reviewerID
+        self.stars = stars
+        self.correctedText = correctedText
+        self.comment = comment
+        self.createdAt = createdAt
+    }
+
+    public var recordName: String { "feedback-\(writingID)-\(reviewerID)" }
+}
+
 /// Alles, was das Paar teilt. Wird aus CloudKit gefüllt und lokal zwischengespeichert.
 public struct CoupleSnapshot: Codable, Sendable, Hashable {
     public var members: [MemberSnapshot]
@@ -165,9 +208,14 @@ public struct CoupleSnapshot: Codable, Sendable, Hashable {
     public var duelResults: [DuelResultRecord]
     public var storyTurns: [StoryTurnRecord]
     public var nudges: [NudgeRecord]
+    public var writings: [WritingRecord]
+    public var feedback: [WritingFeedbackRecord]
 
     public init(members: [MemberSnapshot] = [], duels: [DuelRecord] = [], duelResults: [DuelResultRecord] = [],
-                storyTurns: [StoryTurnRecord] = [], nudges: [NudgeRecord] = []) {
+                storyTurns: [StoryTurnRecord] = [], nudges: [NudgeRecord] = [], writings: [WritingRecord] = [],
+                feedback: [WritingFeedbackRecord] = []) {
+        self.writings = writings
+        self.feedback = feedback
         self.members = members
         self.duels = duels
         self.duelResults = duelResults
@@ -227,6 +275,20 @@ public struct CoupleSnapshot: Codable, Sendable, Hashable {
         if nudges.count > 50 { nudges = Array(nudges.prefix(50)) }
     }
 
+    public mutating func upsert(writing w: WritingRecord) {
+        writings.removeAll { $0.id == w.id }
+        writings.append(w)
+        writings.sort { $0.createdAt > $1.createdAt }
+    }
+
+    public mutating func upsert(feedback f: WritingFeedbackRecord) {
+        feedback.removeAll { $0.id == f.id }
+        feedback.append(f)
+    }
+
+    public func writings(packID: String) -> [WritingRecord] { writings.filter { $0.packID == packID } }
+    public func feedback(for writingID: String) -> WritingFeedbackRecord? { feedback.first { $0.writingID == writingID } }
+
     /// Entfernt einen Record anhand des CloudKit-recordName.
     public mutating func remove(recordName: String) {
         members.removeAll { $0.recordName == recordName }
@@ -234,6 +296,8 @@ public struct CoupleSnapshot: Codable, Sendable, Hashable {
         duelResults.removeAll { "duelresult-\($0.duelID)-\($0.memberID)" == recordName }
         storyTurns.removeAll { $0.recordName == recordName }
         nudges.removeAll { "nudge-\($0.id)" == recordName }
+        writings.removeAll { $0.recordName == recordName }
+        feedback.removeAll { $0.recordName == recordName }
     }
 }
 
@@ -310,5 +374,19 @@ public extension CoupleSnapshot {
             winner = nil
         }
         return .finished(myScore: mine.correct, partnerScore: theirs.correct, iWon: winner)
+    }
+}
+
+extension CoupleSnapshot {
+    /// Tolerant gegenüber älteren Zwischenspeichern ohne Schreib-Records.
+    public init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        self.init(members: try c.decodeIfPresent([MemberSnapshot].self, forKey: .members) ?? [],
+                  duels: try c.decodeIfPresent([DuelRecord].self, forKey: .duels) ?? [],
+                  duelResults: try c.decodeIfPresent([DuelResultRecord].self, forKey: .duelResults) ?? [],
+                  storyTurns: try c.decodeIfPresent([StoryTurnRecord].self, forKey: .storyTurns) ?? [],
+                  nudges: try c.decodeIfPresent([NudgeRecord].self, forKey: .nudges) ?? [],
+                  writings: try c.decodeIfPresent([WritingRecord].self, forKey: .writings) ?? [],
+                  feedback: try c.decodeIfPresent([WritingFeedbackRecord].self, forKey: .feedback) ?? [])
     }
 }

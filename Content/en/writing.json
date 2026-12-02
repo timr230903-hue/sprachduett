@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "prompts": [
+    {
+      "id": "w-a1-1",
+      "level": "A1",
+      "title": "Stell dich vor",
+      "prompt": "Schreib 3–4 Sätze: Wie heißt du, woher kommst du, was machst du gern?",
+      "hints": [
+        "Name",
+        "Herkunft",
+        "ein Hobby"
+      ]
+    },
+    {
+      "id": "w-a1-2",
+      "level": "A1",
+      "title": "Meine Familie",
+      "prompt": "Beschreibe deine Familie in einigen kurzen Sätzen.",
+      "hints": [
+        "Eltern",
+        "Geschwister",
+        "Wer wohnt wo?"
+      ]
+    },
+    {
+      "id": "w-a1-3",
+      "level": "A1",
+      "title": "Mein Lieblingsessen",
+      "prompt": "Was isst und trinkst du gern? Was magst du nicht?",
+      "hints": [
+        "lecker",
+        "scharf",
+        "süß"
+      ]
+    },
+    {
+      "id": "w-a2-1",
+      "level": "A2",
+      "title": "Mein letztes Wochenende",
+      "prompt": "Was hast du letztes Wochenende gemacht? Benutze Vergangenheitsformen.",
+      "hints": [
+        "gestern",
+        "schon",
+        "mit wem?"
+      ]
+    },
+    {
+      "id": "w-a2-2",
+      "level": "A2",
+      "title": "Ein Date planen",
+      "prompt": "Lade deinen Partner zu einem Date ein: wann, wo, was macht ihr?",
+      "hints": [
+        "Uhrzeit",
+        "Ort",
+        "Idee"
+      ]
+    },
+    {
+      "id": "w-a2-3",
+      "level": "A2",
+      "title": "Meine Stadt",
+      "prompt": "Beschreibe deine Stadt und vergleiche sie mit einer anderen.",
+      "hints": [
+        "größer als",
+        "schöner",
+        "am besten"
+      ]
+    },
+    {
+      "id": "w-b1-1",
+      "level": "B1",
+      "title": "Meine schönste Reise",
+      "prompt": "Erzähl von deiner schönsten Reise: wohin, mit wem, was war besonders?",
+      "hints": [
+        "weil",
+        "danach",
+        "am Ende"
+      ]
+    },
+    {
+      "id": "w-b1-2",
+      "level": "B1",
+      "title": "Was ich an dir mag",
+      "prompt": "Schreib deinem Partner, was du an ihm oder ihr besonders magst – und warum.",
+      "hints": [
+        "ich denke",
+        "weil",
+        "für immer"
+      ]
+    },
+    {
+      "id": "w-b1-3",
+      "level": "B1",
+      "title": "Stadt oder Land?",
+      "prompt": "Wo möchtest du später wohnen? Begründe deine Meinung.",
+      "hints": [
+        "einerseits",
+        "aber",
+        "deshalb"
+      ]
+    }
+  ]
+}

@@ -2,6 +2,151 @@
   "schemaVersion": 1,
   "units": [
     {
+      "id": "a0",
+      "order": 0,
+      "title": "Thai-Schrift",
+      "subtitle": "Konsonanten, Vokale und Tonzeichen",
+      "icon": "character.book.closed.fill",
+      "color": "deepblue",
+      "lessons": [
+        {
+          "id": "a0-1",
+          "title": "Mittelklasse",
+          "minutes": 4,
+          "wordIDs": [],
+          "sentenceIDs": [],
+          "exerciseTypes": [
+            "trace",
+            "letterSound"
+          ],
+          "characterIDs": [
+            "ch-ko",
+            "ch-jo",
+            "ch-do",
+            "ch-dto",
+            "ch-bo",
+            "ch-bpo",
+            "ch-o"
+          ]
+        },
+        {
+          "id": "a0-2",
+          "title": "Hochklasse",
+          "minutes": 4,
+          "wordIDs": [],
+          "sentenceIDs": [],
+          "exerciseTypes": [
+            "trace",
+            "letterSound"
+          ],
+          "characterIDs": [
+            "ch-kho",
+            "ch-tho",
+            "ch-pho",
+            "ch-fo",
+            "ch-sosuea",
+            "ch-ho"
+          ]
+        },
+        {
+          "id": "a0-3",
+          "title": "Tiefklasse I",
+          "minutes": 4,
+          "wordIDs": [],
+          "sentenceIDs": [],
+          "exerciseTypes": [
+            "trace",
+            "letterSound"
+          ],
+          "characterIDs": [
+            "ch-khokhwai",
+            "ch-ngo",
+            "ch-cho",
+            "ch-so",
+            "ch-thothahan",
+            "ch-no"
+          ]
+        },
+        {
+          "id": "a0-4",
+          "title": "Tiefklasse II",
+          "minutes": 4,
+          "wordIDs": [],
+          "sentenceIDs": [],
+          "exerciseTypes": [
+            "trace",
+            "letterSound"
+          ],
+          "characterIDs": [
+            "ch-phophan",
+            "ch-fofan",
+            "ch-mo",
+            "ch-yo",
+            "ch-ro",
+            "ch-lo",
+            "ch-wo"
+          ]
+        },
+        {
+          "id": "a0-5",
+          "title": "Vokale",
+          "minutes": 4,
+          "wordIDs": [],
+          "sentenceIDs": [],
+          "exerciseTypes": [
+            "trace",
+            "letterSound"
+          ],
+          "characterIDs": [
+            "ch-aa",
+            "ch-ii",
+            "ch-uu",
+            "ch-ee",
+            "ch-ae",
+            "ch-oo",
+            "ch-ai",
+            "ch-am"
+          ]
+        },
+        {
+          "id": "a0-6",
+          "title": "Tonzeichen",
+          "minutes": 4,
+          "wordIDs": [],
+          "sentenceIDs": [],
+          "exerciseTypes": [
+            "trace",
+            "letterSound"
+          ],
+          "characterIDs": [
+            "ch-maiek",
+            "ch-maitho",
+            "ch-maitri",
+            "ch-maijattawa"
+          ]
+        }
+      ],
+      "level": "A0",
+      "goal": "Ich kann Thai-Zeichen erkennen und ihren Laut nennen.",
+      "tip": {
+        "title": "Mittelklasse-Konsonanten",
+        "body": "Thai-Konsonanten gehören zu drei Klassen. Die Klasse bestimmt zusammen mit Vokal und Tonzeichen den Ton. Mittelklasse ohne Tonzeichen: Mittelton. Jeder Konsonant hat ein Merkwort, z. B. ก ไก่ – „g wie Huhn“.",
+        "examples": [
+          {
+            "script": "ก",
+            "romanization": "gɔɔ gài",
+            "meaning": "g – Huhn"
+          },
+          {
+            "script": "ป",
+            "romanization": "bpɔɔ bplaa",
+            "meaning": "bp – Fisch"
+          }
+        ]
+      },
+      "dialogue": null
+    },
+    {
       "id": "u01",
       "order": 1,
       "title": "Begrüßung",
@@ -33,6 +178,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -61,6 +207,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -87,6 +234,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -114,6 +262,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -141,12 +290,86 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann grüßen, danken und mich entschuldigen.",
+      "tip": {
+        "title": "Höflich mit ครับ und ค่ะ",
+        "body": "Thai hat Höflichkeitspartikel am Satzende. Männer sagen ครับ khráp, Frauen ค่ะ khâ (Aussage) und คะ khá (Frage). Ohne Partikel klingt man schnell schroff.",
+        "examples": [
+          {
+            "script": "สวัสดีครับ",
+            "romanization": "sà-wàt-dii khráp",
+            "meaning": "Hallo (Mann)"
+          },
+          {
+            "script": "ขอบคุณค่ะ",
+            "romanization": "khɔ̀ɔp-khun khâ",
+            "meaning": "Danke (Frau)"
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Begrüßung",
+        "setting": "Morgens, noch bevor der Kaffee kommt. Ihr seid ihr selbst. Schaut euch an, nicht aufs Display.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "สวัสดี",
+            "romanization": "sà-wàt-dii",
+            "meaning": "Hallo."
+          },
+          {
+            "role": "B",
+            "script": "สวัสดี",
+            "romanization": "sà-wàt-dii",
+            "meaning": "Hallo."
+          },
+          {
+            "role": "A",
+            "script": "สบายดีไหม",
+            "romanization": "sà-baai-dii mǎi",
+            "meaning": "Wie geht es dir?"
+          },
+          {
+            "role": "B",
+            "script": "สบายดี",
+            "romanization": "sà-baai-dii",
+            "meaning": "Mir geht es gut."
+          },
+          {
+            "role": "B",
+            "script": "แล้วคุณล่ะ",
+            "romanization": "lɛ́ɛo khun lâ",
+            "meaning": "Und dir?"
+          },
+          {
+            "role": "A",
+            "script": "ก็สบายดี",
+            "romanization": "gɔ̀ sà-baai-dii",
+            "meaning": "Auch gut."
+          },
+          {
+            "role": "A",
+            "script": "วันนี้ไปไหน",
+            "romanization": "wan-níi bpai nǎi",
+            "meaning": "Wo gehst du heute hin?"
+          },
+          {
+            "role": "B",
+            "script": "ไปตลาด",
+            "romanization": "bpai dtà-làat",
+            "meaning": "Zum Markt."
+          }
+        ]
+      }
     },
     {
       "id": "u02",
@@ -176,6 +399,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -202,6 +426,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -228,6 +453,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -253,6 +479,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -279,12 +506,86 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann sagen, wer ich bin und woher ich komme.",
+      "tip": {
+        "title": "Ich ist nicht gleich ich",
+        "body": "Männer sagen ผม phǒm, Frauen meist ฉัน chǎn. Das Verb ändert sich nie – es gibt keine Konjugation. Oft lässt man das Pronomen ganz weg.",
+        "examples": [
+          {
+            "script": "ผมชื่อเบน",
+            "romanization": "phǒm chʉ̂ʉ ben",
+            "meaning": "Ich heiße Ben."
+          },
+          {
+            "script": "มาจากเยอรมนี",
+            "romanization": "maa jàak yəə-rá-má-nii",
+            "meaning": "(Ich) komme aus Deutschland."
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Kennenlernen",
+        "setting": "Ihr tut so, als wärt ihr euch gerade begegnet. Den Namen in der Zeile dürft ihr durch euren eigenen ersetzen.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "สวัสดี",
+            "romanization": "sà-wàt-dii",
+            "meaning": "Hallo."
+          },
+          {
+            "role": "B",
+            "script": "สวัสดี",
+            "romanization": "sà-wàt-dii",
+            "meaning": "Hallo."
+          },
+          {
+            "role": "A",
+            "script": "คุณชื่ออะไร",
+            "romanization": "khun chʉ̂ʉ à-rai",
+            "meaning": "Wie heißt du?"
+          },
+          {
+            "role": "B",
+            "script": "ชื่อทิม",
+            "romanization": "chʉ̂ʉ thim",
+            "meaning": "Ich heiße Tim."
+          },
+          {
+            "role": "A",
+            "script": "ยินดีที่ได้รู้จัก",
+            "romanization": "yin-dii thîi dâai rúu-jàk",
+            "meaning": "Freut mich."
+          },
+          {
+            "role": "B",
+            "script": "มาจากไหน",
+            "romanization": "maa jàak nǎi",
+            "meaning": "Woher kommst du?"
+          },
+          {
+            "role": "A",
+            "script": "มาจากเยอรมนี",
+            "romanization": "maa jàak yəə-rá-má-nii",
+            "meaning": "Aus Deutschland."
+          },
+          {
+            "role": "B",
+            "script": "ดีใจจัง",
+            "romanization": "dii-jai jang",
+            "meaning": "Wie schön."
+          }
+        ]
+      }
     },
     {
       "id": "u03",
@@ -316,6 +617,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -344,6 +646,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -370,6 +673,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -397,6 +701,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -427,12 +732,86 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann zählen und Preise verstehen.",
+      "tip": {
+        "title": "Zahl + Zählwort",
+        "body": "Nach einer Zahl kommt ein Zählwort: Menschen คน khon, Gläser แก้ว gɛ̂ɛo, Flaschen ขวด khùat. Reihenfolge: Ding – Zahl – Zählwort.",
+        "examples": [
+          {
+            "script": "น้ำสองขวด",
+            "romanization": "náam sɔ̌ɔng khùat",
+            "meaning": "zwei Flaschen Wasser"
+          },
+          {
+            "script": "สามคน",
+            "romanization": "sǎam khon",
+            "meaning": "drei Personen"
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Im Laden",
+        "setting": "Ein Souvenir. Eine Person verliebt sich in etwas, die andere nennt den Preis.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "ขอดูอันนั้น",
+            "romanization": "khɔ̌ɔ duu an-nán",
+            "meaning": "Darf ich das da ansehen?"
+          },
+          {
+            "role": "B",
+            "script": "เชิญ",
+            "romanization": "chəən",
+            "meaning": "Nur zu."
+          },
+          {
+            "role": "A",
+            "script": "สวยมาก",
+            "romanization": "sǔai mâak",
+            "meaning": "Sehr schön."
+          },
+          {
+            "role": "A",
+            "script": "เท่าไหร่",
+            "romanization": "thâo-rài",
+            "meaning": "Was kostet das?"
+          },
+          {
+            "role": "B",
+            "script": "สองร้อยบาท",
+            "romanization": "sɔ̌ɔng-rɔ́ɔi bàat",
+            "meaning": "Zweihundert Baht."
+          },
+          {
+            "role": "A",
+            "script": "ลดได้ไหม",
+            "romanization": "lót dâai mǎi",
+            "meaning": "Geht da noch etwas?"
+          },
+          {
+            "role": "B",
+            "script": "ร้อยห้าสิบบาท",
+            "romanization": "rɔ́ɔi-hâa-sìp bàat",
+            "meaning": "Einhundertfünfzig."
+          },
+          {
+            "role": "A",
+            "script": "ได้ ขอบคุณ",
+            "romanization": "dâai khɔ̀ɔp-khun",
+            "meaning": "Okay. Danke."
+          }
+        ]
+      }
     },
     {
       "id": "u04",
@@ -462,6 +841,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -488,6 +868,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -514,6 +895,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -541,6 +923,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -566,12 +949,98 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann im Restaurant bestellen.",
+      "tip": {
+        "title": "Bestellen mit เอา und ขอ",
+        "body": "เอา ao heißt „nehmen“, ขอ khɔ̌ɔ ist die höfliche Bitte „ich hätte gern“. Mit ไม่ mâi vor dem Adjektiv verneinst du: ไม่เผ็ด – nicht scharf.",
+        "examples": [
+          {
+            "script": "ขอเมนูหน่อย",
+            "romanization": "khɔ̌ɔ mee-nuu nɔ̀i",
+            "meaning": "Die Karte bitte."
+          },
+          {
+            "script": "เอาไม่เผ็ด",
+            "romanization": "ao mâi phèt",
+            "meaning": "Bitte nicht scharf."
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Restaurant bestellen",
+        "setting": "Ein kleines Lokal. Eine Person bestellt, die andere spielt den Service. Danach tauscht die Rollen.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "สวัสดี",
+            "romanization": "sà-wàt-dii",
+            "meaning": "Hallo."
+          },
+          {
+            "role": "B",
+            "script": "กี่คน",
+            "romanization": "gìi khon",
+            "meaning": "Wie viele Personen?"
+          },
+          {
+            "role": "A",
+            "script": "สองคน",
+            "romanization": "sɔ̌ɔng khon",
+            "meaning": "Zwei Personen."
+          },
+          {
+            "role": "A",
+            "script": "ขอดูเมนู",
+            "romanization": "khɔ̌ɔ duu mee-nuu",
+            "meaning": "Die Karte, bitte."
+          },
+          {
+            "role": "B",
+            "script": "เชิญ",
+            "romanization": "chəən",
+            "meaning": "Bitte sehr."
+          },
+          {
+            "role": "A",
+            "script": "เอาผัดไทยจานหนึ่ง",
+            "romanization": "ao phàt-thai jaan nʉ̀ng",
+            "meaning": "Ein Pad Thai, bitte."
+          },
+          {
+            "role": "B",
+            "script": "เผ็ดไหม",
+            "romanization": "phèt mǎi",
+            "meaning": "Scharf?"
+          },
+          {
+            "role": "A",
+            "script": "ไม่เผ็ด",
+            "romanization": "mâi-phèt",
+            "meaning": "Nicht scharf."
+          },
+          {
+            "role": "B",
+            "script": "ได้เลย",
+            "romanization": "dâai ləəi",
+            "meaning": "Kommt sofort."
+          },
+          {
+            "role": "A",
+            "script": "ขอบคุณ",
+            "romanization": "khɔ̀ɔp-khun",
+            "meaning": "Danke."
+          }
+        ]
+      }
     },
     {
       "id": "u05",
@@ -603,6 +1072,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -631,6 +1101,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -656,6 +1127,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -682,6 +1154,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -709,12 +1182,32 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann über meine Familie sprechen.",
+      "tip": {
+        "title": "Älter oder jünger?",
+        "body": "Geschwister unterscheidet man nach dem Alter: พี่ phîi (älter) und น้อง nɔ́ɔng (jünger). Diese Wörter benutzt man auch als freundliche Anrede.",
+        "examples": [
+          {
+            "script": "พี่สาว",
+            "romanization": "phîi-sǎao",
+            "meaning": "ältere Schwester"
+          },
+          {
+            "script": "น้องชาย",
+            "romanization": "nɔ́ɔng-chaai",
+            "meaning": "jüngerer Bruder"
+          }
+        ]
+      },
+      "dialogue": null
     },
     {
       "id": "u06",
@@ -748,6 +1241,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -778,6 +1272,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -805,6 +1300,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -833,6 +1329,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -862,12 +1359,32 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann sagen, wie es mir geht.",
+      "tip": {
+        "title": "Gefühle mit ใจ",
+        "body": "Viele Gefühlswörter enthalten ใจ jai, das Herz: ดีใจ (gutes Herz = froh), เสียใจ (kaputtes Herz = traurig). Adjektive stehen ohne „sein“ direkt hinter dem Subjekt.",
+        "examples": [
+          {
+            "script": "ฉันดีใจ",
+            "romanization": "chǎn dii-jai",
+            "meaning": "Ich bin froh."
+          },
+          {
+            "script": "เขาเหนื่อย",
+            "romanization": "khǎo nʉ̀ai",
+            "meaning": "Er ist müde."
+          }
+        ]
+      },
+      "dialogue": null
     },
     {
       "id": "u07",
@@ -898,6 +1415,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -925,6 +1443,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -950,6 +1469,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -977,6 +1497,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -1004,12 +1525,86 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann nach dem Weg fragen und Taxi fahren.",
+      "tip": {
+        "title": "Fragen mit ไหม und ที่ไหน",
+        "body": "Ja/Nein-Fragen enden auf ไหม mǎi. Fragewörter stehen am Satzende: อยู่ที่ไหน – „ist wo?“.",
+        "examples": [
+          {
+            "script": "ไกลไหม",
+            "romanization": "glai mǎi",
+            "meaning": "Ist es weit?"
+          },
+          {
+            "script": "ห้องน้ำอยู่ที่ไหน",
+            "romanization": "hɔ̂ɔng-náam yùu thîi-nǎi",
+            "meaning": "Wo ist die Toilette?"
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Taxi",
+        "setting": "Eine Person steigt ein, die andere sitzt am Steuer. Ziel laut sagen, dann den Preis.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "ไปสนามบิน",
+            "romanization": "bpai sà-naam-bin",
+            "meaning": "Zum Flughafen, bitte."
+          },
+          {
+            "role": "B",
+            "script": "ได้เลย",
+            "romanization": "dâai ləəi",
+            "meaning": "Alles klar."
+          },
+          {
+            "role": "A",
+            "script": "เปิดมิเตอร์ด้วย",
+            "romanization": "bpə̀ət mii-dtəə dûai",
+            "meaning": "Bitte den Taxameter anmachen."
+          },
+          {
+            "role": "B",
+            "script": "ประมาณสี่สิบนาที",
+            "romanization": "bprà-maan sìi-sìp naa-thii",
+            "meaning": "Ungefähr vierzig Minuten."
+          },
+          {
+            "role": "A",
+            "script": "จอดตรงนี้",
+            "romanization": "jɔ̀ɔt dtrong-níi",
+            "meaning": "Bitte hier halten."
+          },
+          {
+            "role": "A",
+            "script": "เท่าไหร่",
+            "romanization": "thâo-rài",
+            "meaning": "Was macht das?"
+          },
+          {
+            "role": "B",
+            "script": "ร้อยห้าสิบบาท",
+            "romanization": "rɔ́ɔi-hâa-sìp bàat",
+            "meaning": "Einhundertfünfzig Baht."
+          },
+          {
+            "role": "A",
+            "script": "ขอบคุณ",
+            "romanization": "khɔ̀ɔp-khun",
+            "meaning": "Danke."
+          }
+        ]
+      }
     },
     {
       "id": "u08",
@@ -1044,6 +1639,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -1073,6 +1669,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -1103,6 +1700,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -1132,6 +1730,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -1160,6 +1759,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -1190,12 +1790,86 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann meinem Partner liebe Dinge sagen.",
+      "tip": {
+        "title": "Weich klingen mit นะ",
+        "body": "นะ ná am Satzende macht Sätze weich und liebevoll – perfekt unter Paaren. Kosenamen: ที่รัก thîi-rák (Schatz).",
+        "examples": [
+          {
+            "script": "คิดถึงนะ",
+            "romanization": "khít-thʉ̌ng ná",
+            "meaning": "Ich vermisse dich."
+          },
+          {
+            "script": "ฝันดีนะ",
+            "romanization": "fǎn-dii ná",
+            "meaning": "Träum süß."
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Verabredung",
+        "setting": "Das seid ihr. Ein Abend, zwei Stimmen. Handy nur für die eigene Zeile.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "เย็นนี้ว่างไหม",
+            "romanization": "yen-níi wâang mǎi",
+            "meaning": "Hast du heute Abend Zeit?"
+          },
+          {
+            "role": "B",
+            "script": "ว่าง",
+            "romanization": "wâang",
+            "meaning": "Ja, ich habe Zeit."
+          },
+          {
+            "role": "A",
+            "script": "ไปกินข้าวกันไหม",
+            "romanization": "bpai gin khâao gan mǎi",
+            "meaning": "Wollen wir essen gehen?"
+          },
+          {
+            "role": "B",
+            "script": "ได้เลย",
+            "romanization": "dâai ləəi",
+            "meaning": "Sehr gern."
+          },
+          {
+            "role": "B",
+            "script": "ไปที่ไหน",
+            "romanization": "bpai thîi-nǎi",
+            "meaning": "Wohin?"
+          },
+          {
+            "role": "A",
+            "script": "ไปร้านนั้น",
+            "romanization": "bpai ráan nán",
+            "meaning": "Zu dem Laden da."
+          },
+          {
+            "role": "A",
+            "script": "หกโมงเย็น",
+            "romanization": "hòk moong yen",
+            "meaning": "Um sechs Uhr abends."
+          },
+          {
+            "role": "B",
+            "script": "แล้วเจอกัน",
+            "romanization": "lɛ́ɛo jəə gan",
+            "meaning": "Bis dann."
+          }
+        ]
+      }
     },
     {
       "id": "u09",
@@ -1229,6 +1903,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -1257,6 +1932,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -1285,6 +1961,7 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -1312,6 +1989,7 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
             "speakRepeat"
@@ -1339,12 +2017,86 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A1",
+      "goal": "Ich kann auf dem Markt handeln.",
+      "tip": {
+        "title": "Handeln mit Lächeln",
+        "body": "Beim Handeln hilft ลดหน่อยได้ไหม – „geht etwas günstiger?“. ไป bpai nach einem Adjektiv heißt „zu“: แพงไป – zu teuer.",
+        "examples": [
+          {
+            "script": "แพงไป",
+            "romanization": "phɛɛng bpai",
+            "meaning": "zu teuer"
+          },
+          {
+            "script": "ลดหน่อยได้ไหม",
+            "romanization": "lót nɔ̀i dâai mǎi",
+            "meaning": "Geht etwas Rabatt?"
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Markt handeln",
+        "setting": "Stand auf dem Markt. Eine Person will kaufen, die andere verkauft. Schaut euch an, wenn ihr den Preis sagt.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "อันนี้เท่าไหร่",
+            "romanization": "an-níi thâo-rài",
+            "meaning": "Was kostet das?"
+          },
+          {
+            "role": "B",
+            "script": "ร้อยบาท",
+            "romanization": "rɔ́ɔi bàat",
+            "meaning": "Hundert Baht."
+          },
+          {
+            "role": "A",
+            "script": "แพงไป",
+            "romanization": "phɛɛng bpai",
+            "meaning": "Das ist zu teuer."
+          },
+          {
+            "role": "A",
+            "script": "ลดได้ไหม",
+            "romanization": "lót dâai mǎi",
+            "meaning": "Geht ein Rabatt?"
+          },
+          {
+            "role": "B",
+            "script": "เก้าสิบบาท",
+            "romanization": "gâao-sìp bàat",
+            "meaning": "Neunzig Baht."
+          },
+          {
+            "role": "A",
+            "script": "ห้าสิบได้ไหม",
+            "romanization": "hâa-sìp dâai mǎi",
+            "meaning": "Fünfzig?"
+          },
+          {
+            "role": "B",
+            "script": "เจ็ดสิบบาท",
+            "romanization": "jèt-sìp bàat",
+            "meaning": "Siebzig, letztes Angebot."
+          },
+          {
+            "role": "A",
+            "script": "ได้ เอาอันนี้",
+            "romanization": "dâai ao an-níi",
+            "meaning": "Okay, das nehme ich."
+          }
+        ]
+      }
     },
     {
       "id": "u10",
@@ -1379,8 +2131,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1409,8 +2164,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1439,8 +2197,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1470,8 +2231,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1498,12 +2262,88 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A2",
+      "goal": "Ich kann Uhrzeit, Tage und Monate nennen.",
+      "tip": {
+        "title": "Die Thai-Uhr",
+        "body": "Thai zählt die Stunden in Tagesabschnitten: โมงเช้า morgens, บ่ายโมง nachmittags, โมงเย็น abends. Wochentage beginnen alle mit วัน wan.",
+        "examples": [
+          {
+            "script": "แปดโมงเช้า",
+            "romanization": "bpɛ̀ɛt moong châao",
+            "meaning": "acht Uhr morgens"
+          },
+          {
+            "script": "วันเสาร์",
+            "romanization": "wan-sǎo",
+            "meaning": "Samstag"
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "In der BTS",
+        "setting": "Ihr steht am Bahnsteig. Eine Person liest die Station, die andere kennt die Ausgänge. Siam und Chit Lom liegen wirklich nebeneinander.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "สถานีนี้ชื่ออะไร",
+            "romanization": "sà-thǎa-nii níi chʉ̂ʉ à-rai",
+            "meaning": "Wie heißt diese Station?"
+          },
+          {
+            "role": "B",
+            "script": "สยาม",
+            "romanization": "sà-yaam",
+            "meaning": "Siam."
+          },
+          {
+            "role": "A",
+            "script": "เราลงที่ไหน",
+            "romanization": "rao long thîi-nǎi",
+            "meaning": "Wo steigen wir aus?"
+          },
+          {
+            "role": "B",
+            "script": "ลงที่ชิดลม",
+            "romanization": "long thîi chít-lom",
+            "meaning": "An Chit Lom."
+          },
+          {
+            "role": "A",
+            "script": "อีกกี่สถานี",
+            "romanization": "ìik gìi sà-thǎa-nii",
+            "meaning": "Wie viele Stationen noch?"
+          },
+          {
+            "role": "B",
+            "script": "อีกสองสถานี",
+            "romanization": "ìik sɔ̌ɔng sà-thǎa-nii",
+            "meaning": "Noch zwei."
+          },
+          {
+            "role": "A",
+            "script": "ทางออกไหน",
+            "romanization": "thaang-ɔ̀ɔk nǎi",
+            "meaning": "Welcher Ausgang?"
+          },
+          {
+            "role": "B",
+            "script": "ทางออกสอง",
+            "romanization": "thaang-ɔ̀ɔk sɔ̌ɔng",
+            "meaning": "Ausgang zwei."
+          }
+        ]
+      }
     },
     {
       "id": "u11",
@@ -1537,8 +2377,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1566,8 +2409,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1594,8 +2440,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1623,8 +2472,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1652,8 +2504,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1682,12 +2537,83 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A2",
+      "goal": "Ich kann Streetfood und Getränke bestellen.",
+      "tip": {
+        "title": "Wie süß darf's sein?",
+        "body": "Getränke sind in Thailand oft sehr süß. หวานน้อย wǎan nɔ́ɔi heißt „wenig süß“, ไม่ใส่น้ำแข็ง „ohne Eis“.",
+        "examples": [
+          {
+            "script": "ชาเย็นหวานน้อย",
+            "romanization": "chaa-yen wǎan nɔ́ɔi",
+            "meaning": "Thai-Eistee, wenig süß"
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Streetfood",
+        "setting": "Papayasalat am Straßenstand. Schärfe aushandeln, dann wirklich so tun, als würde gegessen.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "ขอส้มตำหนึ่งชุด",
+            "romanization": "khɔ̌ɔ sôm-dtàm nʉ̀ng chút",
+            "meaning": "Ein Som Tam, bitte."
+          },
+          {
+            "role": "B",
+            "script": "เผ็ดไหม",
+            "romanization": "phèt mǎi",
+            "meaning": "Scharf?"
+          },
+          {
+            "role": "A",
+            "script": "เผ็ดน้อย",
+            "romanization": "phèt nɔ́ɔi",
+            "meaning": "Wenig scharf."
+          },
+          {
+            "role": "A",
+            "script": "ขอข้าวเหนียวด้วย",
+            "romanization": "khɔ̌ɔ khâao-nǐao dûai",
+            "meaning": "Und Klebreis dazu."
+          },
+          {
+            "role": "B",
+            "script": "อย่างอื่นอีกไหม",
+            "romanization": "yàang ʉ̀ʉn ìik mǎi",
+            "meaning": "Noch etwas?"
+          },
+          {
+            "role": "A",
+            "script": "พอแล้ว",
+            "romanization": "phɔɔ lɛ́ɛo",
+            "meaning": "Das reicht."
+          },
+          {
+            "role": "B",
+            "script": "เชิญชิม",
+            "romanization": "chəən chim",
+            "meaning": "Probiert."
+          },
+          {
+            "role": "A",
+            "script": "อร่อยมาก",
+            "romanization": "à-rɔ̀i mâak",
+            "meaning": "Sehr lecker."
+          }
+        ]
+      }
     },
     {
       "id": "u12",
@@ -1719,8 +2645,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1746,8 +2675,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1772,8 +2704,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1800,8 +2735,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1826,8 +2764,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1855,12 +2796,83 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A2",
+      "goal": "Ich kann ein Hotel buchen und Ausflüge planen.",
+      "tip": {
+        "title": "Orte und Richtung",
+        "body": "ที่ thîi heißt „an, in“. อยู่ yùu bedeutet „sich befinden“: Das Hotel อยู่ใกล้ ist nah.",
+        "examples": [
+          {
+            "script": "โรงแรมอยู่ใกล้",
+            "romanization": "roong-rɛɛm yùu glâi",
+            "meaning": "Das Hotel ist in der Nähe."
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Hotel",
+        "setting": "Rezeption. Eine Person fragt nach einem Zimmer, die andere hat den Schlüssel.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "มีห้องว่างไหม",
+            "romanization": "mii hɔ̂ɔng wâang mǎi",
+            "meaning": "Haben Sie ein Zimmer frei?"
+          },
+          {
+            "role": "B",
+            "script": "มี",
+            "romanization": "mii",
+            "meaning": "Ja."
+          },
+          {
+            "role": "B",
+            "script": "อยู่กี่คืน",
+            "romanization": "yùu gìi khʉʉn",
+            "meaning": "Wie viele Nächte?"
+          },
+          {
+            "role": "A",
+            "script": "สองคืน",
+            "romanization": "sɔ̌ɔng khʉʉn",
+            "meaning": "Zwei Nächte."
+          },
+          {
+            "role": "A",
+            "script": "ราคาเท่าไหร่",
+            "romanization": "raa-khaa thâo-rài",
+            "meaning": "Was kostet das?"
+          },
+          {
+            "role": "B",
+            "script": "คืนละพันบาท",
+            "romanization": "khʉʉn lá phan bàat",
+            "meaning": "Tausend Baht pro Nacht."
+          },
+          {
+            "role": "A",
+            "script": "เอาห้องนี้",
+            "romanization": "ao hɔ̂ɔng níi",
+            "meaning": "Wir nehmen das Zimmer."
+          },
+          {
+            "role": "B",
+            "script": "ได้เลย",
+            "romanization": "dâai ləəi",
+            "meaning": "Sehr gern."
+          }
+        ]
+      }
     },
     {
       "id": "u13",
@@ -1892,8 +2904,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1920,8 +2935,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1948,8 +2966,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -1977,8 +2998,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -2004,8 +3028,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -2032,12 +3059,83 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A2",
+      "goal": "Ich kann über meinen Alltag sprechen.",
+      "tip": {
+        "title": "Verb an Verb",
+        "body": "Thai reiht Verben einfach aneinander: ไปซื้อ – gehen kaufen, มากิน – kommen essen. Bitten macht ช่วย … หน่อย höflich.",
+        "examples": [
+          {
+            "script": "ช่วยปิดไฟหน่อย",
+            "romanization": "chûai bpìt fai nɔ̀i",
+            "meaning": "Mach bitte das Licht aus."
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Frühstück zu Hause",
+        "setting": "Küche, zwei Teller. Eine Person fragt, die andere sagt, was in die Schüssel kommt.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "หิวไหม",
+            "romanization": "hǐu mǎi",
+            "meaning": "Hungrig?"
+          },
+          {
+            "role": "B",
+            "script": "หิว",
+            "romanization": "hǐu",
+            "meaning": "Ja."
+          },
+          {
+            "role": "A",
+            "script": "กินโจ๊กไหม",
+            "romanization": "gin jôok mǎi",
+            "meaning": "Reisbrei?"
+          },
+          {
+            "role": "B",
+            "script": "กิน",
+            "romanization": "gin",
+            "meaning": "Ja, gern."
+          },
+          {
+            "role": "A",
+            "script": "เผ็ดไหม",
+            "romanization": "phèt mǎi",
+            "meaning": "Scharf?"
+          },
+          {
+            "role": "B",
+            "script": "ไม่เผ็ด",
+            "romanization": "mâi-phèt",
+            "meaning": "Nicht scharf."
+          },
+          {
+            "role": "A",
+            "script": "เอาไข่ดาวด้วย",
+            "romanization": "ao khài-daao dûai",
+            "meaning": "Und ein Spiegelei dazu."
+          },
+          {
+            "role": "B",
+            "script": "อร่อย",
+            "romanization": "à-rɔ̀i",
+            "meaning": "Lecker."
+          }
+        ]
+      }
     },
     {
       "id": "u14",
@@ -2068,8 +3166,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -2095,8 +3196,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -2123,8 +3227,11 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -2150,8 +3257,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -2178,12 +3288,83 @@
             "multipleChoice",
             "listenSelect",
             "scriptRecognition",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A2",
+      "goal": "Ich kann in der Apotheke und im Notfall zurechtkommen.",
+      "tip": {
+        "title": "Schmerzen beschreiben",
+        "body": "ปวด bpùat + Körperteil = Schmerzen: ปวดหัว Kopfschmerzen, ปวดท้อง Bauchschmerzen. เจ็บ jèp heißt „tut weh“ (Verletzung).",
+        "examples": [
+          {
+            "script": "ปวดท้อง",
+            "romanization": "bpùat thɔ́ɔng",
+            "meaning": "Bauchschmerzen"
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "In der Apotheke",
+        "setting": "Kopfschmerzen, nichts Dramatisches. Eine Person fragt, die andere erklärt die Einnahme.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "มียาปวดหัวไหม",
+            "romanization": "mii yaa bpùat-hǔa mǎi",
+            "meaning": "Haben Sie etwas gegen Kopfschmerzen?"
+          },
+          {
+            "role": "B",
+            "script": "มี",
+            "romanization": "mii",
+            "meaning": "Ja."
+          },
+          {
+            "role": "B",
+            "script": "แพ้ยาไหม",
+            "romanization": "phɛ́ɛ yaa mǎi",
+            "meaning": "Allergisch gegen Medikamente?"
+          },
+          {
+            "role": "A",
+            "script": "ไม่แพ้",
+            "romanization": "mâi phɛ́ɛ",
+            "meaning": "Nein."
+          },
+          {
+            "role": "B",
+            "script": "กินวันละหนึ่งเม็ด",
+            "romanization": "gin wan lá nʉ̀ng mét",
+            "meaning": "Eine Tablette am Tag."
+          },
+          {
+            "role": "A",
+            "script": "กินหลังอาหารไหม",
+            "romanization": "gin lǎng aa-hǎan mǎi",
+            "meaning": "Nach dem Essen?"
+          },
+          {
+            "role": "B",
+            "script": "ใช่ สามครั้ง",
+            "romanization": "châi sǎam khráng",
+            "meaning": "Ja, dreimal."
+          },
+          {
+            "role": "A",
+            "script": "ขอบคุณ",
+            "romanization": "khɔ̀ɔp-khun",
+            "meaning": "Danke."
+          }
+        ]
+      }
     },
     {
       "id": "u15",
@@ -2213,8 +3394,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -2238,8 +3422,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -2263,8 +3450,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -2287,8 +3477,11 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
             "speakRepeat"
           ]
         },
@@ -2313,12 +3506,779 @@
             "listenSelect",
             "scriptRecognition",
             "toneDiscrimination",
+            "typeAnswer",
             "wordOrder",
             "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
             "speakRepeat"
           ]
         }
-      ]
+      ],
+      "level": "A2",
+      "goal": "Ich höre und spreche die fünf Töne sicher.",
+      "tip": {
+        "title": "Fünf Töne, fünf Bedeutungen",
+        "body": "Dieselbe Silbe bedeutet je nach Ton etwas völlig anderes: ไม้ máai Holz, ใหม่ mài neu, ไม่ mâi nicht. Hör genau hin und übertreib die Tonkurve beim Üben ruhig.",
+        "examples": [
+          {
+            "script": "ไม้ใหม่ไม่ไหม้",
+            "romanization": "máai mài mâi mâi",
+            "meaning": "Neues Holz brennt nicht."
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Ans Meer",
+        "setting": "Ihr plant einen Tag. Eine Person schlägt vor, die andere sagt, wie ihr hinkommt.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "พรุ่งนี้ไปทะเลกันไหม",
+            "romanization": "phrûng-níi bpai thá-lee gan mǎi",
+            "meaning": "Wollen wir morgen ans Meer?"
+          },
+          {
+            "role": "B",
+            "script": "ไป",
+            "romanization": "bpai",
+            "meaning": "Ja, lass uns fahren."
+          },
+          {
+            "role": "A",
+            "script": "ไปยังไง",
+            "romanization": "bpai yang-ngai",
+            "meaning": "Wie kommen wir hin?"
+          },
+          {
+            "role": "B",
+            "script": "นั่งรถตู้",
+            "romanization": "nâng rót-dtûu",
+            "meaning": "Mit dem Minibus."
+          },
+          {
+            "role": "A",
+            "script": "กี่โมงออก",
+            "romanization": "gìi moong ɔ̀ɔk",
+            "meaning": "Wann fährt er?"
+          },
+          {
+            "role": "B",
+            "script": "แปดโมงเช้า",
+            "romanization": "bpɛ̀ɛt moong châao",
+            "meaning": "Um acht Uhr morgens."
+          },
+          {
+            "role": "A",
+            "script": "เอาชุดว่ายน้ำไหม",
+            "romanization": "ao chút wâai-náam mǎi",
+            "meaning": "Nehmen wir Badesachen mit?"
+          },
+          {
+            "role": "B",
+            "script": "เอาด้วย",
+            "romanization": "ao dûai",
+            "meaning": "Ja, mitnehmen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "u16",
+      "order": 16,
+      "title": "Gestern & morgen",
+      "subtitle": "Zeit mit แล้ว, จะ, กำลัง",
+      "icon": "clock.arrow.circlepath",
+      "color": "lagoon",
+      "lessons": [
+        {
+          "id": "u16-l1",
+          "title": "Schon & noch nicht",
+          "minutes": 4,
+          "wordIDs": [
+            "w-u16-01",
+            "w-u16-02",
+            "w-u16-03"
+          ],
+          "sentenceIDs": [
+            "s-u16-01",
+            "s-u16-02"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "u16-l2",
+          "title": "Werden",
+          "minutes": 4,
+          "wordIDs": [
+            "w-u16-04",
+            "w-u16-05",
+            "w-u16-06"
+          ],
+          "sentenceIDs": [
+            "s-u16-03",
+            "s-u16-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "toneDiscrimination",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "u16-l3",
+          "title": "Gerade dabei",
+          "minutes": 4,
+          "wordIDs": [
+            "w-u16-07",
+            "w-u16-08",
+            "w-u16-09"
+          ],
+          "sentenceIDs": [
+            "s-u16-05",
+            "s-u16-06"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "u16-l4",
+          "title": "Früher & bald",
+          "minutes": 4,
+          "wordIDs": [
+            "w-u16-10",
+            "w-u16-11"
+          ],
+          "sentenceIDs": [
+            "s-u16-01",
+            "s-u16-02"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "toneDiscrimination",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
+            "speakRepeat"
+          ]
+        }
+      ],
+      "level": "A2",
+      "goal": "Ich kann über Vergangenes und Zukünftiges sprechen.",
+      "tip": {
+        "title": "Zeit ohne Konjugation",
+        "body": "Thai-Verben ändern sich nie. Die Zeit zeigen kleine Wörter: แล้ว lɛ́ɛo (schon, abgeschlossen) am Ende, จะ jà (wird) vor dem Verb, กำลัง gam-lang (gerade dabei) vor dem Verb, เคย khəəi (schon einmal).",
+        "examples": [
+          {
+            "script": "กินแล้ว",
+            "romanization": "gin lɛ́ɛo",
+            "meaning": "(habe) schon gegessen"
+          },
+          {
+            "script": "จะไป",
+            "romanization": "jà bpai",
+            "meaning": "werde gehen"
+          },
+          {
+            "script": "กำลังทำ",
+            "romanization": "gam-lang tham",
+            "meaning": "bin gerade dabei"
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Im Café",
+        "setting": "Eine Person bestellt, die andere steht hinter dem Tresen. Süße und Milch laut aushandeln.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "ขอกาแฟเย็นหนึ่งแก้ว",
+            "romanization": "khɔ̌ɔ gaa-fɛɛ-yen nʉ̀ng gɛ̂ɛo",
+            "meaning": "Einen Eiskaffee, bitte."
+          },
+          {
+            "role": "B",
+            "script": "หวานปกติไหม",
+            "romanization": "wǎan bpòk-gà-dtì mǎi",
+            "meaning": "Normale Süße?"
+          },
+          {
+            "role": "A",
+            "script": "หวานน้อย",
+            "romanization": "wǎan nɔ́ɔi",
+            "meaning": "Wenig süß."
+          },
+          {
+            "role": "B",
+            "script": "เอานมไหม",
+            "romanization": "ao nom mǎi",
+            "meaning": "Mit Milch?"
+          },
+          {
+            "role": "A",
+            "script": "เอานม",
+            "romanization": "ao nom",
+            "meaning": "Mit Milch."
+          },
+          {
+            "role": "A",
+            "script": "ขอน้ำเปล่าด้วย",
+            "romanization": "khɔ̌ɔ náam-bplàao dûai",
+            "meaning": "Und ein Wasser."
+          },
+          {
+            "role": "B",
+            "script": "ได้เลย",
+            "romanization": "dâai ləəi",
+            "meaning": "Kommt."
+          },
+          {
+            "role": "A",
+            "script": "ขอบคุณ",
+            "romanization": "khɔ̀ɔp-khun",
+            "meaning": "Danke."
+          }
+        ]
+      }
+    },
+    {
+      "id": "u17",
+      "order": 17,
+      "title": "Vergleichen",
+      "subtitle": "Größer, besser, am schönsten",
+      "icon": "chart.bar.fill",
+      "color": "orchid",
+      "lessons": [
+        {
+          "id": "u17-l1",
+          "title": "Mehr als",
+          "minutes": 4,
+          "wordIDs": [
+            "w-u17-01",
+            "w-u17-02",
+            "w-u17-03"
+          ],
+          "sentenceIDs": [
+            "s-u17-01",
+            "s-u17-02"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "u17-l2",
+          "title": "Am meisten",
+          "minutes": 4,
+          "wordIDs": [
+            "w-u17-04",
+            "w-u17-05",
+            "w-u17-06"
+          ],
+          "sentenceIDs": [
+            "s-u17-03",
+            "s-u17-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "toneDiscrimination",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "u17-l3",
+          "title": "Gleich & anders",
+          "minutes": 4,
+          "wordIDs": [
+            "w-u17-07",
+            "w-u17-08"
+          ],
+          "sentenceIDs": [
+            "s-u17-05",
+            "s-u17-06"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "u17-l4",
+          "title": "Beschreiben",
+          "minutes": 4,
+          "wordIDs": [
+            "w-u17-09",
+            "w-u17-10"
+          ],
+          "sentenceIDs": [
+            "s-u17-01",
+            "s-u17-02"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "toneDiscrimination",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
+            "speakRepeat"
+          ]
+        }
+      ],
+      "level": "A2",
+      "goal": "Ich kann Dinge vergleichen und beschreiben.",
+      "tip": {
+        "title": "Vergleichen mit กว่า und ที่สุด",
+        "body": "Adjektiv + กว่า gwàa = „mehr … als“, Adjektiv + ที่สุด thîi-sùt = „am …-sten“. เหมือน mʉ̌an bedeutet „wie, gleich“.",
+        "examples": [
+          {
+            "script": "ใหญ่กว่า",
+            "romanization": "yài gwàa",
+            "meaning": "größer als"
+          },
+          {
+            "script": "อร่อยที่สุด",
+            "romanization": "à-rɔ̀i thîi-sùt",
+            "meaning": "am leckersten"
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Die richtige Größe",
+        "setting": "Ein Kleidungsstück. Eine Person probiert, die andere reicht die nächste Größe.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "มีขนาดอื่นไหม",
+            "romanization": "mii khà-nàat ʉ̀ʉn mǎi",
+            "meaning": "Gibt es eine andere Größe?"
+          },
+          {
+            "role": "B",
+            "script": "มี",
+            "romanization": "mii",
+            "meaning": "Ja."
+          },
+          {
+            "role": "A",
+            "script": "ขอดูตัวใหญ่กว่า",
+            "romanization": "khɔ̌ɔ duu dtua yài gwàa",
+            "meaning": "Eine Nummer größer, bitte."
+          },
+          {
+            "role": "B",
+            "script": "ตัวนี้",
+            "romanization": "dtua níi",
+            "meaning": "Die hier."
+          },
+          {
+            "role": "A",
+            "script": "ลองได้ไหม",
+            "romanization": "lɔɔng dâai mǎi",
+            "meaning": "Darf ich anprobieren?"
+          },
+          {
+            "role": "B",
+            "script": "ได้เลย",
+            "romanization": "dâai ləəi",
+            "meaning": "Ja, klar."
+          },
+          {
+            "role": "A",
+            "script": "พอดี",
+            "romanization": "phɔɔ-dii",
+            "meaning": "Passt."
+          },
+          {
+            "role": "A",
+            "script": "เอาตัวนี้",
+            "romanization": "ao dtua níi",
+            "meaning": "Ich nehme die."
+          }
+        ]
+      }
+    },
+    {
+      "id": "u18",
+      "order": 18,
+      "title": "Pläne & Verabredungen",
+      "subtitle": "Müssen, sollen, verschieben",
+      "icon": "calendar",
+      "color": "coral",
+      "lessons": [
+        {
+          "id": "u18-l1",
+          "title": "Zeit haben",
+          "minutes": 4,
+          "wordIDs": [
+            "w-u18-01",
+            "w-u18-02",
+            "w-u18-03"
+          ],
+          "sentenceIDs": [
+            "s-u18-01",
+            "s-u18-02"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "u18-l2",
+          "title": "Müssen & sollen",
+          "minutes": 4,
+          "wordIDs": [
+            "w-u18-04",
+            "w-u18-05"
+          ],
+          "sentenceIDs": [
+            "s-u18-03",
+            "s-u18-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "toneDiscrimination",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "u18-l3",
+          "title": "Verabreden",
+          "minutes": 4,
+          "wordIDs": [
+            "w-u18-06",
+            "w-u18-07"
+          ],
+          "sentenceIDs": [
+            "s-u18-05",
+            "s-u18-06"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "u18-l4",
+          "title": "Verschieben",
+          "minutes": 4,
+          "wordIDs": [
+            "w-u18-08",
+            "w-u18-09"
+          ],
+          "sentenceIDs": [
+            "s-u18-01",
+            "s-u18-02"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "toneDiscrimination",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "dialogue",
+            "speakRepeat"
+          ]
+        }
+      ],
+      "level": "A2",
+      "goal": "Ich kann Pläne machen und Verabredungen verschieben.",
+      "tip": {
+        "title": "Müssen, sollen, möchten",
+        "body": "ต้อง dtɔ̂ng (müssen), ควร khuan (sollten) und อยาก yàak (möchten) stehen vor dem Verb. ได้ไหม dâai mǎi am Ende macht eine höfliche Bitte daraus.",
+        "examples": [
+          {
+            "script": "ต้องไป",
+            "romanization": "dtɔ̂ng bpai",
+            "meaning": "muss gehen"
+          },
+          {
+            "script": "เลื่อนได้ไหม",
+            "romanization": "lʉ̂an dâai mǎi",
+            "meaning": "Können wir verschieben?"
+          }
+        ]
+      },
+      "dialogue": {
+        "title": "Nach dem Weg fragen",
+        "setting": "Eine Person ist neu in der Stadt, die andere kennt den Tempel. Zeigt wirklich mit der Hand.",
+        "lines": [
+          {
+            "role": "A",
+            "script": "ขอโทษ",
+            "romanization": "khɔ̌ɔ-thôot",
+            "meaning": "Entschuldigung."
+          },
+          {
+            "role": "A",
+            "script": "วัดพระแก้วอยู่ที่ไหน",
+            "romanization": "wát phrá-gɛ̂ɛo yùu thîi-nǎi",
+            "meaning": "Wo ist Wat Phra Kaew?"
+          },
+          {
+            "role": "B",
+            "script": "ตรงไป",
+            "romanization": "dtrong bpai",
+            "meaning": "Immer geradeaus."
+          },
+          {
+            "role": "B",
+            "script": "แล้วเลี้ยวซ้าย",
+            "romanization": "lɛ́ɛo líiao sâai",
+            "meaning": "Dann links."
+          },
+          {
+            "role": "A",
+            "script": "ไกลไหม",
+            "romanization": "glai mǎi",
+            "meaning": "Ist es weit?"
+          },
+          {
+            "role": "B",
+            "script": "ไม่ไกล",
+            "romanization": "mâi glai",
+            "meaning": "Nicht weit."
+          },
+          {
+            "role": "B",
+            "script": "เดินห้านาที",
+            "romanization": "dəən hâa naa-thii",
+            "meaning": "Fünf Minuten zu Fuß."
+          },
+          {
+            "role": "A",
+            "script": "ขอบคุณมาก",
+            "romanization": "khɔ̀ɔp-khun mâak",
+            "meaning": "Vielen Dank."
+          }
+        ]
+      }
+    },
+    {
+      "id": "u19",
+      "order": 19,
+      "title": "Erzählen & Meinung",
+      "subtitle": "Weil, wenn, aber, deshalb",
+      "icon": "text.bubble.fill",
+      "color": "deepblue",
+      "lessons": [
+        {
+          "id": "u19-l1",
+          "title": "Ich denke …",
+          "minutes": 4,
+          "wordIDs": [
+            "w-u19-01",
+            "w-u19-02",
+            "w-u19-03"
+          ],
+          "sentenceIDs": [
+            "s-u19-01",
+            "s-u19-02"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "u19-l2",
+          "title": "Weil & deshalb",
+          "minutes": 4,
+          "wordIDs": [
+            "w-u19-04",
+            "w-u19-05",
+            "w-u19-06"
+          ],
+          "sentenceIDs": [
+            "s-u19-03",
+            "s-u19-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "toneDiscrimination",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "u19-l3",
+          "title": "Wenn … dann",
+          "minutes": 4,
+          "wordIDs": [
+            "w-u19-07",
+            "w-u19-08",
+            "w-u19-09"
+          ],
+          "sentenceIDs": [
+            "s-u19-05",
+            "s-u19-06"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "u19-l4",
+          "title": "Erzählen",
+          "minutes": 4,
+          "wordIDs": [
+            "w-u19-10",
+            "w-u19-11",
+            "w-u19-12"
+          ],
+          "sentenceIDs": [
+            "s-u19-01",
+            "s-u19-02"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "toneDiscrimination",
+            "typeAnswer",
+            "wordOrder",
+            "cloze",
+            "dictation",
+            "translate",
+            "speakRepeat"
+          ]
+        }
+      ],
+      "level": "B1",
+      "goal": "Ich kann erzählen, begründen und meine Meinung sagen.",
+      "tip": {
+        "title": "Sätze verbinden",
+        "body": "เพราะ phrɔ́ (weil), ถ้า … ก็ thâa … gɔ̂ɔ (wenn … dann), แต่ dtɛ̀ɛ (aber) und เลย ləəi (deshalb) machen aus kurzen Sätzen eine Erzählung. คิดว่า khít-wâa leitet deine Meinung ein.",
+        "examples": [
+          {
+            "script": "ถ้าฝนตกก็อยู่บ้าน",
+            "romanization": "thâa fǒn-dtòk gɔ̂ɔ yùu bâan",
+            "meaning": "Wenn es regnet, bleiben wir zu Hause."
+          }
+        ]
+      },
+      "dialogue": null
     }
   ]
 }

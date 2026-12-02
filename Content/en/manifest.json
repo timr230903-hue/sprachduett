@@ -17,7 +17,8 @@
     "units": "units.json",
     "story": "story.json",
     "tones": null,
-    "script": null
+    "script": null,
+    "writing": "writing.json"
   },
   "reviewed": false
 }

@@ -147,17 +147,91 @@ final class ProgressStore {
         return Set(((try? context.fetch(FetchDescriptor<LessonRecord>())) ?? []).map(\.lessonID))
     }
 
-    /// Linearer Pfad: eine Lektion ist offen, wenn die vorige abgeschlossen ist.
+    /// Hauptpfad A1 → B1: eine Lektion ist offen, wenn die vorige abgeschlossen ist. Zwischen zwei Stufen
+    /// muss der Checkpoint-Test der vorigen Stufe bestanden sein. Der Schrift-Kurs (A0) läuft für sich.
     func isUnlocked(_ lesson: Lesson, in pack: ContentPack) -> Bool {
-        let all = pack.allLessons
-        guard let idx = all.firstIndex(where: { $0.id == lesson.id }) else { return false }
+        let done = completedLessonIDs
+        if done.contains(lesson.id) { return true }
+        let script = pack.scriptLessons
+        if let idx = script.firstIndex(where: { $0.id == lesson.id }) {
+            return idx == 0 || done.contains(script[idx - 1].id)
+        }
+        let path = pack.pathLessons
+        guard let idx = path.firstIndex(where: { $0.id == lesson.id }) else { return false }
         if idx == 0 { return true }
-        return completedLessonIDs.contains(all[idx - 1].id)
+        // Spätere Lektionen schon erledigt (z. B. Einstufungstest) → offen.
+        if path[(idx + 1)...].contains(where: { done.contains($0.id) }) { return true }
+        guard done.contains(path[idx - 1].id) else { return false }
+        let level = pack.level(ofLesson: lesson.id)
+        let previousLevel = pack.level(ofLesson: path[idx - 1].id)
+        if let previousLevel, level != previousLevel {
+            return done.contains(CourseLevel.checkpointID(previousLevel))
+        }
+        return true
     }
 
     func nextLesson(in pack: ContentPack) -> Lesson? {
+        pack.pathLessons.first { !completedLessonIDs.contains($0.id) && isUnlocked($0, in: pack) }
+    }
+
+    /// Checkpoint einer Stufe ist spielbar, sobald alle Lektionen der Stufe abgeschlossen sind.
+    func checkpointAvailable(_ level: CourseLevel) -> Bool {
         let done = completedLessonIDs
-        return pack.allLessons.first { !done.contains($0.id) }
+        return level.lessons.allSatisfy { done.contains($0.id) }
+    }
+
+    func passedCheckpoint(_ level: CourseLevel) -> Bool {
+        completedLessonIDs.contains(level.checkpointID)
+    }
+
+    /// Checkpoint bestanden ab 80 %.
+    static let passRate = 0.8
+
+    @discardableResult
+    func completeCheckpoint(_ level: CourseLevel, correct: Int, total: Int, seconds: Int) -> Bool {
+        let passed = total > 0 && Double(correct) / Double(total) >= Self.passRate
+        addXP(correct * XPRules.correctAnswer + (passed ? 50 : 0), seconds: seconds)
+        dayRecord(today).lessons += 1
+        if passed {
+            if let rec = lessonRecord(level.checkpointID) {
+                rec.timesCompleted += 1
+            } else {
+                context.insert(LessonRecord(lessonID: level.checkpointID, completedAt: now(),
+                                            score: Double(correct) / Double(max(1, total))))
+            }
+            addTrophy(id: "level-\(level.code)", kind: "level", title: "\(level.code) geschafft",
+                      detail: level.title)
+        }
+        save()
+        return passed
+    }
+
+    /// Einstufungstest: alle Stufen, die (zusammen mit allen darunter) zu mind. 80 % richtig waren, gelten als erledigt.
+    func applyPlacement(results: [String: (correct: Int, total: Int)], pack: ContentPack) -> [String] {
+        var passed: [String] = []
+        for level in pack.levels where level.code != "A0" {
+            guard let r = results[level.code], r.total > 0, Double(r.correct) / Double(r.total) >= Self.passRate else { break }
+            passed.append(level.code)
+            for lesson in level.lessons where lessonRecord(lesson.id) == nil {
+                context.insert(LessonRecord(lessonID: lesson.id, completedAt: now(), score: 0.8))
+            }
+            if lessonRecord(level.checkpointID) == nil {
+                context.insert(LessonRecord(lessonID: level.checkpointID, completedAt: now(), score: 0.8))
+            }
+        }
+        save()
+        return passed
+    }
+
+    /// Wie frisch eine Lektion sitzt (1 = alles gut, 0 = alles fällig). Nil, wenn noch nicht gelernt.
+    func strength(of lesson: Lesson) -> Double? {
+        guard completedLessonIDs.contains(lesson.id) else { return nil }
+        let ids = lesson.wordIDs + lesson.sentenceIDs
+        let cards = cardStates
+        let known = ids.compactMap { cards[$0] }
+        guard !known.isEmpty else { return 1 }
+        let due = known.filter { $0.due <= now() }.count
+        return 1 - Double(due) / Double(known.count)
     }
 
     func unitsCompleted(in pack: ContentPack) -> Int {

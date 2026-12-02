@@ -228,11 +228,11 @@ final class AppModel {
     /// Lektionen, die beide freigeschaltet haben (für faire Duelle).
     func duelLessonIDs() -> [String] {
         let mine = progress.completedLessonIDs
-        let pool = pack.allLessons.filter { mine.contains($0.id) }
+        let pool = pack.pathLessons.filter { mine.contains($0.id) }
         let partnerCount = couple.partner?.lessonsCompleted ?? pool.count
         let fair = pool.prefix(max(2, min(pool.count, partnerCount)))
         let ids = fair.map(\.id)
-        return ids.isEmpty ? pack.allLessons.prefix(2).map(\.id) : ids
+        return ids.isEmpty ? pack.pathLessons.prefix(2).map(\.id) : ids
     }
 
     func chapterTitle(_ text: String) -> String {

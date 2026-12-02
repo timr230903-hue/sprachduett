@@ -134,6 +134,7 @@
         }
       ],
       "wordIDs": [
+        "w-en-mehr",
         "w-en-bitte"
       ],
       "note": null,
@@ -1229,6 +1230,638 @@
         }
       ],
       "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u11-01",
+      "script": "Yesterday I was at home.",
+      "romanization": "Yesterday I was at home.",
+      "meaning": "Gestern war ich zu Hause.",
+      "tokens": [
+        {
+          "script": "Yesterday",
+          "romanization": "Yesterday"
+        },
+        {
+          "script": "I",
+          "romanization": "I"
+        },
+        {
+          "script": "was",
+          "romanization": "was"
+        },
+        {
+          "script": "at",
+          "romanization": "at"
+        },
+        {
+          "script": "home.",
+          "romanization": "home."
+        }
+      ],
+      "wordIDs": [
+        "w-en-ich",
+        "w-en-war",
+        "w-en-zuhause"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u11-02",
+      "script": "I have already eaten.",
+      "romanization": "I have already eaten.",
+      "meaning": "Ich habe schon gegessen.",
+      "tokens": [
+        {
+          "script": "I",
+          "romanization": "I"
+        },
+        {
+          "script": "have",
+          "romanization": "have"
+        },
+        {
+          "script": "already",
+          "romanization": "already"
+        },
+        {
+          "script": "eaten.",
+          "romanization": "eaten."
+        }
+      ],
+      "wordIDs": [
+        "w-en-ich",
+        "w-en-schon"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u11-03",
+      "script": "Tomorrow we will go to the sea.",
+      "romanization": "Tomorrow we will go to the sea.",
+      "meaning": "Morgen fahren wir ans Meer.",
+      "tokens": [
+        {
+          "script": "Tomorrow",
+          "romanization": "Tomorrow"
+        },
+        {
+          "script": "we",
+          "romanization": "we"
+        },
+        {
+          "script": "will",
+          "romanization": "will"
+        },
+        {
+          "script": "go",
+          "romanization": "go"
+        },
+        {
+          "script": "to",
+          "romanization": "to"
+        },
+        {
+          "script": "the",
+          "romanization": "the"
+        },
+        {
+          "script": "sea.",
+          "romanization": "sea."
+        }
+      ],
+      "wordIDs": [
+        "w-en-wir",
+        "w-en-werden"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u11-04",
+      "script": "He is cooking right now.",
+      "romanization": "He is cooking right now.",
+      "meaning": "Er kocht gerade.",
+      "tokens": [
+        {
+          "script": "He",
+          "romanization": "He"
+        },
+        {
+          "script": "is",
+          "romanization": "is"
+        },
+        {
+          "script": "cooking",
+          "romanization": "cooking"
+        },
+        {
+          "script": "right",
+          "romanization": "right"
+        },
+        {
+          "script": "now.",
+          "romanization": "now."
+        }
+      ],
+      "wordIDs": [
+        "w-en-rechts",
+        "w-en-jetzt"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u11-05",
+      "script": "Next week we will learn together.",
+      "romanization": "Next week we will learn together.",
+      "meaning": "Nächste Woche lernen wir zusammen.",
+      "tokens": [
+        {
+          "script": "Next",
+          "romanization": "Next"
+        },
+        {
+          "script": "week",
+          "romanization": "week"
+        },
+        {
+          "script": "we",
+          "romanization": "we"
+        },
+        {
+          "script": "will",
+          "romanization": "will"
+        },
+        {
+          "script": "learn",
+          "romanization": "learn"
+        },
+        {
+          "script": "together.",
+          "romanization": "together."
+        }
+      ],
+      "wordIDs": [
+        "w-en-woche",
+        "w-en-wir",
+        "w-en-werden",
+        "w-en-zusammen"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u11-06",
+      "script": "I've never been there.",
+      "romanization": "I've never been there.",
+      "meaning": "Ich war noch nie dort.",
+      "tokens": [
+        {
+          "script": "I've",
+          "romanization": "I've"
+        },
+        {
+          "script": "never",
+          "romanization": "never"
+        },
+        {
+          "script": "been",
+          "romanization": "been"
+        },
+        {
+          "script": "there.",
+          "romanization": "there."
+        }
+      ],
+      "wordIDs": [
+        "w-en-dort"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u12-01",
+      "script": "This one is better.",
+      "romanization": "This one is better.",
+      "meaning": "Das hier ist besser.",
+      "tokens": [
+        {
+          "script": "This",
+          "romanization": "This"
+        },
+        {
+          "script": "one",
+          "romanization": "one"
+        },
+        {
+          "script": "is",
+          "romanization": "is"
+        },
+        {
+          "script": "better.",
+          "romanization": "better."
+        }
+      ],
+      "wordIDs": [
+        "w-en-eins",
+        "w-en-besser"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u12-02",
+      "script": "Tea is better than coffee.",
+      "romanization": "Tea is better than coffee.",
+      "meaning": "Tee ist besser als Kaffee.",
+      "tokens": [
+        {
+          "script": "Tea",
+          "romanization": "Tea"
+        },
+        {
+          "script": "is",
+          "romanization": "is"
+        },
+        {
+          "script": "better",
+          "romanization": "better"
+        },
+        {
+          "script": "than",
+          "romanization": "than"
+        },
+        {
+          "script": "coffee.",
+          "romanization": "coffee."
+        }
+      ],
+      "wordIDs": [
+        "w-en-besser",
+        "w-en-als_vergleich",
+        "w-en-kaffee"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u12-03",
+      "script": "That's very interesting.",
+      "romanization": "That's very interesting.",
+      "meaning": "Das ist sehr interessant.",
+      "tokens": [
+        {
+          "script": "That's",
+          "romanization": "That's"
+        },
+        {
+          "script": "very",
+          "romanization": "very"
+        },
+        {
+          "script": "interesting.",
+          "romanization": "interesting."
+        }
+      ],
+      "wordIDs": [
+        "w-en-interessant"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u12-04",
+      "script": "We have to leave early.",
+      "romanization": "We have to leave early.",
+      "meaning": "Wir müssen früh los.",
+      "tokens": [
+        {
+          "script": "We",
+          "romanization": "We"
+        },
+        {
+          "script": "have",
+          "romanization": "have"
+        },
+        {
+          "script": "to",
+          "romanization": "to"
+        },
+        {
+          "script": "leave",
+          "romanization": "leave"
+        },
+        {
+          "script": "early.",
+          "romanization": "early."
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u12-05",
+      "script": "I want to go to the cinema.",
+      "romanization": "I want to go to the cinema.",
+      "meaning": "Ich möchte ins Kino gehen.",
+      "tokens": [
+        {
+          "script": "I",
+          "romanization": "I"
+        },
+        {
+          "script": "want",
+          "romanization": "want"
+        },
+        {
+          "script": "to",
+          "romanization": "to"
+        },
+        {
+          "script": "go",
+          "romanization": "go"
+        },
+        {
+          "script": "to",
+          "romanization": "to"
+        },
+        {
+          "script": "the",
+          "romanization": "the"
+        },
+        {
+          "script": "cinema.",
+          "romanization": "cinema."
+        }
+      ],
+      "wordIDs": [
+        "w-en-ich"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u12-06",
+      "script": "It's best if we go together.",
+      "romanization": "It's best if we go together.",
+      "meaning": "Am besten gehen wir zusammen.",
+      "tokens": [
+        {
+          "script": "It's",
+          "romanization": "It's"
+        },
+        {
+          "script": "best",
+          "romanization": "best"
+        },
+        {
+          "script": "if",
+          "romanization": "if"
+        },
+        {
+          "script": "we",
+          "romanization": "we"
+        },
+        {
+          "script": "go",
+          "romanization": "go"
+        },
+        {
+          "script": "together.",
+          "romanization": "together."
+        }
+      ],
+      "wordIDs": [
+        "w-en-am_besten",
+        "w-en-wenn",
+        "w-en-wir",
+        "w-en-zusammen"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u13-01",
+      "script": "I think it's fun.",
+      "romanization": "I think it's fun.",
+      "meaning": "Ich denke, das macht Spaß.",
+      "tokens": [
+        {
+          "script": "I",
+          "romanization": "I"
+        },
+        {
+          "script": "think",
+          "romanization": "think"
+        },
+        {
+          "script": "it's",
+          "romanization": "it's"
+        },
+        {
+          "script": "fun.",
+          "romanization": "fun."
+        }
+      ],
+      "wordIDs": [
+        "w-en-ich"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u13-02",
+      "script": "I'm learning because I love you.",
+      "romanization": "I'm learning because I love you.",
+      "meaning": "Ich lerne, weil ich dich liebe.",
+      "tokens": [
+        {
+          "script": "I'm",
+          "romanization": "I'm"
+        },
+        {
+          "script": "learning",
+          "romanization": "learning"
+        },
+        {
+          "script": "because",
+          "romanization": "because"
+        },
+        {
+          "script": "I",
+          "romanization": "I"
+        },
+        {
+          "script": "love",
+          "romanization": "love"
+        },
+        {
+          "script": "you.",
+          "romanization": "you."
+        }
+      ],
+      "wordIDs": [
+        "w-en-weil",
+        "w-en-ich",
+        "w-en-liebe",
+        "w-en-du"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u13-03",
+      "script": "If it rains, we'll stay home.",
+      "romanization": "If it rains, we'll stay home.",
+      "meaning": "Wenn es regnet, bleiben wir zu Hause.",
+      "tokens": [
+        {
+          "script": "If",
+          "romanization": "If"
+        },
+        {
+          "script": "it",
+          "romanization": "it"
+        },
+        {
+          "script": "rains,",
+          "romanization": "rains,"
+        },
+        {
+          "script": "we'll",
+          "romanization": "we'll"
+        },
+        {
+          "script": "stay",
+          "romanization": "stay"
+        },
+        {
+          "script": "home.",
+          "romanization": "home."
+        }
+      ],
+      "wordIDs": [
+        "w-en-zuhause"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u13-04",
+      "script": "Maybe we'll go tomorrow.",
+      "romanization": "Maybe we'll go tomorrow.",
+      "meaning": "Vielleicht fahren wir morgen.",
+      "tokens": [
+        {
+          "script": "Maybe",
+          "romanization": "Maybe"
+        },
+        {
+          "script": "we'll",
+          "romanization": "we'll"
+        },
+        {
+          "script": "go",
+          "romanization": "go"
+        },
+        {
+          "script": "tomorrow.",
+          "romanization": "tomorrow."
+        }
+      ],
+      "wordIDs": [
+        "w-en-morgen"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u13-05",
+      "script": "Tell me about your trip.",
+      "romanization": "Tell me about your trip.",
+      "meaning": "Erzähl mir von deiner Reise.",
+      "tokens": [
+        {
+          "script": "Tell",
+          "romanization": "Tell"
+        },
+        {
+          "script": "me",
+          "romanization": "me"
+        },
+        {
+          "script": "about",
+          "romanization": "about"
+        },
+        {
+          "script": "your",
+          "romanization": "your"
+        },
+        {
+          "script": "trip.",
+          "romanization": "trip."
+        }
+      ],
+      "wordIDs": [
+        "w-en-reise"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u13-06",
+      "script": "It was nice, but tiring.",
+      "romanization": "It was nice, but tiring.",
+      "meaning": "Es war schön, aber anstrengend.",
+      "tokens": [
+        {
+          "script": "It",
+          "romanization": "It"
+        },
+        {
+          "script": "was",
+          "romanization": "was"
+        },
+        {
+          "script": "nice,",
+          "romanization": "nice,"
+        },
+        {
+          "script": "but",
+          "romanization": "but"
+        },
+        {
+          "script": "tiring.",
+          "romanization": "tiring."
+        }
+      ],
+      "wordIDs": [
+        "w-en-war",
+        "w-en-aber"
+      ],
       "note": null,
       "audio": null,
       "reviewed": false

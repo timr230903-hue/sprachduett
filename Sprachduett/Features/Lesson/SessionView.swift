@@ -89,6 +89,12 @@ struct SessionView: View {
             WordOrderView(question: q, showRomanization: roman, revealed: revealed) { session.submit(correct: $0) }
         case .cloze(let q):
             ClozeView(question: q, showRomanization: roman, revealed: revealed) { session.submit(correct: $0) }
+        case .typing(let q):
+            TypingExerciseView(question: q, kind: ex.kind, revealed: revealed) { session.submit(correct: $0) }
+        case .dialogue(let q):
+            DialogueExerciseView(question: q, showRomanization: roman, revealed: revealed) { session.submit(correct: $0) }
+        case .trace(let c):
+            TraceExerciseView(character: c) { session.submit(correct: true) }
         case .speak(let item):
             SpeakRepeatView(item: item, showRomanization: roman, onAnswer: { session.submit(correct: $0) },
                             onSkip: { session.skip() })
@@ -107,6 +113,14 @@ struct SessionView: View {
             return "\(t.script) · \(t.romanization)"
         case .speak(let item), .flashcard(let item):
             return "\(item.script) · \(item.romanization)"
+        case .typing(let q):
+            if let r = q.solutionRomanization, r.lowercased() != q.solution.lowercased() { return "\(q.solution) · \(r)" }
+            return q.solution
+        case .dialogue(let q):
+            let l = q.options[q.correctIndex]
+            return "\(l.script) · \(l.meaning)"
+        case .trace(let c):
+            return "\(c.character) · \(c.sound)"
         }
     }
 }
@@ -197,6 +211,10 @@ struct SessionSummaryView: View {
         case .duel: String(localized: "Duell gespielt! ⚡️")
         case .review: String(localized: "Aufgefrischt! 🌿")
         case .lesson: correct == total ? String(localized: "Fehlerfrei! 🎉") : String(localized: "Lektion geschafft! 🌅")
+        case .checkpoint(let level):
+            Double(correct) / Double(max(1, total)) >= ProgressStore.passRate
+                ? String(localized: "\(level) bestanden! 🏅") : String(localized: "Noch nicht ganz – \(Int(ProgressStore.passRate * 100)) % brauchst du.")
+        case .placement: String(localized: "Einstufung abgeschlossen 🧭")
         }
     }
 

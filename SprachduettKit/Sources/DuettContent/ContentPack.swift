@@ -11,6 +11,7 @@ public struct ContentPack: Sendable {
     public let chapters: [StoryChapter]
     public let toneCatalog: ToneCatalog?
     public let characters: [ScriptCharacter]
+    public let writingPrompts: [WritingPrompt]
 
     private let wordIndex: [String: Word]
     private let sentenceIndex: [String: Sentence]
@@ -18,7 +19,9 @@ public struct ContentPack: Sendable {
     private let unitOfLesson: [String: String]
 
     public init(manifest: PackManifest, words: [Word], sentences: [Sentence], units: [Unit],
-                chapters: [StoryChapter], toneCatalog: ToneCatalog?, characters: [ScriptCharacter]) {
+                chapters: [StoryChapter], toneCatalog: ToneCatalog?, characters: [ScriptCharacter],
+                writingPrompts: [WritingPrompt] = []) {
+        self.writingPrompts = writingPrompts
         self.manifest = manifest
         self.words = words
         self.sentences = sentences
@@ -46,6 +49,21 @@ public struct ContentPack: Sendable {
     public func unit(_ id: String) -> Unit? { units.first { $0.id == id } }
     public func unit(ofLesson id: String) -> Unit? { unitOfLesson[id].flatMap { unit($0) } }
     public func chapter(_ id: String) -> StoryChapter? { chapters.first { $0.id == id } }
+    public func character(_ id: String) -> ScriptCharacter? { characters.first { $0.id == id } }
+
+    /// Kurs nach Stufen. A0 (Schrift & Aussprache) ist ein eigener Bereich, der Hauptpfad beginnt bei A1.
+    public var levels: [CourseLevel] {
+        CourseLevel.order.compactMap { code in
+            let u = units.filter { $0.cefr == code }
+            return u.isEmpty ? nil : CourseLevel(code: code, units: u)
+        }
+    }
+
+    /// Lektionen des Hauptpfads (ohne Schrift-Kurs) in Reihenfolge.
+    public var pathLessons: [Lesson] { units.filter { !$0.isScriptCourse }.flatMap(\.lessons) }
+    public var scriptLessons: [Lesson] { units.filter(\.isScriptCourse).flatMap(\.lessons) }
+
+    public func level(ofLesson id: String) -> String? { unit(ofLesson: id)?.cefr }
 
     /// Alle Lektionen in Pfad-Reihenfolge.
     public var allLessons: [Lesson] { units.flatMap(\.lessons) }
@@ -156,8 +174,12 @@ public enum ContentLoader {
         if let s = f.script {
             chars = try decode(ScriptFile.self, folder.appendingPathComponent(s)).characters
         }
+        var prompts: [WritingPrompt] = []
+        if let w = f.writing {
+            prompts = try decode(WritingFile.self, folder.appendingPathComponent(w)).prompts
+        }
         return ContentPack(manifest: manifest, words: words, sentences: sentences, units: units,
-                           chapters: chapters, toneCatalog: tones, characters: chars)
+                           chapters: chapters, toneCatalog: tones, characters: chars, writingPrompts: prompts)
     }
 
     static func decode<T: Decodable>(_ type: T.Type, _ url: URL) throws -> T {
@@ -167,4 +189,42 @@ public enum ContentLoader {
         let data = try Data(contentsOf: url)
         return try JSONDecoder().decode(T.self, from: data)
     }
+}
+
+/// GER-Stufe mit ihren Einheiten.
+public struct CourseLevel: Sendable, Hashable, Identifiable {
+    public static let order = ["A0", "A1", "A2", "B1", "B2", "C1"]
+
+    public var code: String
+    public var units: [Unit]
+    public var id: String { code }
+
+    public var title: String {
+        switch code {
+        case "A0": "Schrift & Aussprache"
+        case "A1": "A1 · Einstieg"
+        case "A2": "A2 · Grundlagen"
+        case "B1": "B1 · Mittelstufe"
+        case "B2": "B2 · Fließend werden"
+        default: "C1 · Fortgeschritten"
+        }
+    }
+
+    public var goal: String {
+        switch code {
+        case "A0": "Ich kann die Schrift lesen und die Laute aussprechen."
+        case "A1": "Ich kann mich vorstellen und einfache Alltagssätze verstehen und sagen."
+        case "A2": "Ich kann über Vergangenes und Pläne sprechen, einkaufen, mich verabreden."
+        case "B1": "Ich kann erzählen, meine Meinung sagen und längere Texte verstehen."
+        case "B2": "Ich kann mich spontan und fließend unterhalten."
+        default: "Ich kann mich in fast allen Situationen sicher ausdrücken."
+        }
+    }
+
+    public var lessons: [Lesson] { units.flatMap(\.lessons) }
+
+    /// ID des Abschlusstests einer Stufe (wird wie eine Lektion gespeichert).
+    public var checkpointID: String { "checkpoint-\(code)" }
+
+    public static func checkpointID(_ code: String) -> String { "checkpoint-\(code)" }
 }

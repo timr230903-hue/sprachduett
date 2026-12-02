@@ -96,7 +96,7 @@ struct ExerciseGeneratorTests {
     var generator: ExerciseGenerator { ExerciseGenerator(pack: pack) }
 
     @Test func lessonHasVarietyAndValidAnswers() throws {
-        let lesson = try #require(pack.allLessons.first)
+        let lesson = try #require(pack.pathLessons.first)
         let exercises = generator.lesson(lesson, seed: 1, speechAvailable: true)
         #expect(exercises.count >= 8)
         #expect(exercises.first?.kind == .flashcard)
@@ -118,7 +118,7 @@ struct ExerciseGeneratorTests {
     }
 
     @Test func withoutSpeechNoSpeakExercise() throws {
-        let lesson = try #require(pack.allLessons.first)
+        let lesson = try #require(pack.pathLessons.first)
         let exercises = generator.lesson(lesson, seed: 1, speechAvailable: false)
         #expect(!exercises.contains { $0.kind == .speakRepeat })
     }
@@ -131,7 +131,7 @@ struct ExerciseGeneratorTests {
     }
 
     @Test func duelIsIdenticalForSameSeed() {
-        let lessons = pack.allLessons.prefix(6).map(\.id)
+        let lessons = pack.pathLessons.prefix(6).map(\.id)
         let a = generator.duel(lessonIDs: Array(lessons), seed: 99)
         let b = ExerciseGenerator(pack: pack).duel(lessonIDs: Array(lessons), seed: 99)
         #expect(a.count == 10)
@@ -141,7 +141,7 @@ struct ExerciseGeneratorTests {
     }
 
     @Test func reviewCoversWordsAndSentences() throws {
-        let lesson = try #require(pack.allLessons.first)
+        let lesson = try #require(pack.pathLessons.first)
         let ids = Array(lesson.wordIDs.prefix(3)) + Array(lesson.sentenceIDs.prefix(1))
         let ex = generator.review(itemIDs: ids, seed: 5)
         #expect(ex.count == ids.count)
@@ -149,7 +149,7 @@ struct ExerciseGeneratorTests {
     }
 
     @Test func couchMixesSentences() {
-        let ids = pack.allLessons.prefix(4).map(\.id)
+        let ids = pack.pathLessons.prefix(4).map(\.id)
         let ex = generator.couch(lessonIDs: Array(ids), seed: 2)
         #expect(ex.count == 12)
         #expect(ex.contains { $0.kind == .wordOrder })
@@ -174,8 +174,8 @@ struct AllPacksTests {
             if !pack.manifest.hasScript { #expect(!ex.contains { $0.kind == .scriptRecognition }) }
             if !pack.manifest.hasTones { #expect(!ex.contains { $0.kind == .toneDiscrimination }) }
         }
-        let duel = generator.duel(lessonIDs: pack.allLessons.prefix(4).map(\.id), seed: 5)
-        #expect(duel == ExerciseGenerator(pack: pack).duel(lessonIDs: pack.allLessons.prefix(4).map(\.id), seed: 5))
+        let duel = generator.duel(lessonIDs: pack.pathLessons.prefix(4).map(\.id), seed: 5)
+        #expect(duel == ExerciseGenerator(pack: pack).duel(lessonIDs: pack.pathLessons.prefix(4).map(\.id), seed: 5))
     }
 
     @Test func indexListsAllPacks() throws {
@@ -201,5 +201,57 @@ struct AllPacksTests {
         let ex = try #require(gen.wordExercise(.toneDiscrimination, word: word, reverse: false, rng: &rng))
         guard case .choice(let q) = ex.payload else { Issue.record("Auswahlfrage erwartet"); return }
         #expect(q.options.allSatisfy { Tone.mandarin.contains($0.tone ?? .mid) })
+    }
+}
+
+
+@Suite("Kurs nach Stufen")
+struct CourseTests {
+    let pack = Fixture.pack
+
+    @Test func levelsInOrder() {
+        #expect(pack.levels.map(\.code) == ["A0", "A1", "A2", "B1"])
+        #expect(pack.pathLessons.first?.id == "u01-l1")
+        #expect(pack.scriptLessons.allSatisfy { !($0.characterIDs ?? []).isEmpty })
+    }
+
+    @Test func everyUnitHasTipAndGoal() {
+        for unit in pack.units {
+            #expect(unit.tip != nil, "\(unit.id)")
+            #expect(unit.goal != nil, "\(unit.id)")
+        }
+    }
+
+    @Test func scriptLessonTracesAndQuizzes() throws {
+        let lesson = try #require(pack.scriptLessons.first)
+        let ex = ExerciseGenerator(pack: pack).lesson(lesson, seed: 1, speechAvailable: false)
+        #expect(ex.first?.kind == .trace)
+        #expect(ex.contains { $0.kind == .letterSound })
+    }
+
+    @Test func advancedLessonsWriteAndListen() throws {
+        let unit = try #require(pack.units.first { $0.cefr == "A2" && $0.dialogue != nil })
+        let lesson = try #require(unit.lessons.last)
+        let ex = ExerciseGenerator(pack: pack).lesson(lesson, seed: 2, speechAvailable: false)
+        #expect(ex.contains { $0.kind == .typeAnswer })
+        #expect(ex.contains { $0.kind == .dictation })
+        #expect(ex.contains { $0.kind == .translate })
+        #expect(ex.contains { $0.kind == .dialogue })
+        for e in ex {
+            if case .dialogue(let q) = e.payload { #expect(q.options.indices.contains(q.correctIndex)) }
+            if case .typing(let q) = e.payload { #expect(!q.answers.isEmpty) }
+        }
+    }
+
+    @Test(arguments: ["th-de", "ru-de", "en-de", "zh-de"])
+    func checkpointAndPlacement(_ id: String) throws {
+        let p = try ContentLoader.load(root: Fixture.contentRoot, packID: id)
+        let gen = ExerciseGenerator(pack: p)
+        for level in p.levels where level.code != "A0" {
+            #expect(gen.checkpoint(level: level.code, seed: 1).count >= 10, "\(id) \(level.code)")
+        }
+        let placement = gen.placement(seed: 3)
+        #expect(Set(placement.map(\.level)) == Set(p.levels.map(\.code).filter { $0 != "A0" }))
+        #expect(!p.writingPrompts.isEmpty)
     }
 }
