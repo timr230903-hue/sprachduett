@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2654F"/><stop offset="0.45" stop-color="#E8775A"/><stop offset="1" stop-color="#1E2D55"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#sky)"/>
+  <g fill="#FFF5EC"><circle cx="362.0" cy="470.0" r="205.0"/><polygon points="240.5,635.1 512.0,835.0 504.0,510.0"/></g>
+  <g stroke="#1E2D55" stroke-width="18"><g fill="#FFBE50"><circle cx="662.0" cy="470.0" r="205.0"/><polygon points="783.5,635.1 512.0,835.0 520.0,510.0"/></g></g>
+  <g fill="#FFBE50"><circle cx="662.0" cy="470.0" r="205.0"/><polygon points="783.5,635.1 512.0,835.0 520.0,510.0"/></g>
+  <circle cx="300.0" cy="460.0" r="22" fill="#F2654F"/><circle cx="362.0" cy="460.0" r="22" fill="#F2654F"/><circle cx="424.0" cy="460.0" r="22" fill="#F2654F"/><circle cx="600.0" cy="460.0" r="22" fill="#FFF5EC"/><circle cx="662.0" cy="460.0" r="22" fill="#FFF5EC"/><circle cx="724.0" cy="460.0" r="22" fill="#FFF5EC"/>
+</svg>

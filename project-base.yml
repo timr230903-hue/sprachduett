@@ -1,0 +1,126 @@
+# Sprachduett – XcodeGen-Spezifikation ohne Widget.
+# `xcodegen generate` nutzt project.yml (= diese Datei + Widget-Extension).
+# `xcodegen generate --spec project-base.yml` erzeugt das Projekt ohne Widget,
+# z. B. für Release-Builds, solange das App-Store-Profil noch keine App Group enthält.
+name: Sprachduett
+options:
+  bundleIdPrefix: de.timroot
+  deploymentTarget:
+    iOS: "17.0"
+  developmentLanguage: de
+  createIntermediateGroups: true
+  groupSortPosition: top
+packages:
+  SprachduettKit:
+    path: SprachduettKit
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    DEVELOPMENT_TEAM: "3YVJ6AK57U"
+    CODE_SIGN_STYLE: Automatic
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    MARKETING_VERSION: "2.0"
+    CURRENT_PROJECT_VERSION: "1"
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    DEAD_CODE_STRIPPING: YES
+    # YES: CloudKit-Paarung aktiv. CI-Testbuilds setzen NO (unsigniert, kein Container).
+    SPRACHDUETT_CLOUDKIT: "YES"
+    SPRACHDUETT_APP_GROUP: group.de.timroot.sprachduett
+targets:
+  Sprachduett:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sprachduett
+      - path: Content
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - package: SprachduettKit
+        product: DuettContent
+      - package: SprachduettKit
+        product: DuettCore
+    info:
+      path: Config/Info.plist
+      properties:
+        CFBundleDisplayName: Sprachduett
+        CFBundleDevelopmentRegion: de
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.education
+        ITSAppUsesNonExemptEncryption: false
+        CKSharingSupported: true
+        UIBackgroundModes: [remote-notification]
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIRequiresFullScreen: true
+        NSSpeechRecognitionUsageDescription: Sprachduett prüft beim Nachsprechen, ob dein Thai verstanden wird. Wenn möglich bleibt die Erkennung auf dem iPhone.
+        NSMicrophoneUsageDescription: Das Mikrofon ist nur beim Nachsprechen aktiv.
+        CFBundleURLTypes:
+          - CFBundleURLName: de.timroot.sprachduett
+            CFBundleURLSchemes: [sprachduett]
+        SprachduettCloudKitEnabled: $(SPRACHDUETT_CLOUDKIT)
+        SprachduettAppGroup: $(SPRACHDUETT_APP_GROUP)
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.timroot.sprachduett
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        CODE_SIGN_ENTITLEMENTS: Config/Sprachduett-$(SPRACHDUETT_ENTITLEMENTS).entitlements
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: NO
+      configs:
+        Debug:
+          SPRACHDUETT_ENTITLEMENTS: Debug
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG
+        Release:
+          SPRACHDUETT_ENTITLEMENTS: Release
+  SprachduettTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: SprachduettTests
+    dependencies:
+      - target: Sprachduett
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.timroot.sprachduett.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: $(BUILT_PRODUCTS_DIR)/Sprachduett.app/Sprachduett
+        BUNDLE_LOADER: $(TEST_HOST)
+  SprachduettUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: SprachduettUITests
+    dependencies:
+      - target: Sprachduett
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.timroot.sprachduett.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: Sprachduett
+schemes:
+  Sprachduett:
+    build:
+      targets:
+        Sprachduett: all
+        SprachduettTests: [test]
+        SprachduettUITests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      gatherCoverageData: false
+      targets:
+        - SprachduettTests
+        - SprachduettUITests
+    archive:
+      config: Release

@@ -1,0 +1,116 @@
+# Prüft jeden Push: Content-Packs, Fachkern (swift test), App-Build, Unit- und UI-Tests im Simulator.
+# Unsigniert, ohne CloudKit (SPRACHDUETT_CLOUDKIT=NO).
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+    paths-ignore: ["**.md"]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  content:
+    name: Content validieren
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet jsonschema
+      - run: python3 tools/validate_content.py
+
+  app:
+    name: Build und Tests (macOS)
+    runs-on: macos-15
+    timeout-minutes: 75
+    env:
+      LOG_DIR: build-logs
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Xcode wählen
+        uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+
+      - name: Umgebung
+        run: |
+          mkdir -p "$LOG_DIR"
+          xcodebuild -version
+          swift --version
+          command -v xcodegen >/dev/null || brew install xcodegen
+          xcodegen --version
+
+      - name: Fachkern-Tests (swift test)
+        run: |
+          set -o pipefail
+          swift test --package-path SprachduettKit 2>&1 | tee "$LOG_DIR/swift-test.log"
+
+      - name: Projekt erzeugen
+        run: xcodegen generate
+
+      - name: Simulator wählen
+        run: |
+          DEST=$(python3 - <<'PY'
+          import json, subprocess
+          data = json.loads(subprocess.check_output(["xcrun", "simctl", "list", "devices", "available", "-j"]))
+          best = None
+          for runtime, devices in data["devices"].items():
+              if "iOS" not in runtime:
+                  continue
+              version = tuple(int(x) for x in runtime.rsplit("iOS-", 1)[-1].split("-") if x.isdigit())
+              for d in devices:
+                  if d["name"].startswith("iPhone") and "Pro" not in d["name"] and "Plus" not in d["name"]:
+                      key = (version, d["name"])
+                      if best is None or key > best[0]:
+                          best = (key, d["udid"], d["name"])
+          if not best:
+              raise SystemExit("Kein iPhone-Simulator")
+          print(f"id={best[1]}")
+          PY
+          )
+          echo "DEST=platform=iOS Simulator,$DEST" >> "$GITHUB_ENV"
+          echo "Ziel: $DEST"
+
+      - name: Bauen für Tests
+        run: |
+          set -o pipefail
+          xcodebuild build-for-testing \
+            -project Sprachduett.xcodeproj -scheme Sprachduett \
+            -destination "$DEST" -derivedDataPath DerivedData \
+            CODE_SIGNING_ALLOWED=NO SPRACHDUETT_CLOUDKIT=NO \
+            2>&1 | tee "$LOG_DIR/build.log" | xcbeautify --renderer github-actions
+
+      - name: Unit- und UI-Tests
+        run: |
+          set -o pipefail
+          xcodebuild test-without-building \
+            -project Sprachduett.xcodeproj -scheme Sprachduett \
+            -destination "$DEST" -derivedDataPath DerivedData \
+            -resultBundlePath "$LOG_DIR/tests.xcresult" \
+            CODE_SIGNING_ALLOWED=NO SPRACHDUETT_CLOUDKIT=NO \
+            2>&1 | tee "$LOG_DIR/test.log" | xcbeautify --renderer github-actions
+
+      - name: Projekt ohne Widget erzeugen und bauen (Release-Variante)
+        run: |
+          set -o pipefail
+          xcodegen generate --spec project-base.yml
+          xcodebuild build -project Sprachduett.xcodeproj -scheme Sprachduett \
+            -configuration Release -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath DerivedDataBase CODE_SIGNING_ALLOWED=NO \
+            2>&1 | tee "$LOG_DIR/build-base.log" | xcbeautify --renderer github-actions
+
+      - name: Logs hochladen
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ci-logs-${{ github.run_number }}
+          path: ${{ env.LOG_DIR }}
+          if-no-files-found: ignore
+          retention-days: 7
