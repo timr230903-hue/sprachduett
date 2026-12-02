@@ -76,16 +76,17 @@ final class NotificationService: NSObject, UNUserNotificationCenterDelegate {
     }
 
     /// Tägliche Erinnerung zur Wunschzeit. Wird nach dem Lernen auf morgen verschoben.
-    func scheduleDailyReminder(hour: Int, minute: Int, enabled: Bool, learnedToday: Bool, partnerName: String?) {
+    func scheduleDailyReminder(hour: Int, minute: Int, enabled: Bool, learnedToday: Bool, partnerName: String?,
+                               languageName: String) {
         guard isEnabled else { return }
         center.removePendingNotificationRequests(withIdentifiers: [Self.reminderID])
         guard enabled else { return }
         let content = UNMutableNotificationContent()
         content.title = String(localized: "Zeit für dein Duett 🌅")
         if let partnerName {
-            content.body = String(localized: "Ein paar Minuten Thai – und die Paar-Serie mit \(partnerName) bleibt am Leben.")
+            content.body = String(localized: "Ein paar Minuten \(languageName) – und die Paar-Serie mit \(partnerName) bleibt am Leben.")
         } else {
-            content.body = String(localized: "Fünf Minuten Thai halten deine Serie am Leben.")
+            content.body = String(localized: "Fünf Minuten \(languageName) halten deine Serie am Leben.")
         }
         content.sound = .default
         var components = DateComponents()

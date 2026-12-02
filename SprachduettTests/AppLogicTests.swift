@@ -139,3 +139,32 @@ struct SimulatedPartnerTests {
         #expect(couple.snapshot.storyTurns.contains { $0.sceneID == chapter.scenes[1].id && $0.memberID == SimulatedCoupleSync.partnerID })
     }
 }
+
+@MainActor
+@Suite("Sprachen getrennt")
+struct LanguageIsolationTests {
+    @Test func progressStartsAtZeroPerLanguageButProfileIsShared() throws {
+        let shared = try #require(UserDefaults(suiteName: "lang-\(UUID().uuidString)"))
+        let thai = try #require(ContentService.loadDefaultPack())
+        let thContainer = PersistenceSchema.makeContainer(packID: "th-de", inMemory: true)
+        let th = ProgressStore(context: thContainer.mainContext, shared: shared)
+        th.profile.name = "Ben"
+        th.profile.avatar = "lagoon.cap"
+        let lesson = try #require(thai.allLessons.first)
+        _ = th.completeLesson(lesson, answers: [], mistakes: 0, seconds: 120, newItemIDs: lesson.wordIDs,
+                              coupleStreak: 0, pack: thai)
+        #expect(th.profile.totalXP > 0)
+        #expect(th.streak == 1)
+
+        let ruContainer = PersistenceSchema.makeContainer(packID: "ru-de", inMemory: true)
+        let ru = ProgressStore(context: ruContainer.mainContext, shared: shared)
+        #expect(ru.profile.totalXP == 0)
+        #expect(ru.streak == 0)
+        #expect(ru.completedLessonIDs.isEmpty)
+        #expect(ru.earnedAchievementIDs.isEmpty)
+        #expect(ru.dueCount == 0)
+        #expect(ru.profile.name == "Ben")
+        #expect(ru.profile.avatar == "lagoon.cap")
+        #expect(ru.profile.memberID == th.profile.memberID)
+    }
+}

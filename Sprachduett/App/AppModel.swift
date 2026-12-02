@@ -46,26 +46,53 @@ final class AppModel {
     static var current: AppModel?
 
     let config: LaunchConfig
-    let pack: ContentPack
-    let generator: ExerciseGenerator
-    let storyEngine: StoryEngine
-    let progress: ProgressStore
+    /// Alle verfügbaren Sprachen (Content/index.json).
+    let index: ContentIndex
+    private(set) var pack: ContentPack
+    private(set) var generator: ExerciseGenerator
+    private(set) var storyEngine: StoryEngine
+    private(set) var progress: ProgressStore
     let couple: CoupleStore
-    let speech: SpeechService
-    let recognizer: SpeechRecognizerService
+    private(set) var speech: SpeechService
+    private(set) var recognizer: SpeechRecognizerService
     let notifications = NotificationService()
+    /// Einstellungen über alle Sprachen hinweg (UI-Tests: eigener, flüchtiger Bereich).
+    let settings: UserDefaults
+    @ObservationIgnored private var container: ModelContainer
+    @ObservationIgnored private let contentRoot: URL
 
     var selectedTab: AppTab = .learn
     var banner: BannerMessage?
     var celebration: String?
     private(set) var simulatedPartnerEnabled: Bool
 
-    init(config: LaunchConfig, container: ModelContainer, pack: ContentPack) {
+    /// Lädt Index und aktive Sprache. Nil, wenn die Inhalte fehlen.
+    static func make(config: LaunchConfig) -> AppModel? {
+        guard let root = ContentService.bundleRoot, let index = try? ContentLoader.index(at: root) else { return nil }
+        let settings = config.isUITest ? (UserDefaults(suiteName: ephemeralSuite) ?? .standard) : .standard
+        let requested = settings.string(forKey: activePackKey) ?? index.defaultPack
+        let packID = index.packs.contains { $0.id == requested } ? requested : index.defaultPack
+        guard let pack = try? ContentLoader.load(root: root, packID: packID) else { return nil }
+        let allChapters = index.packs.compactMap { entry in
+            entry.id == packID ? pack : try? ContentLoader.load(root: root, packID: entry.id)
+        }.flatMap(\.chapters)
+        return AppModel(config: config, root: root, index: index, settings: settings, pack: pack, allChapters: allChapters)
+    }
+
+    static let activePackKey = "activePack"
+
+    private init(config: LaunchConfig, root: URL, index: ContentIndex, settings: UserDefaults, pack: ContentPack,
+                 allChapters: [StoryChapter]) {
         self.config = config
+        self.index = index
+        self.settings = settings
+        contentRoot = root
         self.pack = pack
         generator = ExerciseGenerator(pack: pack)
         storyEngine = StoryEngine(chapters: pack.chapters)
-        let progressStore = ProgressStore(context: container.mainContext)
+        let container = PersistenceSchema.makeContainer(packID: pack.manifest.id, inMemory: config.isUITest)
+        self.container = container
+        let progressStore = ProgressStore(context: container.mainContext, shared: settings)
         progress = progressStore
         speech = SpeechService(locale: pack.manifest.locale,
                                audio: BundledAudioProvider(packFolder: ContentService.packFolder(pack)))
@@ -74,7 +101,7 @@ final class AppModel {
         let sync: (any CoupleSyncing)?
         if config.simulatedPartner {
             sync = SimulatedCoupleSync(suiteName: config.isUITest ? Self.ephemeralSuite : nil,
-                                       chapters: pack.chapters, reactionDelay: config.isUITest ? 2 : 12)
+                                       chapters: allChapters, reactionDelay: config.isUITest ? 2 : 12)
         } else if config.cloudKitEnabled {
             sync = CloudKitCoupleSync()
         } else {
@@ -82,6 +109,8 @@ final class AppModel {
         }
         couple = CoupleStore(myID: progressStore.profile.memberID, sync: sync,
                              cacheName: config.isUITest || config.isUnitTest ? "couple-test.json" : "couple.json")
+        couple.packID = pack.manifest.id
+        allStoryChapters = allChapters
         notifications.isEnabled = !config.isUITest && !config.isUnitTest
         if config.skipOnboarding, !progress.profile.onboardingCompleted {
             progress.profile.name = "Tester"
@@ -90,6 +119,34 @@ final class AppModel {
         }
         couple.onIncoming = { [weak self] nudge in self?.handleIncoming(nudge) }
         Self.current = self
+    }
+
+    @ObservationIgnored private var allStoryChapters: [StoryChapter] = []
+
+    /// Eintrag der aktiven Sprache (Flagge, Titel).
+    var languageEntry: ContentIndex.Entry? { index.packs.first { $0.id == pack.manifest.id } }
+    var languageFlag: String { languageEntry?.flag ?? "🏳️" }
+
+    /// Wechselt die Lernsprache. Jede Sprache hat ihren eigenen Lernstand (XP, Serien, Karten, Erfolge).
+    func switchLanguage(to packID: String) {
+        guard packID != pack.manifest.id, index.packs.contains(where: { $0.id == packID }),
+              let newPack = try? ContentLoader.load(root: contentRoot, packID: packID) else { return }
+        progress.save()
+        speech.stop()
+        recognizer.reset()
+        pack = newPack
+        generator = ExerciseGenerator(pack: newPack)
+        storyEngine = StoryEngine(chapters: newPack.chapters)
+        container = PersistenceSchema.makeContainer(packID: packID, inMemory: config.isUITest)
+        progress = ProgressStore(context: container.mainContext, shared: settings)
+        speech = SpeechService(locale: newPack.manifest.locale,
+                               audio: BundledAudioProvider(packFolder: ContentService.packFolder(newPack)))
+        recognizer = SpeechRecognizerService(localeIdentifier: newPack.manifest.locale)
+        couple.packID = packID
+        settings.set(packID, forKey: Self.activePackKey)
+        applyFeedbackSettings()
+        Feedback.success()
+        Task { await afterActivity() }
     }
 
     private static let ephemeralSuite = "uitest-\(UUID().uuidString)"
@@ -133,7 +190,8 @@ final class AppModel {
         updateWidget()
         notifications.scheduleDailyReminder(hour: progress.profile.reminderHour, minute: progress.profile.reminderMinute,
                                             enabled: progress.profile.reminderEnabled, learnedToday: progress.learnedToday,
-                                            partnerName: couple.partner?.displayName)
+                                            partnerName: couple.partner?.displayName,
+                                            languageName: pack.manifest.languageName)
     }
 
     func handleRemoteNotification() async -> Bool {
@@ -203,20 +261,21 @@ final class AppModel {
         guard let partner = couple.partner else { return }
         let s = summary
         // Wochenstand merken, damit die Woche nach dem Wechsel ausgewertet werden kann.
-        let defaults = UserDefaults.standard
-        let ledgerWeek = defaults.string(forKey: "weekly.week") ?? ""
+        let defaults = settings
+        let key = pack.manifest.id
+        let ledgerWeek = defaults.string(forKey: "weekly.week.\(key)") ?? ""
         if !ledgerWeek.isEmpty, ledgerWeek != s.week.rawValue {
-            let mine = defaults.integer(forKey: "weekly.me")
-            let theirs = defaults.integer(forKey: "weekly.partner")
+            let mine = defaults.integer(forKey: "weekly.me.\(key)")
+            let theirs = defaults.integer(forKey: "weekly.partner.\(key)")
             let iWon: Bool? = mine == theirs ? nil : mine > theirs
             progress.settleWeek(previousWeek: WeekKey(rawValue: ledgerWeek), iWon: iWon, partnerName: partner.displayName)
             if iWon == true {
                 celebration = String(localized: "Wochensieg! 🏆")
             }
         }
-        defaults.set(s.week.rawValue, forKey: "weekly.week")
-        defaults.set(s.myAdjustedWeekXP, forKey: "weekly.me")
-        defaults.set(s.partnerAdjustedWeekXP, forKey: "weekly.partner")
+        defaults.set(s.week.rawValue, forKey: "weekly.week.\(key)")
+        defaults.set(s.myAdjustedWeekXP, forKey: "weekly.me.\(key)")
+        defaults.set(s.partnerAdjustedWeekXP, forKey: "weekly.partner.\(key)")
 
         if s.coupleGoalReached, progress.trophy("goal-\(s.week.rawValue)") == nil {
             progress.profile.everReachedWeeklyGoal = true
@@ -231,7 +290,7 @@ final class AppModel {
                 progress.recordDuelWin(duelID: duel.duelID, partnerName: partner.displayName)
             }
         }
-        for chapter in pack.chapters where storyEngine.isFinished(chapter, turns: couple.snapshot.storyTurns) {
+        for chapter in pack.chapters where storyEngine.isFinished(chapter, turns: couple.storyTurns) {
             if progress.trophy("story-\(chapter.id)") == nil {
                 progress.addTrophy(id: "story-\(chapter.id)", kind: "story", title: chapter.title,
                                    detail: String(localized: "Kapitel gemeinsam abgeschlossen"))
@@ -248,7 +307,8 @@ final class AppModel {
             meLearnedToday: progress.learnedToday, partnerName: couple.partner?.displayName,
             partnerAvatar: couple.partner?.avatar, partnerStreak: couple.partner?.streak ?? 0,
             partnerLearnedToday: s.partnerLearnedToday, coupleStreak: s.coupleStreak,
-            dayKey: progress.today.rawValue, updatedAt: .now))
+            dayKey: progress.today.rawValue, updatedAt: .now, languageFlag: languageFlag,
+            languageName: pack.manifest.languageName))
     }
 
     // MARK: Aktionen
@@ -269,7 +329,7 @@ final class AppModel {
         UserDefaults.standard.set(on, forKey: "debug.simulatedPartner")
         simulatedPartnerEnabled = on
         if on {
-            couple.use(SimulatedCoupleSync(chapters: pack.chapters))
+            couple.use(SimulatedCoupleSync(chapters: allStoryChapters))
         } else {
             couple.use(config.cloudKitEnabled ? CloudKitCoupleSync() : nil)
         }

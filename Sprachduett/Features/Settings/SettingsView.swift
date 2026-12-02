@@ -25,11 +25,23 @@ struct SettingsView: View {
                     NavigationLink("Figur ändern") { AvatarPicker() }
                 }
 
+                Section("Sprache") {
+                    HStack {
+                        Text("Ich lerne")
+                        Spacer()
+                        LanguageButton()
+                    }
+                    Text("\(model.pack.manifest.languageName): Level \(model.progress.level.level), Serie \(model.progress.streak) Tage. Jede Sprache zählt für sich.")
+                        .font(.duettCaption).foregroundStyle(Theme.inkSoft)
+                }
+
                 Section("Lernen") {
                     Stepper("Tagesziel: \(profile.dailyGoalMinutes) Min.", value: $profile.dailyGoalMinutes, in: 5...30, step: 5)
-                    Picker("Höflichkeitspartikel", selection: $profile.particleStyle) {
-                        Text("ครับ khráp (m)").tag("male")
-                        Text("ค่ะ khâ (w)").tag("female")
+                    if model.pack.manifest.language == "th" {
+                        Picker("Höflichkeitspartikel", selection: $profile.particleStyle) {
+                            Text("ครับ khráp (m)").tag("male")
+                            Text("ค่ะ khâ (w)").tag("female")
+                        }
                     }
                     Toggle("Umschrift anzeigen", isOn: $profile.showRomanization)
                     Toggle("Handicap im Wochen-Duell", isOn: $profile.handicapEnabled)

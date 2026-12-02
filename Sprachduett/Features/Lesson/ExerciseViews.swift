@@ -21,7 +21,7 @@ struct FlashcardView: View {
                 ZStack {
                     VStack(spacing: 14) {
                         ThaiText(script: item.script, romanization: item.romanization, size: 46, showRomanization: showRomanization)
-                        ToneChips(tones: item.tones)
+                        if model.pack.manifest.hasTones { ToneChips(tones: item.tones) }
                         Text("Tippen zum Umdrehen").font(.duettCaption).foregroundStyle(Theme.inkSoft)
                     }
                     .opacity(flipped ? 0 : 1)

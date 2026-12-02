@@ -1,0 +1,1105 @@
+{
+  "schemaVersion": 1,
+  "sentences": [
+    {
+      "id": "s-ru-u01-01",
+      "script": "Привет как дела?",
+      "romanization": "privet kak dela",
+      "meaning": "Hallo, wie geht's?",
+      "tokens": [
+        {
+          "script": "Привет",
+          "romanization": "privet"
+        },
+        {
+          "script": "как",
+          "romanization": "kak"
+        },
+        {
+          "script": "дела?",
+          "romanization": "dela"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-hallo"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u01-02",
+      "script": "Спасибо очень хорошо!",
+      "romanization": "spasibo ochen' khorosho",
+      "meaning": "Danke, sehr gut!",
+      "tokens": [
+        {
+          "script": "Спасибо",
+          "romanization": "spasibo"
+        },
+        {
+          "script": "очень",
+          "romanization": "ochen'"
+        },
+        {
+          "script": "хорошо!",
+          "romanization": "khorosho"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-danke"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u01-03",
+      "script": "Доброе утро милая!",
+      "romanization": "dobroye utro milaya",
+      "meaning": "Guten Morgen, Schatz!",
+      "tokens": [
+        {
+          "script": "Доброе",
+          "romanization": "dobroye"
+        },
+        {
+          "script": "утро",
+          "romanization": "utro"
+        },
+        {
+          "script": "милая!",
+          "romanization": "milaya"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u01-04",
+      "script": "До встречи!",
+      "romanization": "do vstrechi",
+      "meaning": "Bis später!",
+      "tokens": [
+        {
+          "script": "До",
+          "romanization": "do"
+        },
+        {
+          "script": "встречи!",
+          "romanization": "vstrechi"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u01-05",
+      "script": "Извините, ещё раз пожалуйста.",
+      "romanization": "izvinite yeshchyo raz pozhaluysta",
+      "meaning": "Entschuldigung, bitte noch einmal.",
+      "tokens": [
+        {
+          "script": "Извините,",
+          "romanization": "izvinite"
+        },
+        {
+          "script": "ещё",
+          "romanization": "yeshchyo"
+        },
+        {
+          "script": "раз",
+          "romanization": "raz"
+        },
+        {
+          "script": "пожалуйста.",
+          "romanization": "pozhaluysta"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-entschuldigung"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u02-01",
+      "script": "Как тебя зовут?",
+      "romanization": "kak tebya zovut",
+      "meaning": "Wie heißt du?",
+      "tokens": [
+        {
+          "script": "Как",
+          "romanization": "kak"
+        },
+        {
+          "script": "тебя",
+          "romanization": "tebya"
+        },
+        {
+          "script": "зовут?",
+          "romanization": "zovut"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u02-02",
+      "script": "Меня зовут Мия.",
+      "romanization": "menya zovut Miya",
+      "meaning": "Ich heiße Mia.",
+      "tokens": [
+        {
+          "script": "Меня",
+          "romanization": "menya"
+        },
+        {
+          "script": "зовут",
+          "romanization": "zovut"
+        },
+        {
+          "script": "Мия.",
+          "romanization": "Miya"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u02-03",
+      "script": "Я из Германии.",
+      "romanization": "ya iz Germanii",
+      "meaning": "Ich komme aus Deutschland.",
+      "tokens": [
+        {
+          "script": "Я",
+          "romanization": "ya"
+        },
+        {
+          "script": "из",
+          "romanization": "iz"
+        },
+        {
+          "script": "Германии.",
+          "romanization": "Germanii"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u02-04",
+      "script": "Я не понимаю.",
+      "romanization": "ya ne ponimayu",
+      "meaning": "Ich verstehe nicht.",
+      "tokens": [
+        {
+          "script": "Я",
+          "romanization": "ya"
+        },
+        {
+          "script": "не",
+          "romanization": "ne"
+        },
+        {
+          "script": "понимаю.",
+          "romanization": "ponimayu"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u02-05",
+      "script": "Говори медленно, пожалуйста.",
+      "romanization": "govori medlenno pozhaluysta",
+      "meaning": "Sprich bitte langsam.",
+      "tokens": [
+        {
+          "script": "Говори",
+          "romanization": "govori"
+        },
+        {
+          "script": "медленно,",
+          "romanization": "medlenno"
+        },
+        {
+          "script": "пожалуйста.",
+          "romanization": "pozhaluysta"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-langsam"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u03-01",
+      "script": "Сколько это стоит?",
+      "romanization": "skol'ko eto stoit",
+      "meaning": "Was kostet das?",
+      "tokens": [
+        {
+          "script": "Сколько",
+          "romanization": "skol'ko"
+        },
+        {
+          "script": "это",
+          "romanization": "eto"
+        },
+        {
+          "script": "стоит?",
+          "romanization": "stoit"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u03-02",
+      "script": "Два кофе, пожалуйста.",
+      "romanization": "dva kofe pozhaluysta",
+      "meaning": "Zwei Kaffee, bitte.",
+      "tokens": [
+        {
+          "script": "Два",
+          "romanization": "dva"
+        },
+        {
+          "script": "кофе,",
+          "romanization": "kofe"
+        },
+        {
+          "script": "пожалуйста.",
+          "romanization": "pozhaluysta"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-kaffee"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u03-03",
+      "script": "Это слишком дорого.",
+      "romanization": "eto slishkom dorogo",
+      "meaning": "Das ist zu teuer.",
+      "tokens": [
+        {
+          "script": "Это",
+          "romanization": "eto"
+        },
+        {
+          "script": "слишком",
+          "romanization": "slishkom"
+        },
+        {
+          "script": "дорого.",
+          "romanization": "dorogo"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-teuer"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u03-04",
+      "script": "Десять минут.",
+      "romanization": "desyat' minut",
+      "meaning": "Zehn Minuten.",
+      "tokens": [
+        {
+          "script": "Десять",
+          "romanization": "desyat'"
+        },
+        {
+          "script": "минут.",
+          "romanization": "minut"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u04-01",
+      "script": "Меню, пожалуйста.",
+      "romanization": "menyu pozhaluysta",
+      "meaning": "Die Speisekarte, bitte.",
+      "tokens": [
+        {
+          "script": "Меню,",
+          "romanization": "menyu"
+        },
+        {
+          "script": "пожалуйста.",
+          "romanization": "pozhaluysta"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u04-02",
+      "script": "Я голоден.",
+      "romanization": "ya goloden",
+      "meaning": "Ich habe Hunger.",
+      "tokens": [
+        {
+          "script": "Я",
+          "romanization": "ya"
+        },
+        {
+          "script": "голоден.",
+          "romanization": "goloden"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u04-03",
+      "script": "Очень вкусно!",
+      "romanization": "ochen' vkusno",
+      "meaning": "Sehr lecker!",
+      "tokens": [
+        {
+          "script": "Очень",
+          "romanization": "ochen'"
+        },
+        {
+          "script": "вкусно!",
+          "romanization": "vkusno"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-lecker"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u04-04",
+      "script": "Счёт, пожалуйста.",
+      "romanization": "schyot pozhaluysta",
+      "meaning": "Die Rechnung, bitte.",
+      "tokens": [
+        {
+          "script": "Счёт,",
+          "romanization": "schyot"
+        },
+        {
+          "script": "пожалуйста.",
+          "romanization": "pozhaluysta"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u04-05",
+      "script": "Воду, пожалуйста.",
+      "romanization": "vodu pozhaluysta",
+      "meaning": "Ein Wasser, bitte.",
+      "tokens": [
+        {
+          "script": "Воду,",
+          "romanization": "vodu"
+        },
+        {
+          "script": "пожалуйста.",
+          "romanization": "pozhaluysta"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u05-01",
+      "script": "Это моя мама.",
+      "romanization": "eto moya mama",
+      "meaning": "Das ist meine Mutter.",
+      "tokens": [
+        {
+          "script": "Это",
+          "romanization": "eto"
+        },
+        {
+          "script": "моя",
+          "romanization": "moya"
+        },
+        {
+          "script": "мама.",
+          "romanization": "mama"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-mutter"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u05-02",
+      "script": "У тебя есть братья или сёстры?",
+      "romanization": "u tebya yest' brat'ya ili syostry",
+      "meaning": "Hast du Geschwister?",
+      "tokens": [
+        {
+          "script": "У",
+          "romanization": "u"
+        },
+        {
+          "script": "тебя",
+          "romanization": "tebya"
+        },
+        {
+          "script": "есть",
+          "romanization": "yest'"
+        },
+        {
+          "script": "братья",
+          "romanization": "brat'ya"
+        },
+        {
+          "script": "или",
+          "romanization": "ili"
+        },
+        {
+          "script": "сёстры?",
+          "romanization": "syostry"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-essen_v"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u05-03",
+      "script": "Моя семья большая.",
+      "romanization": "moya sem'ya bol'shaya",
+      "meaning": "Meine Familie ist groß.",
+      "tokens": [
+        {
+          "script": "Моя",
+          "romanization": "moya"
+        },
+        {
+          "script": "семья",
+          "romanization": "sem'ya"
+        },
+        {
+          "script": "большая.",
+          "romanization": "bol'shaya"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-familie"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u05-04",
+      "script": "Бабушка очень добрая.",
+      "romanization": "babushka ochen' dobraya",
+      "meaning": "Oma ist sehr lieb.",
+      "tokens": [
+        {
+          "script": "Бабушка",
+          "romanization": "babushka"
+        },
+        {
+          "script": "очень",
+          "romanization": "ochen'"
+        },
+        {
+          "script": "добрая.",
+          "romanization": "dobraya"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u06-01",
+      "script": "Я устал.",
+      "romanization": "ya ustal",
+      "meaning": "Ich bin müde.",
+      "tokens": [
+        {
+          "script": "Я",
+          "romanization": "ya"
+        },
+        {
+          "script": "устал.",
+          "romanization": "ustal"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-muede"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u06-02",
+      "script": "Сегодня я очень рад.",
+      "romanization": "segodnya ya ochen' rad",
+      "meaning": "Heute bin ich sehr froh.",
+      "tokens": [
+        {
+          "script": "Сегодня",
+          "romanization": "segodnya"
+        },
+        {
+          "script": "я",
+          "romanization": "ya"
+        },
+        {
+          "script": "очень",
+          "romanization": "ochen'"
+        },
+        {
+          "script": "рад.",
+          "romanization": "rad"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-ich",
+        "w-ru-froh"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u06-03",
+      "script": "Не бойся.",
+      "romanization": "ne boysya",
+      "meaning": "Hab keine Angst.",
+      "tokens": [
+        {
+          "script": "Не",
+          "romanization": "ne"
+        },
+        {
+          "script": "бойся.",
+          "romanization": "boysya"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u06-04",
+      "script": "Как ты себя чувствуешь?",
+      "romanization": "kak ty sebya chuvstvuyesh'",
+      "meaning": "Wie fühlst du dich?",
+      "tokens": [
+        {
+          "script": "Как",
+          "romanization": "kak"
+        },
+        {
+          "script": "ты",
+          "romanization": "ty"
+        },
+        {
+          "script": "себя",
+          "romanization": "sebya"
+        },
+        {
+          "script": "чувствуешь?",
+          "romanization": "chuvstvuyesh'"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-du"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u07-01",
+      "script": "Где вокзал?",
+      "romanization": "gde vokzal",
+      "meaning": "Wo ist der Bahnhof?",
+      "tokens": [
+        {
+          "script": "Где",
+          "romanization": "gde"
+        },
+        {
+          "script": "вокзал?",
+          "romanization": "vokzal"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-bahnhof"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u07-02",
+      "script": "Прямо, потом налево.",
+      "romanization": "pryamo potom nalevo",
+      "meaning": "Geradeaus, dann links.",
+      "tokens": [
+        {
+          "script": "Прямо,",
+          "romanization": "pryamo"
+        },
+        {
+          "script": "потом",
+          "romanization": "potom"
+        },
+        {
+          "script": "налево.",
+          "romanization": "nalevo"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-links"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u07-03",
+      "script": "Это далеко?",
+      "romanization": "eto daleko",
+      "meaning": "Ist es weit?",
+      "tokens": [
+        {
+          "script": "Это",
+          "romanization": "eto"
+        },
+        {
+          "script": "далеко?",
+          "romanization": "daleko"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-weit"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u07-04",
+      "script": "В аэропорт, пожалуйста.",
+      "romanization": "v aeroport pozhaluysta",
+      "meaning": "Zum Flughafen, bitte.",
+      "tokens": [
+        {
+          "script": "В",
+          "romanization": "v"
+        },
+        {
+          "script": "аэропорт,",
+          "romanization": "aeroport"
+        },
+        {
+          "script": "пожалуйста.",
+          "romanization": "pozhaluysta"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-flughafen"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u07-05",
+      "script": "Где туалет?",
+      "romanization": "gde tualet",
+      "meaning": "Wo ist die Toilette?",
+      "tokens": [
+        {
+          "script": "Где",
+          "romanization": "gde"
+        },
+        {
+          "script": "туалет?",
+          "romanization": "tualet"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-toilette"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u08-01",
+      "script": "Я тебя люблю.",
+      "romanization": "ya tebya lyublyu",
+      "meaning": "Ich liebe dich.",
+      "tokens": [
+        {
+          "script": "Я",
+          "romanization": "ya"
+        },
+        {
+          "script": "тебя",
+          "romanization": "tebya"
+        },
+        {
+          "script": "люблю.",
+          "romanization": "lyublyu"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u08-02",
+      "script": "Я скучаю по тебе, милый.",
+      "romanization": "ya skuchayu po tebe milyy",
+      "meaning": "Ich vermisse dich, Schatz.",
+      "tokens": [
+        {
+          "script": "Я",
+          "romanization": "ya"
+        },
+        {
+          "script": "скучаю",
+          "romanization": "skuchayu"
+        },
+        {
+          "script": "по",
+          "romanization": "po"
+        },
+        {
+          "script": "тебе,",
+          "romanization": "tebe"
+        },
+        {
+          "script": "милый.",
+          "romanization": "milyy"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-suess_niedlich"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u08-03",
+      "script": "Давай готовить вместе.",
+      "romanization": "davay gotovit' vmeste",
+      "meaning": "Lass uns zusammen kochen.",
+      "tokens": [
+        {
+          "script": "Давай",
+          "romanization": "davay"
+        },
+        {
+          "script": "готовить",
+          "romanization": "gotovit'"
+        },
+        {
+          "script": "вместе.",
+          "romanization": "vmeste"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-kochen",
+        "w-ru-zusammen"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u08-04",
+      "script": "Ты такая красивая.",
+      "romanization": "ty takaya krasivaya",
+      "meaning": "Du bist so schön.",
+      "tokens": [
+        {
+          "script": "Ты",
+          "romanization": "ty"
+        },
+        {
+          "script": "такая",
+          "romanization": "takaya"
+        },
+        {
+          "script": "красивая.",
+          "romanization": "krasivaya"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-huebsch"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u08-05",
+      "script": "Вместе навсегда.",
+      "romanization": "vmeste navsegda",
+      "meaning": "Für immer zusammen.",
+      "tokens": [
+        {
+          "script": "Вместе",
+          "romanization": "vmeste"
+        },
+        {
+          "script": "навсегда.",
+          "romanization": "navsegda"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-fuer_immer"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u09-01",
+      "script": "Это дорого.",
+      "romanization": "eto dorogo",
+      "meaning": "Das ist zu teuer.",
+      "tokens": [
+        {
+          "script": "Это",
+          "romanization": "eto"
+        },
+        {
+          "script": "дорого.",
+          "romanization": "dorogo"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-teuer"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u09-02",
+      "script": "Есть красный?",
+      "romanization": "yest' krasnyy",
+      "meaning": "Gibt es das in Rot?",
+      "tokens": [
+        {
+          "script": "Есть",
+          "romanization": "yest'"
+        },
+        {
+          "script": "красный?",
+          "romanization": "krasnyy"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-rot"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u09-03",
+      "script": "Можно примерить?",
+      "romanization": "mozhno primerit'",
+      "meaning": "Kann ich das anprobieren?",
+      "tokens": [
+        {
+          "script": "Можно",
+          "romanization": "mozhno"
+        },
+        {
+          "script": "примерить?",
+          "romanization": "primerit'"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-anprobieren"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u09-04",
+      "script": "Я это куплю.",
+      "romanization": "ya eto kuplyu",
+      "meaning": "Ich kaufe das.",
+      "tokens": [
+        {
+          "script": "Я",
+          "romanization": "ya"
+        },
+        {
+          "script": "это",
+          "romanization": "eto"
+        },
+        {
+          "script": "куплю.",
+          "romanization": "kuplyu"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u10-01",
+      "script": "Который час?",
+      "romanization": "kotoryy chas",
+      "meaning": "Wie spät ist es?",
+      "tokens": [
+        {
+          "script": "Который",
+          "romanization": "kotoryy"
+        },
+        {
+          "script": "час?",
+          "romanization": "chas"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u10-02",
+      "script": "Завтра я работаю.",
+      "romanization": "zavtra ya rabotayu",
+      "meaning": "Morgen arbeite ich.",
+      "tokens": [
+        {
+          "script": "Завтра",
+          "romanization": "zavtra"
+        },
+        {
+          "script": "я",
+          "romanization": "ya"
+        },
+        {
+          "script": "работаю.",
+          "romanization": "rabotayu"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-ich"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u10-03",
+      "script": "Мы учимся каждый день.",
+      "romanization": "my uchimsya kazhdyy den'",
+      "meaning": "Wir lernen jeden Tag.",
+      "tokens": [
+        {
+          "script": "Мы",
+          "romanization": "my"
+        },
+        {
+          "script": "учимся",
+          "romanization": "uchimsya"
+        },
+        {
+          "script": "каждый",
+          "romanization": "kazhdyy"
+        },
+        {
+          "script": "день.",
+          "romanization": "den'"
+        }
+      ],
+      "wordIDs": [
+        "w-ru-tag"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-ru-u10-04",
+      "script": "Подожди меня!",
+      "romanization": "podozhdi menya",
+      "meaning": "Warte auf mich!",
+      "tokens": [
+        {
+          "script": "Подожди",
+          "romanization": "podozhdi"
+        },
+        {
+          "script": "меня!",
+          "romanization": "menya"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    }
+  ]
+}

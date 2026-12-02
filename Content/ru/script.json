@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "characters": [
+    {
+      "id": "ch-ru-a",
+      "character": "А а",
+      "name": "А а",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "a",
+      "hint": "wie a in Mann"
+    },
+    {
+      "id": "ch-ru-b",
+      "character": "Б б",
+      "name": "Б б",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "b",
+      "hint": "wie b"
+    },
+    {
+      "id": "ch-ru-v",
+      "character": "В в",
+      "name": "В в",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "v",
+      "hint": "wie w in Wasser"
+    },
+    {
+      "id": "ch-ru-g",
+      "character": "Г г",
+      "name": "Г г",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "g",
+      "hint": "wie g in Garten"
+    },
+    {
+      "id": "ch-ru-d",
+      "character": "Д д",
+      "name": "Д д",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "d",
+      "hint": "wie d"
+    },
+    {
+      "id": "ch-ru-ye",
+      "character": "Е е",
+      "name": "Е е",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "je",
+      "hint": "wie je in jetzt"
+    },
+    {
+      "id": "ch-ru-yo",
+      "character": "Ё ё",
+      "name": "Ё ё",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "jo",
+      "hint": "wie jo in Joghurt"
+    },
+    {
+      "id": "ch-ru-zh",
+      "character": "Ж ж",
+      "name": "Ж ж",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "zh",
+      "hint": "stimmhaftes sch wie in Garage"
+    },
+    {
+      "id": "ch-ru-z",
+      "character": "З з",
+      "name": "З з",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "z",
+      "hint": "stimmhaftes s wie in Sonne"
+    },
+    {
+      "id": "ch-ru-i",
+      "character": "И и",
+      "name": "И и",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "i",
+      "hint": "wie i in Igel"
+    },
+    {
+      "id": "ch-ru-y_short",
+      "character": "Й й",
+      "name": "Й й",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "j",
+      "hint": "kurzes j"
+    },
+    {
+      "id": "ch-ru-k",
+      "character": "К к",
+      "name": "К к",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "k",
+      "hint": "wie k"
+    },
+    {
+      "id": "ch-ru-l",
+      "character": "Л л",
+      "name": "Л л",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "l",
+      "hint": "wie l"
+    },
+    {
+      "id": "ch-ru-m",
+      "character": "М м",
+      "name": "М м",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "m",
+      "hint": "wie m"
+    },
+    {
+      "id": "ch-ru-n",
+      "character": "Н н",
+      "name": "Н н",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "n",
+      "hint": "wie n"
+    },
+    {
+      "id": "ch-ru-o",
+      "character": "О о",
+      "name": "О о",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "o",
+      "hint": "wie o; unbetont oft wie a"
+    },
+    {
+      "id": "ch-ru-p",
+      "character": "П п",
+      "name": "П п",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "p",
+      "hint": "wie p"
+    },
+    {
+      "id": "ch-ru-r",
+      "character": "Р р",
+      "name": "Р р",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "r",
+      "hint": "gerolltes r"
+    },
+    {
+      "id": "ch-ru-s",
+      "character": "С с",
+      "name": "С с",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "s",
+      "hint": "wie ß"
+    },
+    {
+      "id": "ch-ru-t",
+      "character": "Т т",
+      "name": "Т т",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "t",
+      "hint": "wie t"
+    },
+    {
+      "id": "ch-ru-u",
+      "character": "У у",
+      "name": "У у",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "u",
+      "hint": "wie u"
+    },
+    {
+      "id": "ch-ru-f",
+      "character": "Ф ф",
+      "name": "Ф ф",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "f",
+      "hint": "wie f"
+    },
+    {
+      "id": "ch-ru-kh",
+      "character": "Х х",
+      "name": "Х х",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "ch",
+      "hint": "wie ch in Bach"
+    },
+    {
+      "id": "ch-ru-ts",
+      "character": "Ц ц",
+      "name": "Ц ц",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "ts",
+      "hint": "wie z in Zeit"
+    },
+    {
+      "id": "ch-ru-ch",
+      "character": "Ч ч",
+      "name": "Ч ч",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "tsch",
+      "hint": "wie tsch"
+    },
+    {
+      "id": "ch-ru-sh",
+      "character": "Ш ш",
+      "name": "Ш ш",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "sch",
+      "hint": "wie sch"
+    },
+    {
+      "id": "ch-ru-shch",
+      "character": "Щ щ",
+      "name": "Щ щ",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "schtsch",
+      "hint": "weiches, langes sch"
+    },
+    {
+      "id": "ch-ru-hard",
+      "character": "Ъ ъ",
+      "name": "Ъ ъ",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "–",
+      "hint": "Härtezeichen, kein eigener Laut"
+    },
+    {
+      "id": "ch-ru-yery",
+      "character": "Ы ы",
+      "name": "Ы ы",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "y",
+      "hint": "dumpfes i, Zunge weit hinten"
+    },
+    {
+      "id": "ch-ru-soft",
+      "character": "Ь ь",
+      "name": "Ь ь",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "–",
+      "hint": "Weichheitszeichen, macht den Konsonanten davor weich"
+    },
+    {
+      "id": "ch-ru-e",
+      "character": "Э э",
+      "name": "Э э",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "e",
+      "hint": "wie e in Ende"
+    },
+    {
+      "id": "ch-ru-yu",
+      "character": "Ю ю",
+      "name": "Ю ю",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "ju",
+      "hint": "wie ju"
+    },
+    {
+      "id": "ch-ru-ya",
+      "character": "Я я",
+      "name": "Я я",
+      "kind": "letter",
+      "consonantClass": null,
+      "sound": "ja",
+      "hint": "wie ja"
+    }
+  ]
+}

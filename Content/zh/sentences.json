@@ -1,0 +1,1208 @@
+{
+  "schemaVersion": 1,
+  "sentences": [
+    {
+      "id": "s-zh-u01-01",
+      "script": "你好吗？",
+      "romanization": "nǐ-hǎo ma",
+      "meaning": "Hallo, wie geht's?",
+      "tokens": [
+        {
+          "script": "你好",
+          "romanization": "nǐ-hǎo"
+        },
+        {
+          "script": "吗？",
+          "romanization": "ma"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-hallo"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u01-02",
+      "script": "谢谢很好！",
+      "romanization": "xiè-xie hěn hǎo",
+      "meaning": "Danke, sehr gut!",
+      "tokens": [
+        {
+          "script": "谢谢",
+          "romanization": "xiè-xie"
+        },
+        {
+          "script": "很",
+          "romanization": "hěn"
+        },
+        {
+          "script": "好！",
+          "romanization": "hǎo"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-danke",
+        "w-zh-gut"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u01-03",
+      "script": "早上好亲爱的！",
+      "romanization": "zǎo-shang-hǎo qīn-ài-de",
+      "meaning": "Guten Morgen, Schatz!",
+      "tokens": [
+        {
+          "script": "早上好",
+          "romanization": "zǎo-shang-hǎo"
+        },
+        {
+          "script": "亲爱的！",
+          "romanization": "qīn-ài-de"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-guten_morgen",
+        "w-zh-schatz"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u01-04",
+      "script": "回头见！",
+      "romanization": "huí-tóu jiàn",
+      "meaning": "Bis später!",
+      "tokens": [
+        {
+          "script": "回头",
+          "romanization": "huí-tóu"
+        },
+        {
+          "script": "见！",
+          "romanization": "jiàn"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u01-05",
+      "script": "对不起，请再说一次。",
+      "romanization": "duì-bu-qǐ qǐng zài-shuō yí-cì",
+      "meaning": "Entschuldigung, bitte noch einmal.",
+      "tokens": [
+        {
+          "script": "对不起，",
+          "romanization": "duì-bu-qǐ"
+        },
+        {
+          "script": "请",
+          "romanization": "qǐng"
+        },
+        {
+          "script": "再说",
+          "romanization": "zài-shuō"
+        },
+        {
+          "script": "一次。",
+          "romanization": "yí-cì"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-entschuldigung",
+        "w-zh-bitte"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u02-01",
+      "script": "你叫什么名字？",
+      "romanization": "nǐ jiào shén-me míng-zi",
+      "meaning": "Wie heißt du?",
+      "tokens": [
+        {
+          "script": "你",
+          "romanization": "nǐ"
+        },
+        {
+          "script": "叫",
+          "romanization": "jiào"
+        },
+        {
+          "script": "什么",
+          "romanization": "shén-me"
+        },
+        {
+          "script": "名字？",
+          "romanization": "míng-zi"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-du",
+        "w-zh-name"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u02-02",
+      "script": "我叫米娅。",
+      "romanization": "wǒ jiào mǐ-yà",
+      "meaning": "Ich heiße Mia.",
+      "tokens": [
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "叫",
+          "romanization": "jiào"
+        },
+        {
+          "script": "米娅。",
+          "romanization": "mǐ-yà"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-ich"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u02-03",
+      "script": "我来自德国。",
+      "romanization": "wǒ lái-zì dé-guó",
+      "meaning": "Ich komme aus Deutschland.",
+      "tokens": [
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "来自",
+          "romanization": "lái-zì"
+        },
+        {
+          "script": "德国。",
+          "romanization": "dé-guó"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-ich",
+        "w-zh-deutschland"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u02-04",
+      "script": "我不懂。",
+      "romanization": "wǒ bù dǒng",
+      "meaning": "Ich verstehe nicht.",
+      "tokens": [
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "不",
+          "romanization": "bù"
+        },
+        {
+          "script": "懂。",
+          "romanization": "dǒng"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-ich",
+        "w-zh-nein",
+        "w-zh-verstehen"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u02-05",
+      "script": "请说慢一点。",
+      "romanization": "qǐng shuō màn yì-diǎn",
+      "meaning": "Sprich bitte langsam.",
+      "tokens": [
+        {
+          "script": "请",
+          "romanization": "qǐng"
+        },
+        {
+          "script": "说",
+          "romanization": "shuō"
+        },
+        {
+          "script": "慢",
+          "romanization": "màn"
+        },
+        {
+          "script": "一点。",
+          "romanization": "yì-diǎn"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-bitte",
+        "w-zh-sprechen",
+        "w-zh-langsam"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u03-01",
+      "script": "这个多少钱？",
+      "romanization": "zhè-ge duō-shao qián",
+      "meaning": "Was kostet das?",
+      "tokens": [
+        {
+          "script": "这个",
+          "romanization": "zhè-ge"
+        },
+        {
+          "script": "多少",
+          "romanization": "duō-shao"
+        },
+        {
+          "script": "钱？",
+          "romanization": "qián"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-wie_viel",
+        "w-zh-geld"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u03-02",
+      "script": "两杯咖啡。",
+      "romanization": "liǎng bēi kā-fēi",
+      "meaning": "Zwei Kaffee, bitte.",
+      "tokens": [
+        {
+          "script": "两",
+          "romanization": "liǎng"
+        },
+        {
+          "script": "杯",
+          "romanization": "bēi"
+        },
+        {
+          "script": "咖啡。",
+          "romanization": "kā-fēi"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-kaffee"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u03-03",
+      "script": "太贵了。",
+      "romanization": "tài guì le",
+      "meaning": "Das ist zu teuer.",
+      "tokens": [
+        {
+          "script": "太",
+          "romanization": "tài"
+        },
+        {
+          "script": "贵",
+          "romanization": "guì"
+        },
+        {
+          "script": "了。",
+          "romanization": "le"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-teuer"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u03-04",
+      "script": "十分钟。",
+      "romanization": "shí fēn-zhōng",
+      "meaning": "Zehn Minuten.",
+      "tokens": [
+        {
+          "script": "十",
+          "romanization": "shí"
+        },
+        {
+          "script": "分钟。",
+          "romanization": "fēn-zhōng"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-zehn"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u04-01",
+      "script": "请给我菜单。",
+      "romanization": "qǐng gěi wǒ cài-dān",
+      "meaning": "Die Speisekarte, bitte.",
+      "tokens": [
+        {
+          "script": "请",
+          "romanization": "qǐng"
+        },
+        {
+          "script": "给",
+          "romanization": "gěi"
+        },
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "菜单。",
+          "romanization": "cài-dān"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-bitte",
+        "w-zh-ich",
+        "w-zh-speisekarte"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u04-02",
+      "script": "我饿了。",
+      "romanization": "wǒ è le",
+      "meaning": "Ich habe Hunger.",
+      "tokens": [
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "饿",
+          "romanization": "è"
+        },
+        {
+          "script": "了。",
+          "romanization": "le"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-ich"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u04-03",
+      "script": "非常好吃！",
+      "romanization": "fēi-cháng hǎo-chī",
+      "meaning": "Sehr lecker!",
+      "tokens": [
+        {
+          "script": "非常",
+          "romanization": "fēi-cháng"
+        },
+        {
+          "script": "好吃！",
+          "romanization": "hǎo-chī"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-lecker"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u04-04",
+      "script": "买单！",
+      "romanization": "mǎi-dān",
+      "meaning": "Die Rechnung, bitte.",
+      "tokens": [
+        {
+          "script": "买单！",
+          "romanization": "mǎi-dān"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u04-05",
+      "script": "一杯水。",
+      "romanization": "yì bēi shuǐ",
+      "meaning": "Ein Wasser, bitte.",
+      "tokens": [
+        {
+          "script": "一",
+          "romanization": "yì"
+        },
+        {
+          "script": "杯",
+          "romanization": "bēi"
+        },
+        {
+          "script": "水。",
+          "romanization": "shuǐ"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-eins",
+        "w-zh-wasser"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u05-01",
+      "script": "这是我妈妈。",
+      "romanization": "zhè-shì wǒ mā-ma",
+      "meaning": "Das ist meine Mutter.",
+      "tokens": [
+        {
+          "script": "这是",
+          "romanization": "zhè-shì"
+        },
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "妈妈。",
+          "romanization": "mā-ma"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-ich",
+        "w-zh-mutter"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u05-02",
+      "script": "你有兄弟姐妹吗？",
+      "romanization": "nǐ yǒu xiōng-dì-jiě-mèi ma",
+      "meaning": "Hast du Geschwister?",
+      "tokens": [
+        {
+          "script": "你",
+          "romanization": "nǐ"
+        },
+        {
+          "script": "有",
+          "romanization": "yǒu"
+        },
+        {
+          "script": "兄弟姐妹",
+          "romanization": "xiōng-dì-jiě-mèi"
+        },
+        {
+          "script": "吗？",
+          "romanization": "ma"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-du"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u05-03",
+      "script": "我家很大。",
+      "romanization": "wǒ jiā hěn dà",
+      "meaning": "Meine Familie ist groß.",
+      "tokens": [
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "家",
+          "romanization": "jiā"
+        },
+        {
+          "script": "很",
+          "romanization": "hěn"
+        },
+        {
+          "script": "大。",
+          "romanization": "dà"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-ich",
+        "w-zh-zuhause",
+        "w-zh-gross"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u05-04",
+      "script": "奶奶很好。",
+      "romanization": "nǎi-nai hěn hǎo",
+      "meaning": "Oma ist sehr lieb.",
+      "tokens": [
+        {
+          "script": "奶奶",
+          "romanization": "nǎi-nai"
+        },
+        {
+          "script": "很",
+          "romanization": "hěn"
+        },
+        {
+          "script": "好。",
+          "romanization": "hǎo"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-oma",
+        "w-zh-gut"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u06-01",
+      "script": "我累了。",
+      "romanization": "wǒ lèi le",
+      "meaning": "Ich bin müde.",
+      "tokens": [
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "累",
+          "romanization": "lèi"
+        },
+        {
+          "script": "了。",
+          "romanization": "le"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-ich",
+        "w-zh-muede"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u06-02",
+      "script": "今天我很高兴。",
+      "romanization": "jīn-tiān wǒ hěn gāo-xìng",
+      "meaning": "Heute bin ich sehr froh.",
+      "tokens": [
+        {
+          "script": "今天",
+          "romanization": "jīn-tiān"
+        },
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "很",
+          "romanization": "hěn"
+        },
+        {
+          "script": "高兴。",
+          "romanization": "gāo-xìng"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-heute",
+        "w-zh-ich",
+        "w-zh-froh"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u06-03",
+      "script": "别害怕。",
+      "romanization": "bié hài-pà",
+      "meaning": "Hab keine Angst.",
+      "tokens": [
+        {
+          "script": "别",
+          "romanization": "bié"
+        },
+        {
+          "script": "害怕。",
+          "romanization": "hài-pà"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-angst"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u06-04",
+      "script": "你感觉怎么样？",
+      "romanization": "nǐ gǎn-jué zěn-me-yàng",
+      "meaning": "Wie fühlst du dich?",
+      "tokens": [
+        {
+          "script": "你",
+          "romanization": "nǐ"
+        },
+        {
+          "script": "感觉",
+          "romanization": "gǎn-jué"
+        },
+        {
+          "script": "怎么样？",
+          "romanization": "zěn-me-yàng"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-du",
+        "w-zh-gefuehl"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u07-01",
+      "script": "火车站在哪儿？",
+      "romanization": "huǒ-chē-zhàn zài nǎr",
+      "meaning": "Wo ist der Bahnhof?",
+      "tokens": [
+        {
+          "script": "火车站",
+          "romanization": "huǒ-chē-zhàn"
+        },
+        {
+          "script": "在",
+          "romanization": "zài"
+        },
+        {
+          "script": "哪儿？",
+          "romanization": "nǎr"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-bahnhof",
+        "w-zh-wo"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u07-02",
+      "script": "直走，然后左转。",
+      "romanization": "zhí-zǒu rán-hòu zuǒ-zhuǎn",
+      "meaning": "Geradeaus, dann links.",
+      "tokens": [
+        {
+          "script": "直走，",
+          "romanization": "zhí-zǒu"
+        },
+        {
+          "script": "然后",
+          "romanization": "rán-hòu"
+        },
+        {
+          "script": "左转。",
+          "romanization": "zuǒ-zhuǎn"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-geradeaus"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u07-03",
+      "script": "远吗？",
+      "romanization": "yuǎn ma",
+      "meaning": "Ist es weit?",
+      "tokens": [
+        {
+          "script": "远",
+          "romanization": "yuǎn"
+        },
+        {
+          "script": "吗？",
+          "romanization": "ma"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-weit"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u07-04",
+      "script": "去机场。",
+      "romanization": "qù jī-chǎng",
+      "meaning": "Zum Flughafen, bitte.",
+      "tokens": [
+        {
+          "script": "去",
+          "romanization": "qù"
+        },
+        {
+          "script": "机场。",
+          "romanization": "jī-chǎng"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-gehen",
+        "w-zh-flughafen"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u07-05",
+      "script": "厕所在哪儿？",
+      "romanization": "cè-suǒ zài nǎr",
+      "meaning": "Wo ist die Toilette?",
+      "tokens": [
+        {
+          "script": "厕所",
+          "romanization": "cè-suǒ"
+        },
+        {
+          "script": "在",
+          "romanization": "zài"
+        },
+        {
+          "script": "哪儿？",
+          "romanization": "nǎr"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-toilette",
+        "w-zh-wo"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u08-01",
+      "script": "我爱你。",
+      "romanization": "wǒ ài nǐ",
+      "meaning": "Ich liebe dich.",
+      "tokens": [
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "爱",
+          "romanization": "ài"
+        },
+        {
+          "script": "你。",
+          "romanization": "nǐ"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-ich",
+        "w-zh-lieben",
+        "w-zh-du"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u08-02",
+      "script": "亲爱的，我想你。",
+      "romanization": "qīn-ài-de wǒ xiǎng nǐ",
+      "meaning": "Ich vermisse dich, Schatz.",
+      "tokens": [
+        {
+          "script": "亲爱的，",
+          "romanization": "qīn-ài-de"
+        },
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "想",
+          "romanization": "xiǎng"
+        },
+        {
+          "script": "你。",
+          "romanization": "nǐ"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-schatz",
+        "w-zh-ich",
+        "w-zh-du"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u08-03",
+      "script": "我们一起做饭吧。",
+      "romanization": "wǒ-men yì-qǐ zuò-fàn ba",
+      "meaning": "Lass uns zusammen kochen.",
+      "tokens": [
+        {
+          "script": "我们",
+          "romanization": "wǒ-men"
+        },
+        {
+          "script": "一起",
+          "romanization": "yì-qǐ"
+        },
+        {
+          "script": "做饭",
+          "romanization": "zuò-fàn"
+        },
+        {
+          "script": "吧。",
+          "romanization": "ba"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-wir",
+        "w-zh-zusammen",
+        "w-zh-kochen"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u08-04",
+      "script": "你真漂亮。",
+      "romanization": "nǐ zhēn piào-liang",
+      "meaning": "Du bist so schön.",
+      "tokens": [
+        {
+          "script": "你",
+          "romanization": "nǐ"
+        },
+        {
+          "script": "真",
+          "romanization": "zhēn"
+        },
+        {
+          "script": "漂亮。",
+          "romanization": "piào-liang"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-du",
+        "w-zh-huebsch"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u08-05",
+      "script": "永远在一起。",
+      "romanization": "yǒng-yuǎn zài-yì-qǐ",
+      "meaning": "Für immer zusammen.",
+      "tokens": [
+        {
+          "script": "永远",
+          "romanization": "yǒng-yuǎn"
+        },
+        {
+          "script": "在一起。",
+          "romanization": "zài-yì-qǐ"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-fuer_immer"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u09-01",
+      "script": "这个太贵了。",
+      "romanization": "zhè-ge tài guì le",
+      "meaning": "Das ist zu teuer.",
+      "tokens": [
+        {
+          "script": "这个",
+          "romanization": "zhè-ge"
+        },
+        {
+          "script": "太",
+          "romanization": "tài"
+        },
+        {
+          "script": "贵",
+          "romanization": "guì"
+        },
+        {
+          "script": "了。",
+          "romanization": "le"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-teuer"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u09-02",
+      "script": "有红色的吗？",
+      "romanization": "yǒu hóng-sè de ma",
+      "meaning": "Gibt es das in Rot?",
+      "tokens": [
+        {
+          "script": "有",
+          "romanization": "yǒu"
+        },
+        {
+          "script": "红色",
+          "romanization": "hóng-sè"
+        },
+        {
+          "script": "的",
+          "romanization": "de"
+        },
+        {
+          "script": "吗？",
+          "romanization": "ma"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-rot"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u09-03",
+      "script": "我可以试穿吗？",
+      "romanization": "wǒ kě-yǐ shì-chuān ma",
+      "meaning": "Kann ich das anprobieren?",
+      "tokens": [
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "可以",
+          "romanization": "kě-yǐ"
+        },
+        {
+          "script": "试穿",
+          "romanization": "shì-chuān"
+        },
+        {
+          "script": "吗？",
+          "romanization": "ma"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-ich",
+        "w-zh-anprobieren"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u09-04",
+      "script": "我买这个。",
+      "romanization": "wǒ mǎi zhè-ge",
+      "meaning": "Ich kaufe das.",
+      "tokens": [
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "买",
+          "romanization": "mǎi"
+        },
+        {
+          "script": "这个。",
+          "romanization": "zhè-ge"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-ich",
+        "w-zh-kaufen"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u10-01",
+      "script": "现在几点？",
+      "romanization": "xiàn-zài jǐ-diǎn",
+      "meaning": "Wie spät ist es?",
+      "tokens": [
+        {
+          "script": "现在",
+          "romanization": "xiàn-zài"
+        },
+        {
+          "script": "几点？",
+          "romanization": "jǐ-diǎn"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-jetzt"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u10-02",
+      "script": "明天我工作。",
+      "romanization": "míng-tiān wǒ gōng-zuò",
+      "meaning": "Morgen arbeite ich.",
+      "tokens": [
+        {
+          "script": "明天",
+          "romanization": "míng-tiān"
+        },
+        {
+          "script": "我",
+          "romanization": "wǒ"
+        },
+        {
+          "script": "工作。",
+          "romanization": "gōng-zuò"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-morgen",
+        "w-zh-ich",
+        "w-zh-arbeiten"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u10-03",
+      "script": "我们每天学习。",
+      "romanization": "wǒ-men měi-tiān xué-xí",
+      "meaning": "Wir lernen jeden Tag.",
+      "tokens": [
+        {
+          "script": "我们",
+          "romanization": "wǒ-men"
+        },
+        {
+          "script": "每天",
+          "romanization": "měi-tiān"
+        },
+        {
+          "script": "学习。",
+          "romanization": "xué-xí"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-wir",
+        "w-zh-lernen"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-zh-u10-04",
+      "script": "等等我！",
+      "romanization": "děng děng wǒ",
+      "meaning": "Warte auf mich!",
+      "tokens": [
+        {
+          "script": "等",
+          "romanization": "děng"
+        },
+        {
+          "script": "等",
+          "romanization": "děng"
+        },
+        {
+          "script": "我！",
+          "romanization": "wǒ"
+        }
+      ],
+      "wordIDs": [
+        "w-zh-warten",
+        "w-zh-ich"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    }
+  ]
+}

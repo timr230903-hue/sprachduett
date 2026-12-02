@@ -1,6 +1,8 @@
 # Sprachduett 💞
 
-Spielerische Sprachlern-App für Paare. Zwei iPhones, zwei Apple-IDs, ein gemeinsamer Lernstand – mal im freundlichen Wettkampf, mal gemütlich zusammen. Erste Sprache: **Thailändisch** (Ausgangssprache Deutsch).
+Spielerische Sprachlern-App für Paare. Zwei iPhones, zwei Apple-IDs, ein gemeinsamer Lernstand – mal im freundlichen Wettkampf, mal gemütlich zusammen. Sprachen: 🇹🇭 Thailändisch, 🇷🇺 Russisch, 🇬🇧 Englisch, 🇨🇳 Chinesisch (Ausgangssprache Deutsch).
+
+Jede Sprache hat ihren eigenen Fortschritt: XP, Level, Serien, Paar-Serie, Karten, Erfolge, Pokale, Duelle und Story beginnen pro Sprache bei 0. Name, Figur und Erinnerung gelten für alle Sprachen. Umschalten über die Flagge im Lernpfad oder im Profil.
 
 - Swift 6, SwiftUI, iOS 17+, nur iPhone, Hochformat, Light/Dark
 - MVVM + Observation, Fachkern als Swift Package (`SprachduettKit`)
@@ -24,7 +26,16 @@ Architektur, Datenmodell (inkl. CloudKit-Records) und Meilensteine: [`PLAN.md`](
 
 ## Inhalte
 
-`Content/th/` ist ein versioniertes Content-Pack (Schema 1):
+| Pack | Inhalt |
+|---|---|
+| `Content/th/` | 571 Wörter, 139 Sätze, 15 Einheiten/79 Lektionen, 6 Story-Kapitel, Töne, Thai-Schrift |
+| `Content/ru/` | 202 Wörter, 45 Sätze, 10 Einheiten/50 Lektionen, 4 Story-Kapitel (Moskau → Sankt Petersburg → Baikalsee), Kyrillisch |
+| `Content/en/` | 202 Wörter, 45 Sätze, 10 Einheiten/50 Lektionen, 4 Story-Kapitel (London → Edinburgh → Cornwall) |
+| `Content/zh/` | 202 Wörter, 45 Sätze, 10 Einheiten/50 Lektionen, 4 Story-Kapitel (Peking → Shanghai → Hangzhou), Pinyin, 4 Töne + neutral, Hanzi |
+
+Russisch, Englisch und Chinesisch entstehen aus einer gemeinsamen Begriffsliste (`tools/multi_data.py`, `python3 tools/build_multi_content.py`).
+
+Details zum Thai-Pack `Content/th/` (Schema 1):
 
 - 571 Wörter/Phrasen und 139 Sätze, je mit Thai-Schrift, Paiboon-Umschrift, Tönen und deutscher Bedeutung
 - 6 Story-Kapitel (Bangkok → Chiang Mai → Ko Lanta), 5 Töne mit Tonkurven, 7 Minimalpaar-Gruppen, 38 Schriftzeichen

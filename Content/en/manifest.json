@@ -1,0 +1,23 @@
+{
+  "id": "en-de",
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "language": "en",
+  "languageName": "Englisch",
+  "locale": "en-US",
+  "sourceLanguage": "de",
+  "romanization": "keine",
+  "toneSystem": null,
+  "hasTones": false,
+  "hasScript": false,
+  "scriptName": null,
+  "files": {
+    "words": "words.json",
+    "sentences": "sentences.json",
+    "units": "units.json",
+    "story": "story.json",
+    "tones": null,
+    "script": null
+  },
+  "reviewed": false
+}

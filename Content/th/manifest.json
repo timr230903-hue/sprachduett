@@ -7,6 +7,7 @@
   "locale": "th-TH",
   "sourceLanguage": "de",
   "romanization": "Paiboon",
+  "toneSystem": "thai",
   "hasTones": true,
   "hasScript": true,
   "scriptName": "Thai-Schrift",

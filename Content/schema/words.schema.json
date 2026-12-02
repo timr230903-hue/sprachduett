@@ -34,7 +34,10 @@
                 "low",
                 "falling",
                 "high",
-                "rising"
+                "rising",
+                "level",
+                "dipping",
+                "neutral"
               ]
             }
           },

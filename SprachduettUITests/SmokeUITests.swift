@@ -21,6 +21,8 @@ final class SmokeUITests: XCTestCase {
         let start = app.buttons["onboarding.start"]
         XCTAssertTrue(start.waitForExistence(timeout: 60), "Startbildschirm fehlt")
         start.tap()
+        tapWhenReady(app.buttons["language.th-de"])
+        tapWhenReady(app.buttons["onboarding.next"].firstMatch) // Sprache
         let name = app.textFields["onboarding.name"]
         XCTAssertTrue(name.waitForExistence(timeout: 30), "Namensfeld fehlt")
         name.tap()
@@ -64,6 +66,16 @@ final class SmokeUITests: XCTestCase {
         XCTAssertTrue(app.buttons["summary.done"].waitForExistence(timeout: 5), "Lektion wurde nicht beendet")
         app.buttons["summary.done"].tap()
         XCTAssertTrue(app.buttons["lesson.u01-l2"].waitForExistence(timeout: 5))
+    }
+
+    func testLanguageSwitchStartsAtZero() {
+        let app = launch(["-skipOnboarding"])
+        XCTAssertTrue(app.buttons["lesson.u01-l1"].waitForExistence(timeout: 60), "Thai-Pfad fehlt")
+        tapWhenReady(app.buttons["language.button"].firstMatch)
+        tapWhenReady(app.buttons["language.zh-de"])
+        tapWhenReady(app.buttons["language.confirm"])
+        XCTAssertTrue(app.buttons["lesson.zh-u01-l1"].waitForExistence(timeout: 30), "Chinesischer Pfad fehlt")
+        XCTAssertFalse(app.buttons["lesson.u01-l1"].exists)
     }
 
     func testDuettWithSimulatedPartner() {

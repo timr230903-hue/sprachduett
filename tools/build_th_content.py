@@ -227,6 +227,7 @@ def main():
         "locale": "th-TH",
         "sourceLanguage": "de",
         "romanization": "Paiboon",
+        "toneSystem": "thai",
         "hasTones": True,
         "hasScript": True,
         "scriptName": "Thai-Schrift",
@@ -246,12 +247,8 @@ def main():
     write("tones.json", {"schemaVersion": SCHEMA_VERSION, **th_data.tones_payload(by_script)})
     write("script.json", {"schemaVersion": SCHEMA_VERSION, "characters": th_data.SCRIPT})
     write("story.json", {"schemaVersion": SCHEMA_VERSION, "chapters": th_story.chapters()})
-    index_path = ROOT / "Content" / "index.json"
-    index_path.write_text(json.dumps({
-        "schemaVersion": SCHEMA_VERSION,
-        "defaultPack": "th-de",
-        "packs": [{"id": "th-de", "path": "th", "title": "Thailändisch", "flag": "🇹🇭"}],
-    }, ensure_ascii=False, indent=2) + "\n")
+    import build_multi_content  # Index über alle Packs neu schreiben
+    build_multi_content.write_index()
     used = {w for u in units for l in u["lessons"] for w in l["wordIDs"]}
     print(f"Wörter: {len(words)} (in Lektionen: {len(used)}), Sätze: {len(sentences)}, "
           f"Einheiten: {len(units)}, Lektionen: {sum(len(u['lessons']) for u in units)}, "

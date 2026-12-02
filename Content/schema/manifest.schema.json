@@ -36,6 +36,13 @@
       "type": "string",
       "minLength": 1
     },
+    "toneSystem": {
+      "enum": [
+        "thai",
+        "mandarin",
+        null
+      ]
+    },
     "hasTones": {
       "type": "boolean"
     },
@@ -103,7 +110,6 @@
     "romanization",
     "hasTones",
     "hasScript",
-    "scriptName",
     "files",
     "reviewed"
   ]

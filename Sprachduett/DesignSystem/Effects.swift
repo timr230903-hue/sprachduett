@@ -115,6 +115,9 @@ extension Tone {
         case .falling: [0.62, 0.8, 0.72, 0.45, 0.18]
         case .high: [0.62, 0.66, 0.72, 0.8, 0.86]
         case .rising: [0.36, 0.28, 0.3, 0.52, 0.82]
+        case .level: [0.85, 0.85, 0.85, 0.85, 0.85]
+        case .dipping: [0.4, 0.22, 0.12, 0.25, 0.5]
+        case .neutral: [0.45, 0.42, 0.4, 0.38, 0.36]
         }
     }
 
@@ -125,6 +128,9 @@ extension Tone {
         case .falling: Theme.coral
         case .high: Theme.sunset
         case .rising: Theme.orchid
+        case .level: Theme.sunset
+        case .dipping: Theme.deepBlue
+        case .neutral: Theme.inkSoft
         }
     }
 }

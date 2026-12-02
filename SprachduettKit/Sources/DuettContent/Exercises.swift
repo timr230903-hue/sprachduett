@@ -287,13 +287,16 @@ public struct ExerciseGenerator: Sendable {
     }
 
     func toneExercise(for w: Word, rng: inout SeededRandom) -> Exercise? {
-        if w.tones.count == 1, let tone = w.tones.first {
-            let others = Tone.allCases.filter { $0 != tone }.seededShuffle(&rng).prefix(2)
+        let catalog = pack.toneCatalog?.tones ?? []
+        let available = catalog.isEmpty ? Tone.thai : catalog.map(\.id)
+        if w.tones.count == 1, let tone = w.tones.first, available.contains(tone) {
+            let others = available.filter { $0 != tone }.seededShuffle(&rng).prefix(2)
             let tones = ([tone] + others).seededShuffle(&rng)
+            let name: (Tone) -> String = { t in catalog.first { $0.id == t }?.name ?? t.germanName }
             return choice(.toneDiscrimination, ChoiceQuestion(
                 instruction: "Welchen Ton hörst du?",
                 style: .tone, promptText: w.script, promptSubtitle: w.meaning, speakText: w.script, audioID: w.audio,
-                options: tones.map { ChoiceOption(title: $0.germanName, tone: $0) },
+                options: tones.map { ChoiceOption(title: name($0), tone: $0) },
                 correctIndex: tones.firstIndex(of: tone) ?? 0, itemID: w.id, tone: tone), &rng)
         }
         // Mehrsilbig: Minimalpaar aus dem Ton-Katalog.

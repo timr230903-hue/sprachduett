@@ -10,8 +10,23 @@ public enum Romanization {
     }
 
     /// Ton je Silbe: ohne Zeichen = mittel, `à` tief, `â` fallend, `á` hoch, `ǎ` steigend.
-    public static func tones(of text: String) -> [Tone] {
-        syllables(of: text).map(tone(ofSyllable:))
+    /// Mit `system: "mandarin"` (Pinyin): `ā` 1., `á` 2., `ǎ` 3., `à` 4. Ton, ohne Zeichen neutral.
+    public static func tones(of text: String, system: String? = nil) -> [Tone] {
+        if system == "mandarin" { return syllables(of: text).map(mandarinTone(ofSyllable:)) }
+        return syllables(of: text).map(tone(ofSyllable:))
+    }
+
+    public static func mandarinTone(ofSyllable syllable: String) -> Tone {
+        for s in syllable.decomposedStringWithCanonicalMapping.unicodeScalars {
+            switch s.value {
+            case 0x0304: return .level
+            case 0x0301: return .rising
+            case 0x030C: return .dipping
+            case 0x0300: return .falling
+            default: continue
+            }
+        }
+        return .neutral
     }
 
     public static func tone(ofSyllable syllable: String) -> Tone {
@@ -30,7 +45,7 @@ public enum Romanization {
 
     /// Kleinbuchstaben ohne Tonzeichen, für tolerante Vergleiche.
     public static func plain(_ text: String) -> String {
-        let marks: Set<UInt32> = [0x0300, 0x0301, 0x0302, 0x030C]
+        let marks: Set<UInt32> = [0x0300, 0x0301, 0x0302, 0x0304, 0x030C]
         let scalars = text.lowercased().decomposedStringWithCanonicalMapping.unicodeScalars.filter { !marks.contains($0.value) }
         return String(String.UnicodeScalarView(scalars)).precomposedStringWithCanonicalMapping
     }

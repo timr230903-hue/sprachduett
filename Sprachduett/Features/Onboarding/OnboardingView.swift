@@ -4,7 +4,9 @@ import SwiftUI
 @MainActor
 @Observable
 final class OnboardingViewModel {
-    enum Step: Int, CaseIterable { case welcome, name, avatar, goal, partner }
+    enum Step: Int, CaseIterable { case welcome, language, name, avatar, goal, partner }
+
+    var language = "th-de"
 
     var step: Step = .welcome
     var name = ""
@@ -62,6 +64,7 @@ struct OnboardingView: View {
             Group {
                 switch vm.step {
                 case .welcome: welcome
+                case .language: languageStep
                 case .name: nameStep
                 case .avatar: avatarStep
                 case .goal: goalStep
@@ -82,7 +85,7 @@ struct OnboardingView: View {
             Spacer()
             DuettLogo(size: 150)
             Text("Sprachduett").font(.duettTitle).foregroundStyle(Theme.ink)
-            Text("Thai lernen – zu zweit.\nMal im Wettkampf, mal ganz gemütlich.")
+            Text("Sprachen lernen – zu zweit.\nMal im Wettkampf, mal ganz gemütlich.")
                 .font(.duettBody).foregroundStyle(Theme.inkSoft).multilineTextAlignment(.center)
             CoupleAvatars(me: .defaultMe, partner: .defaultPartner, size: 80)
             Spacer()
@@ -90,6 +93,22 @@ struct OnboardingView: View {
                 .buttonStyle(.duett())
                 .accessibilityIdentifier("onboarding.start")
         }
+    }
+
+    private var languageStep: some View {
+        VStack(alignment: .leading, spacing: 18) {
+            Text("Welche Sprache lernt ihr?").font(.duettTitle).foregroundStyle(Theme.ink)
+            Text("Du kannst später jederzeit wechseln. Jede Sprache hat ihren eigenen Fortschritt.")
+                .font(.duettBody).foregroundStyle(Theme.inkSoft)
+            ScrollView { LanguageList(selection: $vm.language) }
+            Button("Weiter") {
+                model.switchLanguage(to: vm.language)
+                vm.next()
+            }
+            .buttonStyle(.duett())
+            .accessibilityIdentifier("onboarding.next")
+        }
+        .onAppear { vm.language = model.pack.manifest.id }
     }
 
     private var nameStep: some View {
@@ -102,12 +121,14 @@ struct OnboardingView: View {
                 .padding(16)
                 .background(Theme.card, in: RoundedRectangle(cornerRadius: Theme.smallCorner))
                 .accessibilityIdentifier("onboarding.name")
-            Text("Wie sprichst du Thai höflich?").font(.duettHeadline).foregroundStyle(Theme.ink).padding(.top, 8)
-            Picker("Höflichkeitspartikel", selection: $vm.particleStyle) {
-                Text("ครับ khráp (männlich)").tag("male")
-                Text("ค่ะ khâ (weiblich)").tag("female")
+            if vm.language == "th-de" {
+                Text("Wie sprichst du Thai höflich?").font(.duettHeadline).foregroundStyle(Theme.ink).padding(.top, 8)
+                Picker("Höflichkeitspartikel", selection: $vm.particleStyle) {
+                    Text("ครับ khráp (männlich)").tag("male")
+                    Text("ค่ะ khâ (weiblich)").tag("female")
+                }
+                .pickerStyle(.segmented)
             }
-            .pickerStyle(.segmented)
             Spacer()
             Button("Weiter") { vm.next() }
                 .buttonStyle(.duett())

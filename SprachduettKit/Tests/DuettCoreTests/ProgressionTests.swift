@@ -160,3 +160,41 @@ struct AchievementTests {
         #expect(old.myStreak == 0)
     }
 }
+
+@Suite("Paar je Sprache")
+struct PerLanguageCoupleTests {
+    @Test func partnerIsScopedToLanguage() {
+        let th = MemberSnapshot(memberID: "p", role: .b, displayName: "Mali", avatar: "x", dailyGoalMinutes: 10,
+                                totalXP: 900, weekKey: "2026-W49", weekXP: 200, streak: 5, activeDays: ["2026-12-02"])
+        var snap = CoupleSnapshot(members: [th])
+        let ru = snap.partner(of: "me", packID: "ru-de", weekKey: "2026-W49")
+        #expect(ru?.displayName == "Mali")
+        #expect(ru?.totalXP == 0)
+        #expect(ru?.activeDays.isEmpty == true)
+        #expect(snap.partner(of: "me", packID: "th-de", weekKey: "2026-W49")?.totalXP == 900)
+
+        var ruMember = th
+        ruMember.packID = "ru-de"
+        ruMember.totalXP = 50
+        snap.upsert(member: ruMember)
+        #expect(snap.members.count == 2)
+        #expect(ruMember.recordName == "member-p-ru-de")
+        #expect(th.recordName == "member-p")
+        #expect(snap.partner(of: "me", packID: "ru-de", weekKey: "2026-W49")?.totalXP == 50)
+    }
+
+    @Test func storyAndDuelsAreScoped() {
+        var snap = CoupleSnapshot()
+        snap.upsert(turn: StoryTurnRecord(chapterID: "ch1", sceneID: "s1", memberID: "a", choiceID: nil, completedAt: .now))
+        snap.upsert(turn: StoryTurnRecord(chapterID: "zh-ch1", sceneID: "s1", memberID: "a", choiceID: nil, completedAt: .now,
+                                          packID: "zh-de"))
+        snap.upsert(duel: DuelRecord(duelID: "d", createdBy: "a", seed: 1, packVersion: "1", lessonIDs: [], createdAt: .now,
+                                     packID: "en-de"))
+        #expect(snap.storyTurns(packID: "th-de").count == 1)
+        #expect(snap.storyTurns(packID: "zh-de").count == 1)
+        #expect(snap.duels(packID: "th-de").isEmpty)
+        #expect(snap.duels(packID: "en-de").count == 1)
+        snap.remove(recordName: "story-zh-de-zh-ch1-s1")
+        #expect(snap.storyTurns(packID: "zh-de").isEmpty)
+    }
+}

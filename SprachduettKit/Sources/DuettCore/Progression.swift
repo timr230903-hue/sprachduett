@@ -42,12 +42,12 @@ public struct LevelInfo: Sendable, Hashable {
     public var title: String {
         switch level {
         case 0: "Neugierig"
-        case 1...2: "Sà-wàt-dii-Profi"
-        case 3...4: "Marktkenner"
-        case 5...7: "Tuk-Tuk-Navigator"
-        case 8...11: "Streetfood-Kenner"
-        case 12...16: "Inselhüpfer"
-        default: "Thai-Herz"
+        case 1...2: "Erste Worte"
+        case 3...4: "Entdecker"
+        case 5...7: "Plaudertasche"
+        case 8...11: "Weltenbummler"
+        case 12...16: "Fortgeschritten"
+        default: "Sprachherz"
         }
     }
 }

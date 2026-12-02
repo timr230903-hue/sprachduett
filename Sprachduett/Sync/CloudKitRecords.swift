@@ -31,6 +31,7 @@ enum CloudKitMapping {
             r["lessonsCompleted"] = m.lessonsCompleted
             r["handicapEnabled"] = m.handicapEnabled ? 1 : 0
             r["updatedAt"] = m.updatedAt
+            r["packID"] = m.packID
             return r
         case .duel(let d):
             let r = CKRecord(recordType: CloudKitRecordType.duel, recordID: id)
@@ -40,6 +41,7 @@ enum CloudKitMapping {
             r["packVersion"] = d.packVersion
             r["lessonIDs"] = d.lessonIDs
             r["createdAt"] = d.createdAt
+            r["packID"] = d.packID
             return r
         case .duelResult(let x):
             let r = CKRecord(recordType: CloudKitRecordType.duelResult, recordID: id)
@@ -58,6 +60,7 @@ enum CloudKitMapping {
             r["memberID"] = t.memberID
             r["choiceID"] = t.choiceID
             r["completedAt"] = t.completedAt
+            r["packID"] = t.packID
             return r
         case .nudge(let n):
             let r = CKRecord(recordType: CloudKitRecordType.nudge, recordID: id)
@@ -89,7 +92,8 @@ enum CloudKitMapping {
                 activeDays: r["activeDays"] as? [String] ?? [],
                 lessonsCompleted: int(r["lessonsCompleted"]) ?? 0,
                 handicapEnabled: (int(r["handicapEnabled"]) ?? 0) == 1,
-                updatedAt: r["updatedAt"] as? Date ?? r.modificationDate ?? .now))
+                updatedAt: r["updatedAt"] as? Date ?? r.modificationDate ?? .now,
+                packID: r["packID"] as? String))
         case CloudKitRecordType.duel:
             guard let duelID = r["duelID"] as? String else { return nil }
             return .duel(DuelRecord(
@@ -98,7 +102,8 @@ enum CloudKitMapping {
                 seed: UInt64(r["seed"] as? String ?? "") ?? 0,
                 packVersion: r["packVersion"] as? String ?? "",
                 lessonIDs: r["lessonIDs"] as? [String] ?? [],
-                createdAt: r["createdAt"] as? Date ?? .now))
+                createdAt: r["createdAt"] as? Date ?? .now,
+                packID: r["packID"] as? String))
         case CloudKitRecordType.duelResult:
             guard let duelID = r["duelID"] as? String, let memberID = r["memberID"] as? String else { return nil }
             return .duelResult(DuelResultRecord(
@@ -113,7 +118,8 @@ enum CloudKitMapping {
                 chapterID: chapterID, sceneID: sceneID,
                 memberID: r["memberID"] as? String ?? "",
                 choiceID: r["choiceID"] as? String,
-                completedAt: r["completedAt"] as? Date ?? .now))
+                completedAt: r["completedAt"] as? Date ?? .now,
+                packID: r["packID"] as? String))
         case CloudKitRecordType.nudge:
             guard let id = r["nudgeID"] as? String else { return nil }
             return .nudge(NudgeRecord(

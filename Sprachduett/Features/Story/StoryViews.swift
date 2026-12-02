@@ -36,11 +36,18 @@ struct StoryMapView: View {
         }
     }
 
+    /// Reiseroute aus den Kapitel-Orten, z. B. „Bangkok → Chiang Mai → Ko Lanta“.
+    private var route: String {
+        var places: [String] = []
+        for c in model.pack.chapters where places.last != c.location { places.append(c.location) }
+        return places.joined(separator: " → ")
+    }
+
     private var intro: some View {
         HStack(spacing: 14) {
             CoupleAvatars(me: model.myAvatar, partner: model.partnerAvatar, size: 48)
             VStack(alignment: .leading, spacing: 4) {
-                Text("Bangkok → Chiang Mai → Inseln").font(.duettHeadline).foregroundStyle(Theme.ink)
+                Text(route).font(.duettHeadline).foregroundStyle(Theme.ink)
                 Text(model.couple.partner == nil
                      ? "Ohne Partner spielst du beide Rollen. Gemeinsam macht's mehr Spaß!"
                      : "Ihr löst die Szenen abwechselnd. Eure Entscheidungen verändern die Geschichte.")
@@ -57,7 +64,7 @@ struct ChapterCard: View {
     @Environment(AppModel.self) private var model
 
     var body: some View {
-        let turns = model.couple.snapshot.storyTurns
+        let turns = model.couple.storyTurns
         let state = model.storyEngine.state(of: chapter, turns: turns, weeklyGoalReached: model.summary.coupleGoalReached,
                                             everReachedWeeklyGoal: model.progress.profile.everReachedWeeklyGoal)
         VStack(alignment: .leading, spacing: 12) {
@@ -132,7 +139,7 @@ struct StorySceneView: View {
     @State private var finished = false
 
     var body: some View {
-        let flags = model.storyEngine.flags(turns: model.couple.snapshot.storyTurns)
+        let flags = model.storyEngine.flags(turns: model.couple.storyTurns)
         ScrollView {
             VStack(alignment: .leading, spacing: 18) {
                 HStack {

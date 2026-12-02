@@ -1,0 +1,23 @@
+{
+  "id": "ru-de",
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "language": "ru",
+  "languageName": "Russisch",
+  "locale": "ru-RU",
+  "sourceLanguage": "de",
+  "romanization": "Transliteration",
+  "toneSystem": null,
+  "hasTones": false,
+  "hasScript": true,
+  "scriptName": "Kyrillisch",
+  "files": {
+    "words": "words.json",
+    "sentences": "sentences.json",
+    "units": "units.json",
+    "story": "story.json",
+    "tones": null,
+    "script": "script.json"
+  },
+  "reviewed": false
+}

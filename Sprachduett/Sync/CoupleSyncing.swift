@@ -11,10 +11,10 @@ enum SyncRecord: Sendable, Hashable {
 
     var recordName: String {
         switch self {
-        case .member(let m): "member-\(m.memberID)"
+        case .member(let m): m.recordName
         case .duel(let d): "duel-\(d.duelID)"
         case .duelResult(let r): "duelresult-\(r.duelID)-\(r.memberID)"
-        case .storyTurn(let t): "story-\(t.chapterID)-\(t.sceneID)"
+        case .storyTurn(let t): t.recordName
         case .nudge(let n): "nudge-\(n.id)"
         }
     }

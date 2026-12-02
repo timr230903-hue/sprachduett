@@ -50,6 +50,7 @@ struct PathView: View {
                     .accessibilityLabel(Text("Paar-Serie: \(model.summary.coupleStreak) Tage"))
                 StatPill(symbol: "star.fill", value: "\(model.progress.profile.totalXP)", tint: Theme.sunset)
                 Spacer()
+                LanguageButton()
             }
             VStack(alignment: .leading, spacing: 6) {
                 HStack {

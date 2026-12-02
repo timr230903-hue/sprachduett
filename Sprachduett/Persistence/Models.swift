@@ -123,14 +123,24 @@ enum PersistenceSchema {
          AchievementRecord.self, TrophyRecord.self]
     }
 
+    /// Jede Sprache hat ihren eigenen Speicher, damit XP, Serien, Karten und Erfolge getrennt sind.
+    /// Thai behält den ursprünglichen Standardspeicher (Altbestand bleibt erhalten).
     @MainActor
-    static func makeContainer(inMemory: Bool) -> ModelContainer {
+    static func makeContainer(packID: String = "th-de", inMemory: Bool) -> ModelContainer {
         let schema = Schema(models)
         // Auf frischen Geräten existiert Application Support noch nicht – SwiftData legt ihn nicht selbst an.
         if let dir = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask).first {
             try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
         }
-        let config = ModelConfiguration(schema: schema, isStoredInMemoryOnly: inMemory, cloudKitDatabase: .none)
+        let config: ModelConfiguration
+        if inMemory || packID == "th-de" {
+            config = ModelConfiguration(schema: schema, isStoredInMemoryOnly: inMemory, cloudKitDatabase: .none)
+        } else {
+            let dir = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask).first
+                ?? FileManager.default.temporaryDirectory
+            config = ModelConfiguration(schema: schema, url: dir.appendingPathComponent("Progress-\(packID).store"),
+                                        cloudKitDatabase: .none)
+        }
         do {
             return try ModelContainer(for: schema, configurations: [config])
         } catch {
@@ -139,5 +149,56 @@ enum PersistenceSchema {
             // swiftlint:disable:next force_try
             return try! ModelContainer(for: schema, configurations: [fallback])
         }
+    }
+}
+
+/// Profilfelder, die für alle Sprachen gleich sind (in UserDefaults gespiegelt).
+struct SharedProfile: Codable {
+    static let key = "shared.profile.v1"
+
+    var memberID: String
+    var name: String
+    var avatar: String
+    var dailyGoalMinutes: Int
+    var reminderEnabled: Bool
+    var reminderHour: Int
+    var reminderMinute: Int
+    var particleStyle: String
+    var showRomanization: Bool
+    var handicapEnabled: Bool
+    var soundsEnabled: Bool
+    var hapticsEnabled: Bool
+    var onboardingCompleted: Bool
+
+    init(_ p: LearnerProfile) {
+        memberID = p.memberID
+        name = p.name
+        avatar = p.avatar
+        dailyGoalMinutes = p.dailyGoalMinutes
+        reminderEnabled = p.reminderEnabled
+        reminderHour = p.reminderHour
+        reminderMinute = p.reminderMinute
+        particleStyle = p.particleStyle
+        showRomanization = p.showRomanization
+        handicapEnabled = p.handicapEnabled
+        soundsEnabled = p.soundsEnabled
+        hapticsEnabled = p.hapticsEnabled
+        onboardingCompleted = p.onboardingCompleted
+    }
+
+    func apply(to p: LearnerProfile) {
+        p.memberID = memberID
+        p.name = name
+        p.avatar = avatar
+        p.dailyGoalMinutes = dailyGoalMinutes
+        p.reminderEnabled = reminderEnabled
+        p.reminderHour = reminderHour
+        p.reminderMinute = reminderMinute
+        p.particleStyle = particleStyle
+        p.showRomanization = showRomanization
+        p.handicapEnabled = handicapEnabled
+        p.soundsEnabled = soundsEnabled
+        p.hapticsEnabled = hapticsEnabled
+        p.onboardingCompleted = onboardingCompleted
     }
 }

@@ -1,0 +1,1237 @@
+{
+  "schemaVersion": 1,
+  "sentences": [
+    {
+      "id": "s-en-u01-01",
+      "script": "Hello how are you?",
+      "romanization": "Hello how are you?",
+      "meaning": "Hallo, wie geht's?",
+      "tokens": [
+        {
+          "script": "Hello",
+          "romanization": "Hello"
+        },
+        {
+          "script": "how",
+          "romanization": "how"
+        },
+        {
+          "script": "are",
+          "romanization": "are"
+        },
+        {
+          "script": "you?",
+          "romanization": "you?"
+        }
+      ],
+      "wordIDs": [
+        "w-en-du"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u01-02",
+      "script": "Thanks, very good!",
+      "romanization": "Thanks, very good!",
+      "meaning": "Danke, sehr gut!",
+      "tokens": [
+        {
+          "script": "Thanks,",
+          "romanization": "Thanks,"
+        },
+        {
+          "script": "very",
+          "romanization": "very"
+        },
+        {
+          "script": "good!",
+          "romanization": "good!"
+        }
+      ],
+      "wordIDs": [
+        "w-en-gut"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u01-03",
+      "script": "Good morning darling!",
+      "romanization": "Good morning darling!",
+      "meaning": "Guten Morgen, Schatz!",
+      "tokens": [
+        {
+          "script": "Good",
+          "romanization": "Good"
+        },
+        {
+          "script": "morning",
+          "romanization": "morning"
+        },
+        {
+          "script": "darling!",
+          "romanization": "darling!"
+        }
+      ],
+      "wordIDs": [
+        "w-en-schatz"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u01-04",
+      "script": "See you later!",
+      "romanization": "See you later!",
+      "meaning": "Bis später!",
+      "tokens": [
+        {
+          "script": "See",
+          "romanization": "See"
+        },
+        {
+          "script": "you",
+          "romanization": "you"
+        },
+        {
+          "script": "later!",
+          "romanization": "later!"
+        }
+      ],
+      "wordIDs": [
+        "w-en-du",
+        "w-en-spaeter"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u01-05",
+      "script": "Sorry, once more please.",
+      "romanization": "Sorry, once more please.",
+      "meaning": "Entschuldigung, bitte noch einmal.",
+      "tokens": [
+        {
+          "script": "Sorry,",
+          "romanization": "Sorry,"
+        },
+        {
+          "script": "once",
+          "romanization": "once"
+        },
+        {
+          "script": "more",
+          "romanization": "more"
+        },
+        {
+          "script": "please.",
+          "romanization": "please."
+        }
+      ],
+      "wordIDs": [
+        "w-en-bitte"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u02-01",
+      "script": "What's your name?",
+      "romanization": "What's your name?",
+      "meaning": "Wie heißt du?",
+      "tokens": [
+        {
+          "script": "What's",
+          "romanization": "What's"
+        },
+        {
+          "script": "your",
+          "romanization": "your"
+        },
+        {
+          "script": "name?",
+          "romanization": "name?"
+        }
+      ],
+      "wordIDs": [
+        "w-en-name"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u02-02",
+      "script": "My name is Mia.",
+      "romanization": "My name is Mia.",
+      "meaning": "Ich heiße Mia.",
+      "tokens": [
+        {
+          "script": "My",
+          "romanization": "My"
+        },
+        {
+          "script": "name",
+          "romanization": "name"
+        },
+        {
+          "script": "is",
+          "romanization": "is"
+        },
+        {
+          "script": "Mia.",
+          "romanization": "Mia."
+        }
+      ],
+      "wordIDs": [
+        "w-en-name"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u02-03",
+      "script": "I am from Germany.",
+      "romanization": "I am from Germany.",
+      "meaning": "Ich komme aus Deutschland.",
+      "tokens": [
+        {
+          "script": "I",
+          "romanization": "I"
+        },
+        {
+          "script": "am",
+          "romanization": "am"
+        },
+        {
+          "script": "from",
+          "romanization": "from"
+        },
+        {
+          "script": "Germany.",
+          "romanization": "Germany."
+        }
+      ],
+      "wordIDs": [
+        "w-en-ich",
+        "w-en-deutschland"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u02-04",
+      "script": "I don't understand.",
+      "romanization": "I don't understand.",
+      "meaning": "Ich verstehe nicht.",
+      "tokens": [
+        {
+          "script": "I",
+          "romanization": "I"
+        },
+        {
+          "script": "don't",
+          "romanization": "don't"
+        },
+        {
+          "script": "understand.",
+          "romanization": "understand."
+        }
+      ],
+      "wordIDs": [
+        "w-en-ich"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u02-05",
+      "script": "Please speak slowly.",
+      "romanization": "Please speak slowly.",
+      "meaning": "Sprich bitte langsam.",
+      "tokens": [
+        {
+          "script": "Please",
+          "romanization": "Please"
+        },
+        {
+          "script": "speak",
+          "romanization": "speak"
+        },
+        {
+          "script": "slowly.",
+          "romanization": "slowly."
+        }
+      ],
+      "wordIDs": [
+        "w-en-langsam"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u03-01",
+      "script": "How much is this?",
+      "romanization": "How much is this?",
+      "meaning": "Was kostet das?",
+      "tokens": [
+        {
+          "script": "How",
+          "romanization": "How"
+        },
+        {
+          "script": "much",
+          "romanization": "much"
+        },
+        {
+          "script": "is",
+          "romanization": "is"
+        },
+        {
+          "script": "this?",
+          "romanization": "this?"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u03-02",
+      "script": "Two coffees, please.",
+      "romanization": "Two coffees, please.",
+      "meaning": "Zwei Kaffee, bitte.",
+      "tokens": [
+        {
+          "script": "Two",
+          "romanization": "Two"
+        },
+        {
+          "script": "coffees,",
+          "romanization": "coffees,"
+        },
+        {
+          "script": "please.",
+          "romanization": "please."
+        }
+      ],
+      "wordIDs": [
+        "w-en-bitte"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u03-03",
+      "script": "That's too expensive.",
+      "romanization": "That's too expensive.",
+      "meaning": "Das ist zu teuer.",
+      "tokens": [
+        {
+          "script": "That's",
+          "romanization": "That's"
+        },
+        {
+          "script": "too",
+          "romanization": "too"
+        },
+        {
+          "script": "expensive.",
+          "romanization": "expensive."
+        }
+      ],
+      "wordIDs": [
+        "w-en-teuer"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u03-04",
+      "script": "Ten minutes.",
+      "romanization": "Ten minutes.",
+      "meaning": "Zehn Minuten.",
+      "tokens": [
+        {
+          "script": "Ten",
+          "romanization": "Ten"
+        },
+        {
+          "script": "minutes.",
+          "romanization": "minutes."
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u04-01",
+      "script": "The menu, please.",
+      "romanization": "The menu, please.",
+      "meaning": "Die Speisekarte, bitte.",
+      "tokens": [
+        {
+          "script": "The",
+          "romanization": "The"
+        },
+        {
+          "script": "menu,",
+          "romanization": "menu,"
+        },
+        {
+          "script": "please.",
+          "romanization": "please."
+        }
+      ],
+      "wordIDs": [
+        "w-en-speisekarte",
+        "w-en-bitte"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u04-02",
+      "script": "I'm hungry.",
+      "romanization": "I'm hungry.",
+      "meaning": "Ich habe Hunger.",
+      "tokens": [
+        {
+          "script": "I'm",
+          "romanization": "I'm"
+        },
+        {
+          "script": "hungry.",
+          "romanization": "hungry."
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u04-03",
+      "script": "Very tasty!",
+      "romanization": "Very tasty!",
+      "meaning": "Sehr lecker!",
+      "tokens": [
+        {
+          "script": "Very",
+          "romanization": "Very"
+        },
+        {
+          "script": "tasty!",
+          "romanization": "tasty!"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u04-04",
+      "script": "The bill, please.",
+      "romanization": "The bill, please.",
+      "meaning": "Die Rechnung, bitte.",
+      "tokens": [
+        {
+          "script": "The",
+          "romanization": "The"
+        },
+        {
+          "script": "bill,",
+          "romanization": "bill,"
+        },
+        {
+          "script": "please.",
+          "romanization": "please."
+        }
+      ],
+      "wordIDs": [
+        "w-en-rechnung",
+        "w-en-bitte"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u04-05",
+      "script": "A water, please.",
+      "romanization": "A water, please.",
+      "meaning": "Ein Wasser, bitte.",
+      "tokens": [
+        {
+          "script": "A",
+          "romanization": "A"
+        },
+        {
+          "script": "water,",
+          "romanization": "water,"
+        },
+        {
+          "script": "please.",
+          "romanization": "please."
+        }
+      ],
+      "wordIDs": [
+        "w-en-wasser",
+        "w-en-bitte"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u05-01",
+      "script": "This is my mother.",
+      "romanization": "This is my mother.",
+      "meaning": "Das ist meine Mutter.",
+      "tokens": [
+        {
+          "script": "This",
+          "romanization": "This"
+        },
+        {
+          "script": "is",
+          "romanization": "is"
+        },
+        {
+          "script": "my",
+          "romanization": "my"
+        },
+        {
+          "script": "mother.",
+          "romanization": "mother."
+        }
+      ],
+      "wordIDs": [
+        "w-en-mutter"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u05-02",
+      "script": "Do you have siblings?",
+      "romanization": "Do you have siblings?",
+      "meaning": "Hast du Geschwister?",
+      "tokens": [
+        {
+          "script": "Do",
+          "romanization": "Do"
+        },
+        {
+          "script": "you",
+          "romanization": "you"
+        },
+        {
+          "script": "have",
+          "romanization": "have"
+        },
+        {
+          "script": "siblings?",
+          "romanization": "siblings?"
+        }
+      ],
+      "wordIDs": [
+        "w-en-du"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u05-03",
+      "script": "My family is big.",
+      "romanization": "My family is big.",
+      "meaning": "Meine Familie ist groß.",
+      "tokens": [
+        {
+          "script": "My",
+          "romanization": "My"
+        },
+        {
+          "script": "family",
+          "romanization": "family"
+        },
+        {
+          "script": "is",
+          "romanization": "is"
+        },
+        {
+          "script": "big.",
+          "romanization": "big."
+        }
+      ],
+      "wordIDs": [
+        "w-en-familie",
+        "w-en-gross"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u05-04",
+      "script": "Grandma is very kind.",
+      "romanization": "Grandma is very kind.",
+      "meaning": "Oma ist sehr lieb.",
+      "tokens": [
+        {
+          "script": "Grandma",
+          "romanization": "Grandma"
+        },
+        {
+          "script": "is",
+          "romanization": "is"
+        },
+        {
+          "script": "very",
+          "romanization": "very"
+        },
+        {
+          "script": "kind.",
+          "romanization": "kind."
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u06-01",
+      "script": "I'm tired.",
+      "romanization": "I'm tired.",
+      "meaning": "Ich bin müde.",
+      "tokens": [
+        {
+          "script": "I'm",
+          "romanization": "I'm"
+        },
+        {
+          "script": "tired.",
+          "romanization": "tired."
+        }
+      ],
+      "wordIDs": [
+        "w-en-muede"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u06-02",
+      "script": "Today I'm very happy.",
+      "romanization": "Today I'm very happy.",
+      "meaning": "Heute bin ich sehr froh.",
+      "tokens": [
+        {
+          "script": "Today",
+          "romanization": "Today"
+        },
+        {
+          "script": "I'm",
+          "romanization": "I'm"
+        },
+        {
+          "script": "very",
+          "romanization": "very"
+        },
+        {
+          "script": "happy.",
+          "romanization": "happy."
+        }
+      ],
+      "wordIDs": [
+        "w-en-gluecklich"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u06-03",
+      "script": "Don't be afraid.",
+      "romanization": "Don't be afraid.",
+      "meaning": "Hab keine Angst.",
+      "tokens": [
+        {
+          "script": "Don't",
+          "romanization": "Don't"
+        },
+        {
+          "script": "be",
+          "romanization": "be"
+        },
+        {
+          "script": "afraid.",
+          "romanization": "afraid."
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u06-04",
+      "script": "How do you feel?",
+      "romanization": "How do you feel?",
+      "meaning": "Wie fühlst du dich?",
+      "tokens": [
+        {
+          "script": "How",
+          "romanization": "How"
+        },
+        {
+          "script": "do",
+          "romanization": "do"
+        },
+        {
+          "script": "you",
+          "romanization": "you"
+        },
+        {
+          "script": "feel?",
+          "romanization": "feel?"
+        }
+      ],
+      "wordIDs": [
+        "w-en-du"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u07-01",
+      "script": "Where is the station?",
+      "romanization": "Where is the station?",
+      "meaning": "Wo ist der Bahnhof?",
+      "tokens": [
+        {
+          "script": "Where",
+          "romanization": "Where"
+        },
+        {
+          "script": "is",
+          "romanization": "is"
+        },
+        {
+          "script": "the",
+          "romanization": "the"
+        },
+        {
+          "script": "station?",
+          "romanization": "station?"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u07-02",
+      "script": "Straight on, then left.",
+      "romanization": "Straight on, then left.",
+      "meaning": "Geradeaus, dann links.",
+      "tokens": [
+        {
+          "script": "Straight",
+          "romanization": "Straight"
+        },
+        {
+          "script": "on,",
+          "romanization": "on,"
+        },
+        {
+          "script": "then",
+          "romanization": "then"
+        },
+        {
+          "script": "left.",
+          "romanization": "left."
+        }
+      ],
+      "wordIDs": [
+        "w-en-links"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u07-03",
+      "script": "Is it far?",
+      "romanization": "Is it far?",
+      "meaning": "Ist es weit?",
+      "tokens": [
+        {
+          "script": "Is",
+          "romanization": "Is"
+        },
+        {
+          "script": "it",
+          "romanization": "it"
+        },
+        {
+          "script": "far?",
+          "romanization": "far?"
+        }
+      ],
+      "wordIDs": [
+        "w-en-weit"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u07-04",
+      "script": "To the airport, please.",
+      "romanization": "To the airport, please.",
+      "meaning": "Zum Flughafen, bitte.",
+      "tokens": [
+        {
+          "script": "To",
+          "romanization": "To"
+        },
+        {
+          "script": "the",
+          "romanization": "the"
+        },
+        {
+          "script": "airport,",
+          "romanization": "airport,"
+        },
+        {
+          "script": "please.",
+          "romanization": "please."
+        }
+      ],
+      "wordIDs": [
+        "w-en-flughafen",
+        "w-en-bitte"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u07-05",
+      "script": "Where is the toilet?",
+      "romanization": "Where is the toilet?",
+      "meaning": "Wo ist die Toilette?",
+      "tokens": [
+        {
+          "script": "Where",
+          "romanization": "Where"
+        },
+        {
+          "script": "is",
+          "romanization": "is"
+        },
+        {
+          "script": "the",
+          "romanization": "the"
+        },
+        {
+          "script": "toilet?",
+          "romanization": "toilet?"
+        }
+      ],
+      "wordIDs": [
+        "w-en-toilette"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u08-01",
+      "script": "I love you.",
+      "romanization": "I love you.",
+      "meaning": "Ich liebe dich.",
+      "tokens": [
+        {
+          "script": "I",
+          "romanization": "I"
+        },
+        {
+          "script": "love",
+          "romanization": "love"
+        },
+        {
+          "script": "you.",
+          "romanization": "you."
+        }
+      ],
+      "wordIDs": [
+        "w-en-ich",
+        "w-en-liebe",
+        "w-en-du"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u08-02",
+      "script": "I miss you, darling.",
+      "romanization": "I miss you, darling.",
+      "meaning": "Ich vermisse dich, Schatz.",
+      "tokens": [
+        {
+          "script": "I",
+          "romanization": "I"
+        },
+        {
+          "script": "miss",
+          "romanization": "miss"
+        },
+        {
+          "script": "you,",
+          "romanization": "you,"
+        },
+        {
+          "script": "darling.",
+          "romanization": "darling."
+        }
+      ],
+      "wordIDs": [
+        "w-en-ich",
+        "w-en-du",
+        "w-en-schatz"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u08-03",
+      "script": "Let's cook together.",
+      "romanization": "Let's cook together.",
+      "meaning": "Lass uns zusammen kochen.",
+      "tokens": [
+        {
+          "script": "Let's",
+          "romanization": "Let's"
+        },
+        {
+          "script": "cook",
+          "romanization": "cook"
+        },
+        {
+          "script": "together.",
+          "romanization": "together."
+        }
+      ],
+      "wordIDs": [
+        "w-en-zusammen"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u08-04",
+      "script": "You're so beautiful.",
+      "romanization": "You're so beautiful.",
+      "meaning": "Du bist so schön.",
+      "tokens": [
+        {
+          "script": "You're",
+          "romanization": "You're"
+        },
+        {
+          "script": "so",
+          "romanization": "so"
+        },
+        {
+          "script": "beautiful.",
+          "romanization": "beautiful."
+        }
+      ],
+      "wordIDs": [
+        "w-en-huebsch"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u08-05",
+      "script": "Together forever.",
+      "romanization": "Together forever.",
+      "meaning": "Für immer zusammen.",
+      "tokens": [
+        {
+          "script": "Together",
+          "romanization": "Together"
+        },
+        {
+          "script": "forever.",
+          "romanization": "forever."
+        }
+      ],
+      "wordIDs": [
+        "w-en-fuer_immer"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u09-01",
+      "script": "It's expensive.",
+      "romanization": "It's expensive.",
+      "meaning": "Das ist zu teuer.",
+      "tokens": [
+        {
+          "script": "It's",
+          "romanization": "It's"
+        },
+        {
+          "script": "expensive.",
+          "romanization": "expensive."
+        }
+      ],
+      "wordIDs": [
+        "w-en-teuer"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u09-02",
+      "script": "Do you have it in red?",
+      "romanization": "Do you have it in red?",
+      "meaning": "Gibt es das in Rot?",
+      "tokens": [
+        {
+          "script": "Do",
+          "romanization": "Do"
+        },
+        {
+          "script": "you",
+          "romanization": "you"
+        },
+        {
+          "script": "have",
+          "romanization": "have"
+        },
+        {
+          "script": "it",
+          "romanization": "it"
+        },
+        {
+          "script": "in",
+          "romanization": "in"
+        },
+        {
+          "script": "red?",
+          "romanization": "red?"
+        }
+      ],
+      "wordIDs": [
+        "w-en-du",
+        "w-en-rot"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u09-03",
+      "script": "Can I try it on?",
+      "romanization": "Can I try it on?",
+      "meaning": "Kann ich das anprobieren?",
+      "tokens": [
+        {
+          "script": "Can",
+          "romanization": "Can"
+        },
+        {
+          "script": "I",
+          "romanization": "I"
+        },
+        {
+          "script": "try",
+          "romanization": "try"
+        },
+        {
+          "script": "it",
+          "romanization": "it"
+        },
+        {
+          "script": "on?",
+          "romanization": "on?"
+        }
+      ],
+      "wordIDs": [
+        "w-en-ich"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u09-04",
+      "script": "I'll buy it.",
+      "romanization": "I'll buy it.",
+      "meaning": "Ich kaufe das.",
+      "tokens": [
+        {
+          "script": "I'll",
+          "romanization": "I'll"
+        },
+        {
+          "script": "buy",
+          "romanization": "buy"
+        },
+        {
+          "script": "it.",
+          "romanization": "it."
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u10-01",
+      "script": "What time is it?",
+      "romanization": "What time is it?",
+      "meaning": "Wie spät ist es?",
+      "tokens": [
+        {
+          "script": "What",
+          "romanization": "What"
+        },
+        {
+          "script": "time",
+          "romanization": "time"
+        },
+        {
+          "script": "is",
+          "romanization": "is"
+        },
+        {
+          "script": "it?",
+          "romanization": "it?"
+        }
+      ],
+      "wordIDs": [
+        "w-en-zeit"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u10-02",
+      "script": "Tomorrow I work.",
+      "romanization": "Tomorrow I work.",
+      "meaning": "Morgen arbeite ich.",
+      "tokens": [
+        {
+          "script": "Tomorrow",
+          "romanization": "Tomorrow"
+        },
+        {
+          "script": "I",
+          "romanization": "I"
+        },
+        {
+          "script": "work.",
+          "romanization": "work."
+        }
+      ],
+      "wordIDs": [
+        "w-en-ich"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u10-03",
+      "script": "We learn every day.",
+      "romanization": "We learn every day.",
+      "meaning": "Wir lernen jeden Tag.",
+      "tokens": [
+        {
+          "script": "We",
+          "romanization": "We"
+        },
+        {
+          "script": "learn",
+          "romanization": "learn"
+        },
+        {
+          "script": "every",
+          "romanization": "every"
+        },
+        {
+          "script": "day.",
+          "romanization": "day."
+        }
+      ],
+      "wordIDs": [
+        "w-en-tag"
+      ],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "s-en-u10-04",
+      "script": "Wait for me!",
+      "romanization": "Wait for me!",
+      "meaning": "Warte auf mich!",
+      "tokens": [
+        {
+          "script": "Wait",
+          "romanization": "Wait"
+        },
+        {
+          "script": "for",
+          "romanization": "for"
+        },
+        {
+          "script": "me!",
+          "romanization": "me!"
+        }
+      ],
+      "wordIDs": [],
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    }
+  ]
+}

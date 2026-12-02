@@ -1,0 +1,2794 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "w-zh-hallo",
+      "script": "你好",
+      "romanization": "nǐ hǎo",
+      "tones": [
+        "dipping",
+        "dipping"
+      ],
+      "meaning": "Hallo",
+      "category": "u01",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-guten_tag",
+      "script": "您好",
+      "romanization": "nín hǎo",
+      "tones": [
+        "rising",
+        "dipping"
+      ],
+      "meaning": "Guten Tag (höflich)",
+      "category": "u01",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-danke",
+      "script": "谢谢",
+      "romanization": "xiè xie",
+      "tones": [
+        "falling",
+        "neutral"
+      ],
+      "meaning": "danke",
+      "category": "u01",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-bitte",
+      "script": "请",
+      "romanization": "qǐng",
+      "tones": [
+        "dipping"
+      ],
+      "meaning": "bitte",
+      "category": "u01",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-gern",
+      "script": "不客气",
+      "romanization": "bú kè qi",
+      "tones": [
+        "rising",
+        "falling",
+        "neutral"
+      ],
+      "meaning": "gern geschehen",
+      "category": "u01",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-ja",
+      "script": "是",
+      "romanization": "shì",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "ja",
+      "category": "u01",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-nein",
+      "script": "不",
+      "romanization": "bù",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "nein",
+      "category": "u01",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-entschuldigung",
+      "script": "对不起",
+      "romanization": "duì bu qǐ",
+      "tones": [
+        "falling",
+        "neutral",
+        "dipping"
+      ],
+      "meaning": "Entschuldigung",
+      "category": "u01",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-wie_gehts",
+      "script": "你好吗",
+      "romanization": "nǐ hǎo ma",
+      "tones": [
+        "dipping",
+        "dipping",
+        "neutral"
+      ],
+      "meaning": "Wie geht's?",
+      "category": "u01",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-gut",
+      "script": "好",
+      "romanization": "hǎo",
+      "tones": [
+        "dipping"
+      ],
+      "meaning": "gut",
+      "category": "u01",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-sehr_gut",
+      "script": "很好",
+      "romanization": "hěn hǎo",
+      "tones": [
+        "dipping",
+        "dipping"
+      ],
+      "meaning": "sehr gut",
+      "category": "u01",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-nicht_schlecht",
+      "script": "还行",
+      "romanization": "hái xíng",
+      "tones": [
+        "rising",
+        "rising"
+      ],
+      "meaning": "nicht schlecht",
+      "category": "u01",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-guten_morgen",
+      "script": "早上好",
+      "romanization": "zǎo shang hǎo",
+      "tones": [
+        "dipping",
+        "neutral",
+        "dipping"
+      ],
+      "meaning": "Guten Morgen",
+      "category": "u01",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-guten_abend",
+      "script": "晚上好",
+      "romanization": "wǎn shang hǎo",
+      "tones": [
+        "dipping",
+        "neutral",
+        "dipping"
+      ],
+      "meaning": "Guten Abend",
+      "category": "u01",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-gute_nacht",
+      "script": "晚安",
+      "romanization": "wǎn ān",
+      "tones": [
+        "dipping",
+        "level"
+      ],
+      "meaning": "Gute Nacht",
+      "category": "u01",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-tschuess",
+      "script": "拜拜",
+      "romanization": "bái bái",
+      "tones": [
+        "rising",
+        "rising"
+      ],
+      "meaning": "Tschüss",
+      "category": "u01",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-auf_wiedersehen",
+      "script": "再见",
+      "romanization": "zài jiàn",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "meaning": "Auf Wiedersehen",
+      "category": "u01",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-bis_spaeter",
+      "script": "回头见",
+      "romanization": "huí tóu jiàn",
+      "tones": [
+        "rising",
+        "rising",
+        "falling"
+      ],
+      "meaning": "bis später",
+      "category": "u01",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-willkommen",
+      "script": "欢迎",
+      "romanization": "huān yíng",
+      "tones": [
+        "level",
+        "rising"
+      ],
+      "meaning": "willkommen",
+      "category": "u01",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-okay",
+      "script": "好的",
+      "romanization": "hǎo de",
+      "tones": [
+        "dipping",
+        "neutral"
+      ],
+      "meaning": "okay, in Ordnung",
+      "category": "u01",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-ich",
+      "script": "我",
+      "romanization": "wǒ",
+      "tones": [
+        "dipping"
+      ],
+      "meaning": "ich",
+      "category": "u02",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-du",
+      "script": "你",
+      "romanization": "nǐ",
+      "tones": [
+        "dipping"
+      ],
+      "meaning": "du",
+      "category": "u02",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-sie_hoeflich",
+      "script": "您",
+      "romanization": "nín",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "Sie (höflich)",
+      "category": "u02",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-er",
+      "script": "他",
+      "romanization": "tā",
+      "tones": [
+        "level"
+      ],
+      "meaning": "er",
+      "category": "u02",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-sie",
+      "script": "她",
+      "romanization": "tā",
+      "tones": [
+        "level"
+      ],
+      "meaning": "sie (Einzahl)",
+      "category": "u02",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-wir",
+      "script": "我们",
+      "romanization": "wǒ men",
+      "tones": [
+        "dipping",
+        "neutral"
+      ],
+      "meaning": "wir",
+      "category": "u02",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-sie_plural",
+      "script": "他们",
+      "romanization": "tā men",
+      "tones": [
+        "level",
+        "neutral"
+      ],
+      "meaning": "sie (Mehrzahl)",
+      "category": "u02",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-name",
+      "script": "名字",
+      "romanization": "míng zi",
+      "tones": [
+        "rising",
+        "neutral"
+      ],
+      "meaning": "Name",
+      "category": "u02",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-heissen",
+      "script": "我叫",
+      "romanization": "wǒ jiào",
+      "tones": [
+        "dipping",
+        "falling"
+      ],
+      "meaning": "Ich heiße …",
+      "category": "u02",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-woher",
+      "script": "哪里",
+      "romanization": "nǎ lǐ",
+      "tones": [
+        "dipping",
+        "dipping"
+      ],
+      "meaning": "woher",
+      "category": "u02",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-deutschland",
+      "script": "德国",
+      "romanization": "dé guó",
+      "tones": [
+        "rising",
+        "rising"
+      ],
+      "meaning": "Deutschland",
+      "category": "u02",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-deutsch",
+      "script": "德语",
+      "romanization": "dé yǔ",
+      "tones": [
+        "rising",
+        "dipping"
+      ],
+      "meaning": "Deutsch (Sprache)",
+      "category": "u02",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-land",
+      "script": "国家",
+      "romanization": "guó jiā",
+      "tones": [
+        "rising",
+        "level"
+      ],
+      "meaning": "Land",
+      "category": "u02",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-stadt",
+      "script": "城市",
+      "romanization": "chéng shì",
+      "tones": [
+        "rising",
+        "falling"
+      ],
+      "meaning": "Stadt",
+      "category": "u02",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-sprache",
+      "script": "语言",
+      "romanization": "yǔ yán",
+      "tones": [
+        "dipping",
+        "rising"
+      ],
+      "meaning": "Sprache",
+      "category": "u02",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-sprechen",
+      "script": "说",
+      "romanization": "shuō",
+      "tones": [
+        "level"
+      ],
+      "meaning": "sprechen",
+      "category": "u02",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-verstehen",
+      "script": "懂",
+      "romanization": "dǒng",
+      "tones": [
+        "dipping"
+      ],
+      "meaning": "verstehen",
+      "category": "u02",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-nicht_verstehen",
+      "script": "我不懂",
+      "romanization": "wǒ bù dǒng",
+      "tones": [
+        "dipping",
+        "falling",
+        "dipping"
+      ],
+      "meaning": "Ich verstehe nicht",
+      "category": "u02",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-langsam",
+      "script": "慢",
+      "romanization": "màn",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "langsam",
+      "category": "u02",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-noch_einmal",
+      "script": "再一次",
+      "romanization": "zài yí cì",
+      "tones": [
+        "falling",
+        "rising",
+        "falling"
+      ],
+      "meaning": "noch einmal",
+      "category": "u02",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-freund",
+      "script": "朋友",
+      "romanization": "péng you",
+      "tones": [
+        "rising",
+        "neutral"
+      ],
+      "meaning": "Freund (Kumpel)",
+      "category": "u02",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-null",
+      "script": "零",
+      "romanization": "líng",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "null",
+      "category": "u03",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-eins",
+      "script": "一",
+      "romanization": "yī",
+      "tones": [
+        "level"
+      ],
+      "meaning": "eins",
+      "category": "u03",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-zwei",
+      "script": "二",
+      "romanization": "èr",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "zwei",
+      "category": "u03",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-drei",
+      "script": "三",
+      "romanization": "sān",
+      "tones": [
+        "level"
+      ],
+      "meaning": "drei",
+      "category": "u03",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-vier",
+      "script": "四",
+      "romanization": "sì",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "vier",
+      "category": "u03",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-fuenf",
+      "script": "五",
+      "romanization": "wǔ",
+      "tones": [
+        "dipping"
+      ],
+      "meaning": "fünf",
+      "category": "u03",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-sechs",
+      "script": "六",
+      "romanization": "liù",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "sechs",
+      "category": "u03",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-sieben",
+      "script": "七",
+      "romanization": "qī",
+      "tones": [
+        "level"
+      ],
+      "meaning": "sieben",
+      "category": "u03",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-acht",
+      "script": "八",
+      "romanization": "bā",
+      "tones": [
+        "level"
+      ],
+      "meaning": "acht",
+      "category": "u03",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-neun",
+      "script": "九",
+      "romanization": "jiǔ",
+      "tones": [
+        "dipping"
+      ],
+      "meaning": "neun",
+      "category": "u03",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-zehn",
+      "script": "十",
+      "romanization": "shí",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "zehn",
+      "category": "u03",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-zwanzig",
+      "script": "二十",
+      "romanization": "èr shí",
+      "tones": [
+        "falling",
+        "rising"
+      ],
+      "meaning": "zwanzig",
+      "category": "u03",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-hundert",
+      "script": "一百",
+      "romanization": "yì bǎi",
+      "tones": [
+        "falling",
+        "dipping"
+      ],
+      "meaning": "hundert",
+      "category": "u03",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-tausend",
+      "script": "一千",
+      "romanization": "yì qiān",
+      "tones": [
+        "falling",
+        "level"
+      ],
+      "meaning": "tausend",
+      "category": "u03",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-wie_viel",
+      "script": "多少",
+      "romanization": "duō shao",
+      "tones": [
+        "level",
+        "neutral"
+      ],
+      "meaning": "wie viel?",
+      "category": "u03",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-geld",
+      "script": "钱",
+      "romanization": "qián",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "Geld",
+      "category": "u03",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-kosten",
+      "script": "多少钱",
+      "romanization": "duō shao qián",
+      "tones": [
+        "level",
+        "neutral",
+        "rising"
+      ],
+      "meaning": "Was kostet das?",
+      "category": "u03",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-zahl",
+      "script": "数字",
+      "romanization": "shù zì",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "meaning": "Zahl",
+      "category": "u03",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-erste",
+      "script": "第一",
+      "romanization": "dì yī",
+      "tones": [
+        "falling",
+        "level"
+      ],
+      "meaning": "erster",
+      "category": "u03",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-halb",
+      "script": "一半",
+      "romanization": "yí bàn",
+      "tones": [
+        "rising",
+        "falling"
+      ],
+      "meaning": "halb",
+      "category": "u03",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-wasser",
+      "script": "水",
+      "romanization": "shuǐ",
+      "tones": [
+        "dipping"
+      ],
+      "meaning": "Wasser",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-kaffee",
+      "script": "咖啡",
+      "romanization": "kā fēi",
+      "tones": [
+        "level",
+        "level"
+      ],
+      "meaning": "Kaffee",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-tee",
+      "script": "茶",
+      "romanization": "chá",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "Tee",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-bier",
+      "script": "啤酒",
+      "romanization": "pí jiǔ",
+      "tones": [
+        "rising",
+        "dipping"
+      ],
+      "meaning": "Bier",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-wein",
+      "script": "葡萄酒",
+      "romanization": "pú tao jiǔ",
+      "tones": [
+        "rising",
+        "neutral",
+        "dipping"
+      ],
+      "meaning": "Wein",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-milch",
+      "script": "牛奶",
+      "romanization": "niú nǎi",
+      "tones": [
+        "rising",
+        "dipping"
+      ],
+      "meaning": "Milch",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-saft",
+      "script": "果汁",
+      "romanization": "guǒ zhī",
+      "tones": [
+        "dipping",
+        "level"
+      ],
+      "meaning": "Saft",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-brot",
+      "script": "面包",
+      "romanization": "miàn bāo",
+      "tones": [
+        "falling",
+        "level"
+      ],
+      "meaning": "Brot",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-reis",
+      "script": "米饭",
+      "romanization": "mǐ fàn",
+      "tones": [
+        "dipping",
+        "falling"
+      ],
+      "meaning": "Reis",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-fleisch",
+      "script": "肉",
+      "romanization": "ròu",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Fleisch",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-fisch",
+      "script": "鱼",
+      "romanization": "yú",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "Fisch",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-gemuese",
+      "script": "蔬菜",
+      "romanization": "shū cài",
+      "tones": [
+        "level",
+        "falling"
+      ],
+      "meaning": "Gemüse",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-obst",
+      "script": "水果",
+      "romanization": "shuǐ guǒ",
+      "tones": [
+        "dipping",
+        "dipping"
+      ],
+      "meaning": "Obst",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-suppe",
+      "script": "汤",
+      "romanization": "tāng",
+      "tones": [
+        "level"
+      ],
+      "meaning": "Suppe",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-speisekarte",
+      "script": "菜单",
+      "romanization": "cài dān",
+      "tones": [
+        "falling",
+        "level"
+      ],
+      "meaning": "Speisekarte",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-rechnung",
+      "script": "账单",
+      "romanization": "zhàng dān",
+      "tones": [
+        "falling",
+        "level"
+      ],
+      "meaning": "Rechnung",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-lecker",
+      "script": "好吃",
+      "romanization": "hǎo chī",
+      "tones": [
+        "dipping",
+        "level"
+      ],
+      "meaning": "lecker",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-scharf",
+      "script": "辣",
+      "romanization": "là",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "scharf",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-suess",
+      "script": "甜",
+      "romanization": "tián",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "süß",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-hunger",
+      "script": "我饿了",
+      "romanization": "wǒ è le",
+      "tones": [
+        "dipping",
+        "falling",
+        "neutral"
+      ],
+      "meaning": "Ich habe Hunger",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-durst",
+      "script": "我渴了",
+      "romanization": "wǒ kě le",
+      "tones": [
+        "dipping",
+        "dipping",
+        "neutral"
+      ],
+      "meaning": "Ich habe Durst",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-restaurant",
+      "script": "饭馆",
+      "romanization": "fàn guǎn",
+      "tones": [
+        "falling",
+        "dipping"
+      ],
+      "meaning": "Restaurant",
+      "category": "u04",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-familie",
+      "script": "家人",
+      "romanization": "jiā rén",
+      "tones": [
+        "level",
+        "rising"
+      ],
+      "meaning": "Familie",
+      "category": "u05",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-mutter",
+      "script": "妈妈",
+      "romanization": "mā ma",
+      "tones": [
+        "level",
+        "neutral"
+      ],
+      "meaning": "Mutter",
+      "category": "u05",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-vater",
+      "script": "爸爸",
+      "romanization": "bà ba",
+      "tones": [
+        "falling",
+        "neutral"
+      ],
+      "meaning": "Vater",
+      "category": "u05",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-eltern",
+      "script": "父母",
+      "romanization": "fù mǔ",
+      "tones": [
+        "falling",
+        "dipping"
+      ],
+      "meaning": "Eltern",
+      "category": "u05",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-bruder",
+      "script": "兄弟",
+      "romanization": "xiōng dì",
+      "tones": [
+        "level",
+        "falling"
+      ],
+      "meaning": "Bruder",
+      "category": "u05",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-schwester",
+      "script": "姐妹",
+      "romanization": "jiě mèi",
+      "tones": [
+        "dipping",
+        "falling"
+      ],
+      "meaning": "Schwester",
+      "category": "u05",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-kind",
+      "script": "孩子",
+      "romanization": "hái zi",
+      "tones": [
+        "rising",
+        "neutral"
+      ],
+      "meaning": "Kind",
+      "category": "u05",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-sohn",
+      "script": "儿子",
+      "romanization": "ér zi",
+      "tones": [
+        "rising",
+        "neutral"
+      ],
+      "meaning": "Sohn",
+      "category": "u05",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-tochter",
+      "script": "女儿",
+      "romanization": "nǚ ér",
+      "tones": [
+        "dipping",
+        "rising"
+      ],
+      "meaning": "Tochter",
+      "category": "u05",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-oma",
+      "script": "奶奶",
+      "romanization": "nǎi nai",
+      "tones": [
+        "dipping",
+        "neutral"
+      ],
+      "meaning": "Oma",
+      "category": "u05",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-opa",
+      "script": "爷爷",
+      "romanization": "yé ye",
+      "tones": [
+        "rising",
+        "neutral"
+      ],
+      "meaning": "Opa",
+      "category": "u05",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-ehemann",
+      "script": "丈夫",
+      "romanization": "zhàng fu",
+      "tones": [
+        "falling",
+        "neutral"
+      ],
+      "meaning": "Ehemann",
+      "category": "u05",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-ehefrau",
+      "script": "妻子",
+      "romanization": "qī zi",
+      "tones": [
+        "level",
+        "neutral"
+      ],
+      "meaning": "Ehefrau",
+      "category": "u05",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-onkel",
+      "script": "叔叔",
+      "romanization": "shū shu",
+      "tones": [
+        "level",
+        "neutral"
+      ],
+      "meaning": "Onkel",
+      "category": "u05",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-tante",
+      "script": "阿姨",
+      "romanization": "ā yí",
+      "tones": [
+        "level",
+        "rising"
+      ],
+      "meaning": "Tante",
+      "category": "u05",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-baby",
+      "script": "宝宝",
+      "romanization": "bǎo bao",
+      "tones": [
+        "dipping",
+        "neutral"
+      ],
+      "meaning": "Baby",
+      "category": "u05",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-verwandte",
+      "script": "亲戚",
+      "romanization": "qīn qi",
+      "tones": [
+        "level",
+        "neutral"
+      ],
+      "meaning": "Verwandte",
+      "category": "u05",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-alter",
+      "script": "你几岁",
+      "romanization": "nǐ jǐ suì",
+      "tones": [
+        "dipping",
+        "dipping",
+        "falling"
+      ],
+      "meaning": "Wie alt bist du?",
+      "category": "u05",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-froh",
+      "script": "高兴",
+      "romanization": "gāo xìng",
+      "tones": [
+        "level",
+        "falling"
+      ],
+      "meaning": "froh",
+      "category": "u06",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-gluecklich",
+      "script": "幸福",
+      "romanization": "xìng fú",
+      "tones": [
+        "falling",
+        "rising"
+      ],
+      "meaning": "glücklich",
+      "category": "u06",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-traurig",
+      "script": "难过",
+      "romanization": "nán guò",
+      "tones": [
+        "rising",
+        "falling"
+      ],
+      "meaning": "traurig",
+      "category": "u06",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-muede",
+      "script": "累",
+      "romanization": "lèi",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "müde",
+      "category": "u06",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-schlaefrig",
+      "script": "困",
+      "romanization": "kùn",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "schläfrig",
+      "category": "u06",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-wuetend",
+      "script": "生气",
+      "romanization": "shēng qì",
+      "tones": [
+        "level",
+        "falling"
+      ],
+      "meaning": "wütend",
+      "category": "u06",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-angst",
+      "script": "害怕",
+      "romanization": "hài pà",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "meaning": "Angst haben",
+      "category": "u06",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-aufgeregt",
+      "script": "激动",
+      "romanization": "jī dòng",
+      "tones": [
+        "level",
+        "falling"
+      ],
+      "meaning": "aufgeregt",
+      "category": "u06",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-nervoes",
+      "script": "紧张",
+      "romanization": "jǐn zhāng",
+      "tones": [
+        "dipping",
+        "level"
+      ],
+      "meaning": "nervös",
+      "category": "u06",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-gelangweilt",
+      "script": "无聊",
+      "romanization": "wú liáo",
+      "tones": [
+        "rising",
+        "rising"
+      ],
+      "meaning": "gelangweilt",
+      "category": "u06",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-ueberrascht",
+      "script": "惊讶",
+      "romanization": "jīng yà",
+      "tones": [
+        "level",
+        "falling"
+      ],
+      "meaning": "überrascht",
+      "category": "u06",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-ruhig",
+      "script": "平静",
+      "romanization": "píng jìng",
+      "tones": [
+        "rising",
+        "falling"
+      ],
+      "meaning": "ruhig, entspannt",
+      "category": "u06",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-gestresst",
+      "script": "压力大",
+      "romanization": "yā lì dà",
+      "tones": [
+        "level",
+        "falling",
+        "falling"
+      ],
+      "meaning": "gestresst",
+      "category": "u06",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-stolz",
+      "script": "骄傲",
+      "romanization": "jiāo ào",
+      "tones": [
+        "level",
+        "falling"
+      ],
+      "meaning": "stolz",
+      "category": "u06",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-einsam",
+      "script": "孤单",
+      "romanization": "gū dān",
+      "tones": [
+        "level",
+        "level"
+      ],
+      "meaning": "einsam",
+      "category": "u06",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-lachen",
+      "script": "笑",
+      "romanization": "xiào",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "lachen",
+      "category": "u06",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-weinen",
+      "script": "哭",
+      "romanization": "kū",
+      "tones": [
+        "level"
+      ],
+      "meaning": "weinen",
+      "category": "u06",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-gefuehl",
+      "script": "感觉",
+      "romanization": "gǎn jué",
+      "tones": [
+        "dipping",
+        "rising"
+      ],
+      "meaning": "Gefühl",
+      "category": "u06",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-bahnhof",
+      "script": "火车站",
+      "romanization": "huǒ chē zhàn",
+      "tones": [
+        "dipping",
+        "level",
+        "falling"
+      ],
+      "meaning": "Bahnhof",
+      "category": "u07",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-flughafen",
+      "script": "机场",
+      "romanization": "jī chǎng",
+      "tones": [
+        "level",
+        "dipping"
+      ],
+      "meaning": "Flughafen",
+      "category": "u07",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-taxi",
+      "script": "出租车",
+      "romanization": "chū zū chē",
+      "tones": [
+        "level",
+        "level",
+        "level"
+      ],
+      "meaning": "Taxi",
+      "category": "u07",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-bus",
+      "script": "公交车",
+      "romanization": "gōng jiāo chē",
+      "tones": [
+        "level",
+        "level",
+        "level"
+      ],
+      "meaning": "Bus",
+      "category": "u07",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-zug",
+      "script": "火车",
+      "romanization": "huǒ chē",
+      "tones": [
+        "dipping",
+        "level"
+      ],
+      "meaning": "Zug",
+      "category": "u07",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-ubahn",
+      "script": "地铁",
+      "romanization": "dì tiě",
+      "tones": [
+        "falling",
+        "dipping"
+      ],
+      "meaning": "U-Bahn",
+      "category": "u07",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-flugzeug",
+      "script": "飞机",
+      "romanization": "fēi jī",
+      "tones": [
+        "level",
+        "level"
+      ],
+      "meaning": "Flugzeug",
+      "category": "u07",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-ticket",
+      "script": "票",
+      "romanization": "piào",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Fahrkarte",
+      "category": "u07",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-hotel",
+      "script": "酒店",
+      "romanization": "jiǔ diàn",
+      "tones": [
+        "dipping",
+        "falling"
+      ],
+      "meaning": "Hotel",
+      "category": "u07",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-links",
+      "script": "左",
+      "romanization": "zuǒ",
+      "tones": [
+        "dipping"
+      ],
+      "meaning": "links",
+      "category": "u07",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-rechts",
+      "script": "右",
+      "romanization": "yòu",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "rechts",
+      "category": "u07",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-geradeaus",
+      "script": "直走",
+      "romanization": "zhí zǒu",
+      "tones": [
+        "rising",
+        "dipping"
+      ],
+      "meaning": "geradeaus",
+      "category": "u07",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-nah",
+      "script": "近",
+      "romanization": "jìn",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "nah",
+      "category": "u07",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-weit",
+      "script": "远",
+      "romanization": "yuǎn",
+      "tones": [
+        "dipping"
+      ],
+      "meaning": "weit",
+      "category": "u07",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-wo",
+      "script": "哪儿",
+      "romanization": "nǎr",
+      "tones": [
+        "dipping"
+      ],
+      "meaning": "wo",
+      "category": "u07",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-hier",
+      "script": "这里",
+      "romanization": "zhè lǐ",
+      "tones": [
+        "falling",
+        "dipping"
+      ],
+      "meaning": "hier",
+      "category": "u07",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-dort",
+      "script": "那里",
+      "romanization": "nà lǐ",
+      "tones": [
+        "falling",
+        "dipping"
+      ],
+      "meaning": "dort",
+      "category": "u07",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-strasse",
+      "script": "街",
+      "romanization": "jiē",
+      "tones": [
+        "level"
+      ],
+      "meaning": "Straße",
+      "category": "u07",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-karte",
+      "script": "地图",
+      "romanization": "dì tú",
+      "tones": [
+        "falling",
+        "rising"
+      ],
+      "meaning": "Stadtplan",
+      "category": "u07",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-toilette",
+      "script": "厕所",
+      "romanization": "cè suǒ",
+      "tones": [
+        "falling",
+        "dipping"
+      ],
+      "meaning": "Toilette",
+      "category": "u07",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-ich_liebe_dich",
+      "script": "我爱你",
+      "romanization": "wǒ ài nǐ",
+      "tones": [
+        "dipping",
+        "falling",
+        "dipping"
+      ],
+      "meaning": "Ich liebe dich",
+      "category": "u08",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-schatz",
+      "script": "亲爱的",
+      "romanization": "qīn ài de",
+      "tones": [
+        "level",
+        "falling",
+        "neutral"
+      ],
+      "meaning": "Schatz, Liebling",
+      "category": "u08",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-lieben",
+      "script": "爱",
+      "romanization": "ài",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "lieben",
+      "category": "u08",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-liebe",
+      "script": "爱情",
+      "romanization": "ài qíng",
+      "tones": [
+        "falling",
+        "rising"
+      ],
+      "meaning": "Liebe",
+      "category": "u08",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-vermissen",
+      "script": "我想你",
+      "romanization": "wǒ xiǎng nǐ",
+      "tones": [
+        "dipping",
+        "dipping",
+        "dipping"
+      ],
+      "meaning": "Ich vermisse dich",
+      "category": "u08",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-kuss",
+      "script": "吻",
+      "romanization": "wěn",
+      "tones": [
+        "dipping"
+      ],
+      "meaning": "Kuss",
+      "category": "u08",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-umarmen",
+      "script": "拥抱",
+      "romanization": "yōng bào",
+      "tones": [
+        "level",
+        "falling"
+      ],
+      "meaning": "umarmen",
+      "category": "u08",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-herz",
+      "script": "心",
+      "romanization": "xīn",
+      "tones": [
+        "level"
+      ],
+      "meaning": "Herz",
+      "category": "u08",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-zusammen",
+      "script": "一起",
+      "romanization": "yì qǐ",
+      "tones": [
+        "falling",
+        "dipping"
+      ],
+      "meaning": "zusammen",
+      "category": "u08",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-huebsch",
+      "script": "漂亮",
+      "romanization": "piào liang",
+      "tones": [
+        "falling",
+        "neutral"
+      ],
+      "meaning": "hübsch, schön",
+      "category": "u08",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-suess_niedlich",
+      "script": "可爱",
+      "romanization": "kě ài",
+      "tones": [
+        "dipping",
+        "falling"
+      ],
+      "meaning": "süß, niedlich",
+      "category": "u08",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-verabredung",
+      "script": "约会",
+      "romanization": "yuē huì",
+      "tones": [
+        "level",
+        "falling"
+      ],
+      "meaning": "Verabredung, Date",
+      "category": "u08",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-geschenk",
+      "script": "礼物",
+      "romanization": "lǐ wù",
+      "tones": [
+        "dipping",
+        "falling"
+      ],
+      "meaning": "Geschenk",
+      "category": "u08",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-heiraten",
+      "script": "结婚",
+      "romanization": "jié hūn",
+      "tones": [
+        "rising",
+        "level"
+      ],
+      "meaning": "heiraten",
+      "category": "u08",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-fuer_immer",
+      "script": "永远",
+      "romanization": "yǒng yuǎn",
+      "tones": [
+        "dipping",
+        "dipping"
+      ],
+      "meaning": "für immer",
+      "category": "u08",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-versprechen",
+      "script": "承诺",
+      "romanization": "chéng nuò",
+      "tones": [
+        "rising",
+        "falling"
+      ],
+      "meaning": "Versprechen",
+      "category": "u08",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-geburtstag",
+      "script": "生日",
+      "romanization": "shēng rì",
+      "tones": [
+        "level",
+        "falling"
+      ],
+      "meaning": "Geburtstag",
+      "category": "u08",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-zuhause",
+      "script": "家",
+      "romanization": "jiā",
+      "tones": [
+        "level"
+      ],
+      "meaning": "Zuhause",
+      "category": "u08",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-kochen",
+      "script": "做饭",
+      "romanization": "zuò fàn",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "meaning": "kochen",
+      "category": "u08",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-film",
+      "script": "电影",
+      "romanization": "diàn yǐng",
+      "tones": [
+        "falling",
+        "dipping"
+      ],
+      "meaning": "Film",
+      "category": "u08",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-du_fehlst",
+      "script": "你真棒",
+      "romanization": "nǐ zhēn bàng",
+      "tones": [
+        "dipping",
+        "level",
+        "falling"
+      ],
+      "meaning": "Du bist toll",
+      "category": "u08",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-kaufen",
+      "script": "买",
+      "romanization": "mǎi",
+      "tones": [
+        "dipping"
+      ],
+      "meaning": "kaufen",
+      "category": "u09",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-verkaufen",
+      "script": "卖",
+      "romanization": "mài",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "verkaufen",
+      "category": "u09",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-laden",
+      "script": "商店",
+      "romanization": "shāng diàn",
+      "tones": [
+        "level",
+        "falling"
+      ],
+      "meaning": "Laden",
+      "category": "u09",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-markt",
+      "script": "市场",
+      "romanization": "shì chǎng",
+      "tones": [
+        "falling",
+        "dipping"
+      ],
+      "meaning": "Markt",
+      "category": "u09",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-teuer",
+      "script": "贵",
+      "romanization": "guì",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "teuer",
+      "category": "u09",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-billig",
+      "script": "便宜",
+      "romanization": "pián yi",
+      "tones": [
+        "rising",
+        "neutral"
+      ],
+      "meaning": "billig",
+      "category": "u09",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-kleidung",
+      "script": "衣服",
+      "romanization": "yī fu",
+      "tones": [
+        "level",
+        "neutral"
+      ],
+      "meaning": "Kleidung",
+      "category": "u09",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-schuhe",
+      "script": "鞋",
+      "romanization": "xié",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "Schuhe",
+      "category": "u09",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-tasche",
+      "script": "包",
+      "romanization": "bāo",
+      "tones": [
+        "level"
+      ],
+      "meaning": "Tasche",
+      "category": "u09",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-groesse",
+      "script": "尺码",
+      "romanization": "chǐ mǎ",
+      "tones": [
+        "dipping",
+        "dipping"
+      ],
+      "meaning": "Größe",
+      "category": "u09",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-gross",
+      "script": "大",
+      "romanization": "dà",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "groß",
+      "category": "u09",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-klein",
+      "script": "小",
+      "romanization": "xiǎo",
+      "tones": [
+        "dipping"
+      ],
+      "meaning": "klein",
+      "category": "u09",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-farbe",
+      "script": "颜色",
+      "romanization": "yán sè",
+      "tones": [
+        "rising",
+        "falling"
+      ],
+      "meaning": "Farbe",
+      "category": "u09",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-rot",
+      "script": "红色",
+      "romanization": "hóng sè",
+      "tones": [
+        "rising",
+        "falling"
+      ],
+      "meaning": "rot",
+      "category": "u09",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-blau",
+      "script": "蓝色",
+      "romanization": "lán sè",
+      "tones": [
+        "rising",
+        "falling"
+      ],
+      "meaning": "blau",
+      "category": "u09",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-gruen",
+      "script": "绿色",
+      "romanization": "lǜ sè",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "meaning": "grün",
+      "category": "u09",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-gelb",
+      "script": "黄色",
+      "romanization": "huáng sè",
+      "tones": [
+        "rising",
+        "falling"
+      ],
+      "meaning": "gelb",
+      "category": "u09",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-weiss",
+      "script": "白色",
+      "romanization": "bái sè",
+      "tones": [
+        "rising",
+        "falling"
+      ],
+      "meaning": "weiß",
+      "category": "u09",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-schwarz",
+      "script": "黑色",
+      "romanization": "hēi sè",
+      "tones": [
+        "level",
+        "falling"
+      ],
+      "meaning": "schwarz",
+      "category": "u09",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-anprobieren",
+      "script": "试穿",
+      "romanization": "shì chuān",
+      "tones": [
+        "falling",
+        "level"
+      ],
+      "meaning": "anprobieren",
+      "category": "u09",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-heute",
+      "script": "今天",
+      "romanization": "jīn tiān",
+      "tones": [
+        "level",
+        "level"
+      ],
+      "meaning": "heute",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-morgen",
+      "script": "明天",
+      "romanization": "míng tiān",
+      "tones": [
+        "rising",
+        "level"
+      ],
+      "meaning": "morgen",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-gestern",
+      "script": "昨天",
+      "romanization": "zuó tiān",
+      "tones": [
+        "rising",
+        "level"
+      ],
+      "meaning": "gestern",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-jetzt",
+      "script": "现在",
+      "romanization": "xiàn zài",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "meaning": "jetzt",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-spaeter",
+      "script": "以后",
+      "romanization": "yǐ hòu",
+      "tones": [
+        "dipping",
+        "falling"
+      ],
+      "meaning": "später",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-tag",
+      "script": "天",
+      "romanization": "tiān",
+      "tones": [
+        "level"
+      ],
+      "meaning": "Tag",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-woche",
+      "script": "星期",
+      "romanization": "xīng qī",
+      "tones": [
+        "level",
+        "level"
+      ],
+      "meaning": "Woche",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-monat",
+      "script": "月",
+      "romanization": "yuè",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Monat",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-jahr",
+      "script": "年",
+      "romanization": "nián",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "Jahr",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-zeit",
+      "script": "时间",
+      "romanization": "shí jiān",
+      "tones": [
+        "rising",
+        "level"
+      ],
+      "meaning": "Zeit",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-uhr",
+      "script": "几点了",
+      "romanization": "jǐ diǎn le",
+      "tones": [
+        "dipping",
+        "dipping",
+        "neutral"
+      ],
+      "meaning": "Wie spät ist es?",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-morgens",
+      "script": "早上",
+      "romanization": "zǎo shang",
+      "tones": [
+        "dipping",
+        "neutral"
+      ],
+      "meaning": "morgens",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-abends",
+      "script": "晚上",
+      "romanization": "wǎn shang",
+      "tones": [
+        "dipping",
+        "neutral"
+      ],
+      "meaning": "abends",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-arbeiten",
+      "script": "工作",
+      "romanization": "gōng zuò",
+      "tones": [
+        "level",
+        "falling"
+      ],
+      "meaning": "arbeiten",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-schlafen",
+      "script": "睡觉",
+      "romanization": "shuì jiào",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "meaning": "schlafen",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-essen_v",
+      "script": "吃",
+      "romanization": "chī",
+      "tones": [
+        "level"
+      ],
+      "meaning": "essen",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-trinken_v",
+      "script": "喝",
+      "romanization": "hē",
+      "tones": [
+        "level"
+      ],
+      "meaning": "trinken",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-gehen",
+      "script": "去",
+      "romanization": "qù",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "gehen",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-kommen",
+      "script": "来",
+      "romanization": "lái",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "kommen",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-lernen",
+      "script": "学习",
+      "romanization": "xué xí",
+      "tones": [
+        "rising",
+        "rising"
+      ],
+      "meaning": "lernen",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-warten",
+      "script": "等",
+      "romanization": "děng",
+      "tones": [
+        "dipping"
+      ],
+      "meaning": "warten",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-zh-helfen",
+      "script": "帮助",
+      "romanization": "bāng zhù",
+      "tones": [
+        "level",
+        "falling"
+      ],
+      "meaning": "helfen",
+      "category": "u10",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    }
+  ]
+}

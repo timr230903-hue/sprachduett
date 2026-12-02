@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 1,
+  "chapters": [
+    {
+      "id": "ru-ch1",
+      "order": 1,
+      "title": "Ankunft in Moskau",
+      "location": "Moskau",
+      "emoji": "🏰",
+      "intro": "Eure gemeinsame Reise beginnt – mit Koffern, Herzklopfen und vielen neuen Wörtern.",
+      "unlock": {
+        "type": "start",
+        "chapterID": null
+      },
+      "scenes": [
+        {
+          "id": "ru-ch1-s1",
+          "role": "A",
+          "title": "Angekommen",
+          "narration": "{A} und {B} landen in Moskau. Vor dem Flughafen wartet ein Taxifahrer und lächelt euch an.",
+          "variants": [],
+          "task": {
+            "prompt": "Begrüße den Fahrer.",
+            "options": [
+              {
+                "script": "Здравствуйте!",
+                "romanization": "zdravstvuyte",
+                "meaning": "Hallo!",
+                "correct": true
+              },
+              {
+                "script": "Пока!",
+                "romanization": "poka",
+                "meaning": "Tschüss!",
+                "correct": false
+              },
+              {
+                "script": "Спасибо!",
+                "romanization": "spasibo",
+                "meaning": "Danke!",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [
+            {
+              "id": "ru-ch1-s1-c1",
+              "text": "Erst ins Hotel, Koffer abstellen",
+              "flag": "hotel_first"
+            },
+            {
+              "id": "ru-ch1-s1-c2",
+              "text": "Gleich los zu dem Roten Platz!",
+              "flag": "sights_first"
+            }
+          ],
+          "outro": null
+        },
+        {
+          "id": "ru-ch1-s2",
+          "role": "B",
+          "title": "Wohin?",
+          "narration": "Der Fahrer fragt, wohin es gehen soll. {B} kramt den Zettel mit der Adresse hervor.",
+          "variants": [
+            {
+              "flag": "sights_first",
+              "narration": "Ihr habt die Koffer noch dabei, aber dem Roten Platz ruft. Zuerst aber: der Fahrer will wissen, wo ihr übernachtet."
+            }
+          ],
+          "task": {
+            "prompt": "Sag: zum Hotel, bitte.",
+            "options": [
+              {
+                "script": "В гостиницу, пожалуйста.",
+                "romanization": "v gostinitsu pozhaluysta",
+                "meaning": "Zum Hotel, bitte.",
+                "correct": true
+              },
+              {
+                "script": "На вокзал, пожалуйста.",
+                "romanization": "na vokzal pozhaluysta",
+                "meaning": "Zum Bahnhof, bitte.",
+                "correct": false
+              },
+              {
+                "script": "Я не понимаю.",
+                "romanization": "ya ne ponimayu",
+                "meaning": "Ich verstehe nicht.",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ru-ch1-s3",
+          "role": "A",
+          "title": "Hunger!",
+          "narration": "Der erste Abend. Aus einem kleinen Restaurant duftet es verführerisch.",
+          "variants": [],
+          "task": {
+            "prompt": "Bitte um die Speisekarte.",
+            "options": [
+              {
+                "script": "Меню, пожалуйста.",
+                "romanization": "menyu pozhaluysta",
+                "meaning": "Die Speisekarte, bitte.",
+                "correct": true
+              },
+              {
+                "script": "Счёт, пожалуйста.",
+                "romanization": "schyot pozhaluysta",
+                "meaning": "Die Rechnung, bitte.",
+                "correct": false
+              },
+              {
+                "script": "Где туалет?",
+                "romanization": "gde tualet",
+                "meaning": "Wo ist die Toilette?",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ru-ch1-s4",
+          "role": "B",
+          "title": "Der erste Bissen",
+          "narration": "Zwei Teller dampfen vor euch.",
+          "variants": [
+            {
+              "flag": "hotel_first",
+              "narration": "Frisch geduscht und ausgeruht sitzt ihr am Tisch. Zwei Teller dampfen vor euch."
+            }
+          ],
+          "task": {
+            "prompt": "Sag: sehr lecker!",
+            "options": [
+              {
+                "script": "Очень вкусно!",
+                "romanization": "ochen' vkusno",
+                "meaning": "Sehr lecker!",
+                "correct": true
+              },
+              {
+                "script": "Слишком остро!",
+                "romanization": "slishkom ostro",
+                "meaning": "Zu scharf!",
+                "correct": false
+              },
+              {
+                "script": "Я устал.",
+                "romanization": "ya ustal",
+                "meaning": "Ich bin müde.",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": "Müde und glücklich fallt ihr ins Bett. Willkommen in Moskau!"
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "ru-ch2",
+      "order": 2,
+      "title": "Ein Tag in Moskau",
+      "location": "Moskau",
+      "emoji": "🎨",
+      "intro": "Sehenswürdigkeiten, ein Markt und ein Moment nur für euch zwei.",
+      "unlock": {
+        "type": "afterChapter",
+        "chapterID": "ru-ch1"
+      },
+      "scenes": [
+        {
+          "id": "ru-ch2-s1",
+          "role": "A",
+          "title": "Verlaufen",
+          "narration": "Zwischen den Straßen habt ihr die Orientierung verloren. Eine Frau wartet an der Ampel.",
+          "variants": [],
+          "task": {
+            "prompt": "Frag: Wo ist die U-Bahn?",
+            "options": [
+              {
+                "script": "Где метро?",
+                "romanization": "gde metro",
+                "meaning": "Wo ist die U-Bahn?",
+                "correct": true
+              },
+              {
+                "script": "Который час?",
+                "romanization": "kotoryy chas",
+                "meaning": "Wie spät ist es?",
+                "correct": false
+              },
+              {
+                "script": "Как тебя зовут?",
+                "romanization": "kak tebya zovut",
+                "meaning": "Wie heißt du?",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ru-ch2-s2",
+          "role": "B",
+          "title": "Geradeaus, dann links",
+          "narration": "Die Frau erklärt euch freundlich den Weg und zeigt die Straße hinunter.",
+          "variants": [],
+          "task": {
+            "prompt": "Bedanke dich.",
+            "options": [
+              {
+                "script": "Большое спасибо!",
+                "romanization": "bol'shoye spasibo",
+                "meaning": "Vielen Dank!",
+                "correct": true
+              },
+              {
+                "script": "Это слишком дорого.",
+                "romanization": "eto slishkom dorogo",
+                "meaning": "Das ist zu teuer.",
+                "correct": false
+              },
+              {
+                "script": "Спокойной ночи!",
+                "romanization": "spokoynoy nochi",
+                "meaning": "Gute Nacht!",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [
+            {
+              "id": "ru-ch2-s2-c1",
+              "text": "Ein Foto zu zweit an dem Roten Platz",
+              "flag": "photo"
+            },
+            {
+              "id": "ru-ch2-s2-c2",
+              "text": "Ein Geschenk auf dem Markt suchen",
+              "flag": "gift"
+            }
+          ],
+          "outro": null
+        },
+        {
+          "id": "ru-ch2-s3",
+          "role": "A",
+          "title": "Der Markt",
+          "narration": "Bunte Stände, Stimmengewirr. {B} hat etwas Schönes entdeckt.",
+          "variants": [
+            {
+              "flag": "gift",
+              "narration": "Ihr sucht ein kleines Geschenk füreinander. Bunte Stände, Stimmengewirr – und {B} hat etwas entdeckt."
+            },
+            {
+              "flag": "photo",
+              "narration": "Das Foto ist perfekt geworden. Auf dem Rückweg lockt ein bunter Markt, und {B} entdeckt etwas Schönes."
+            }
+          ],
+          "task": {
+            "prompt": "Frag: Was kostet das?",
+            "options": [
+              {
+                "script": "Сколько это стоит?",
+                "romanization": "skol'ko eto stoit",
+                "meaning": "Was kostet das?",
+                "correct": true
+              },
+              {
+                "script": "Где вокзал?",
+                "romanization": "gde vokzal",
+                "meaning": "Wo ist der Bahnhof?",
+                "correct": false
+              },
+              {
+                "script": "Я хочу пить.",
+                "romanization": "ya khochu pit'",
+                "meaning": "Ich habe Durst.",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ru-ch2-s4",
+          "role": "B",
+          "title": "Ein Moment für euch",
+          "narration": "Am Abend sitzt ihr nebeneinander, die Stadt leuchtet.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag {A}: Ich liebe dich.",
+            "options": [
+              {
+                "script": "Я тебя люблю.",
+                "romanization": "ya tebya lyublyu",
+                "meaning": "Ich liebe dich.",
+                "correct": true
+              },
+              {
+                "script": "Я голоден.",
+                "romanization": "ya goloden",
+                "meaning": "Ich habe Hunger.",
+                "correct": false
+              },
+              {
+                "script": "До встречи.",
+                "romanization": "do vstrechi",
+                "meaning": "Bis später.",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": "Morgen geht es weiter nach Sankt Petersburg."
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "ru-ch3",
+      "order": 3,
+      "title": "Unterwegs nach Sankt Petersburg",
+      "location": "Sankt Petersburg",
+      "emoji": "🚂",
+      "intro": "Bonus-Kapitel: Schaltet es mit eurem gemeinsamen Wochenziel frei.",
+      "unlock": {
+        "type": "weeklyGoal",
+        "chapterID": "ru-ch2"
+      },
+      "scenes": [
+        {
+          "id": "ru-ch3-s1",
+          "role": "A",
+          "title": "Am Bahnhof",
+          "narration": "Mit der Transsibirischen Eisenbahn geht es weiter. Am Schalter wartet eine lange Schlange.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag: Zwei Fahrkarten, bitte.",
+            "options": [
+              {
+                "script": "Два билета, пожалуйста.",
+                "romanization": "dva bileta pozhaluysta",
+                "meaning": "Zwei Fahrkarten, bitte.",
+                "correct": true
+              },
+              {
+                "script": "Кофе, пожалуйста.",
+                "romanization": "kofe pozhaluysta",
+                "meaning": "Ein Kaffee, bitte.",
+                "correct": false
+              },
+              {
+                "script": "Десять билетов, пожалуйста.",
+                "romanization": "desyat' biletov pozhaluysta",
+                "meaning": "Zehn Fahrkarten, bitte.",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ru-ch3-s2",
+          "role": "B",
+          "title": "Fensterplatz",
+          "narration": "Draußen ziehen Felder und Dörfer vorbei. {A} schaut verträumt hinaus.",
+          "variants": [],
+          "task": {
+            "prompt": "Frag {A}: Bist du müde?",
+            "options": [
+              {
+                "script": "Ты устал?",
+                "romanization": "ty ustal",
+                "meaning": "Bist du müde?",
+                "correct": true
+              },
+              {
+                "script": "Ты сердишься?",
+                "romanization": "ty serdish'sya",
+                "meaning": "Bist du wütend?",
+                "correct": false
+              },
+              {
+                "script": "Где ты?",
+                "romanization": "gde ty",
+                "meaning": "Wo bist du?",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [
+            {
+              "id": "ru-ch3-s2-c1",
+              "text": "Ein Nickerchen an der Schulter des anderen",
+              "flag": "nap"
+            },
+            {
+              "id": "ru-ch3-s2-c2",
+              "text": "Zusammen ein paar Vokabeln üben",
+              "flag": "study"
+            }
+          ],
+          "outro": null
+        },
+        {
+          "id": "ru-ch3-s3",
+          "role": "A",
+          "title": "Ankunft in Sankt Petersburg",
+          "narration": "Der Zug rollt in Sankt Petersburg ein.",
+          "variants": [
+            {
+              "flag": "nap",
+              "narration": "Ausgeschlafen und Hand in Hand rollt ihr in Sankt Petersburg ein."
+            },
+            {
+              "flag": "study",
+              "narration": "Zwanzig neue Wörter später rollt der Zug in Sankt Petersburg ein – ihr seid bereit."
+            }
+          ],
+          "task": {
+            "prompt": "Sag: Wir sind da!",
+            "options": [
+              {
+                "script": "Мы приехали!",
+                "romanization": "my priyekhali",
+                "meaning": "Wir sind da!",
+                "correct": true
+              },
+              {
+                "script": "Мы идём домой.",
+                "romanization": "my idyom domoy",
+                "meaning": "Wir gehen nach Hause.",
+                "correct": false
+              },
+              {
+                "script": "Мы ждём.",
+                "romanization": "my zhdyom",
+                "meaning": "Wir warten.",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ru-ch3-s4",
+          "role": "B",
+          "title": "In der Eremitage",
+          "narration": "Ein gemütlicher Ort zum Aufwärmen. Die Bedienung fragt, was ihr möchtet.",
+          "variants": [],
+          "task": {
+            "prompt": "Bestelle zwei Tee.",
+            "options": [
+              {
+                "script": "Два чая, пожалуйста.",
+                "romanization": "dva chaya pozhaluysta",
+                "meaning": "Zwei Tee, bitte.",
+                "correct": true
+              },
+              {
+                "script": "Два пива, пожалуйста.",
+                "romanization": "dva piva pozhaluysta",
+                "meaning": "Zwei Bier, bitte.",
+                "correct": false
+              },
+              {
+                "script": "Счёт, пожалуйста.",
+                "romanization": "schyot pozhaluysta",
+                "meaning": "Die Rechnung, bitte.",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": "Was für ein Tag. Sankt Petersburg hat euch verzaubert."
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "ru-ch4",
+      "order": 4,
+      "title": "Ein Versprechen an den Baikalsee",
+      "location": "den Baikalsee",
+      "emoji": "🌊",
+      "intro": "Das Finale eurer ersten Reise.",
+      "unlock": {
+        "type": "afterChapter",
+        "chapterID": "ru-ch3"
+      },
+      "scenes": [
+        {
+          "id": "ru-ch4-s1",
+          "role": "A",
+          "title": "Am Wasser",
+          "narration": "Ihr steht am Ufer, der Himmel färbt sich koralle.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag: Wie schön!",
+            "options": [
+              {
+                "script": "Как красиво!",
+                "romanization": "kak krasivo",
+                "meaning": "Wie schön!",
+                "correct": true
+              },
+              {
+                "script": "Как дорого!",
+                "romanization": "kak dorogo",
+                "meaning": "Wie teuer!",
+                "correct": false
+              },
+              {
+                "script": "Как скучно!",
+                "romanization": "kak skuchno",
+                "meaning": "Wie langweilig!",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ru-ch4-s2",
+          "role": "B",
+          "title": "Ein Geschenk",
+          "narration": "{B} hat heimlich etwas besorgt und hält es hinter dem Rücken.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag: Das ist ein Geschenk für dich.",
+            "options": [
+              {
+                "script": "Это подарок для тебя.",
+                "romanization": "eto podarok dlya tebya",
+                "meaning": "Das ist ein Geschenk für dich.",
+                "correct": true
+              },
+              {
+                "script": "Это моя мама.",
+                "romanization": "eto moya mama",
+                "meaning": "Das ist meine Mutter.",
+                "correct": false
+              },
+              {
+                "script": "Это слишком дорого.",
+                "romanization": "eto slishkom dorogo",
+                "meaning": "Das ist zu teuer.",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [
+            {
+              "id": "ru-ch4-s2-c1",
+              "text": "Zusammen den Sonnenuntergang abwarten",
+              "flag": "sunset"
+            },
+            {
+              "id": "ru-ch4-s2-c2",
+              "text": "Barfuß am Ufer entlang laufen",
+              "flag": "walk"
+            }
+          ],
+          "outro": null
+        },
+        {
+          "id": "ru-ch4-s3",
+          "role": "A",
+          "title": "Goldene Stunde",
+          "narration": "Die Sonne sinkt.",
+          "variants": [
+            {
+              "flag": "sunset",
+              "narration": "Arm in Arm seht ihr zu, wie die Sonne ins Wasser sinkt."
+            },
+            {
+              "flag": "walk",
+              "narration": "Mit nassen Füßen und roten Wangen bleibt ihr stehen, als die Sonne sinkt."
+            }
+          ],
+          "task": {
+            "prompt": "Sag: Für immer zusammen.",
+            "options": [
+              {
+                "script": "Вместе навсегда.",
+                "romanization": "vmeste navsegda",
+                "meaning": "Für immer zusammen.",
+                "correct": true
+              },
+              {
+                "script": "До завтра.",
+                "romanization": "do zavtra",
+                "meaning": "Bis morgen.",
+                "correct": false
+              },
+              {
+                "script": "Я устал.",
+                "romanization": "ya ustal",
+                "meaning": "Ich bin müde.",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ru-ch4-s4",
+          "role": "B",
+          "title": "Versprochen",
+          "narration": "Der Himmel leuchtet koralle, dann tiefblau. Ein Moment, der bleibt.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag: Ich verspreche es.",
+            "options": [
+              {
+                "script": "Обещаю.",
+                "romanization": "obeshchayu",
+                "meaning": "Ich verspreche es.",
+                "correct": true
+              },
+              {
+                "script": "Не знаю.",
+                "romanization": "ne znayu",
+                "meaning": "Ich weiß nicht.",
+                "correct": false
+              },
+              {
+                "script": "Ещё раз, пожалуйста.",
+                "romanization": "yeshchyo raz pozhaluysta",
+                "meaning": "Noch einmal, bitte.",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": "Eure erste Reise ist geschafft – Fortsetzung folgt."
+        }
+      ],
+      "reviewed": false
+    }
+  ]
+}

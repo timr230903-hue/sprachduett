@@ -33,6 +33,8 @@ public struct PackManifest: Codable, Sendable, Hashable {
     public var locale: String
     public var sourceLanguage: String
     public var romanization: String
+    /// "thai" (Paiboon) oder "mandarin" (Pinyin). Nil = thai.
+    public var toneSystem: String?
     public var hasTones: Bool
     public var hasScript: Bool
     public var scriptName: String?
@@ -43,9 +45,17 @@ public struct PackManifest: Codable, Sendable, Hashable {
 // MARK: - Wörter & Sätze
 
 public enum Tone: String, Codable, Sendable, CaseIterable, Hashable {
+    // Thai (5 Töne)
     case mid, low, falling, high, rising
+    // Mandarin: 1. Ton level, 2. rising, 3. dipping, 4. falling, neutral
+    case level, dipping, neutral
 
-    /// Deutscher Name.
+    /// Die fünf Thai-Töne.
+    public static let thai: [Tone] = [.mid, .low, .falling, .high, .rising]
+    /// Die Mandarin-Töne (1–4 und neutral).
+    public static let mandarin: [Tone] = [.level, .rising, .dipping, .falling, .neutral]
+
+    /// Deutscher Name (Fallback, wenn das Pack keinen liefert).
     public var germanName: String {
         switch self {
         case .mid: "Mittelton"
@@ -53,17 +63,9 @@ public enum Tone: String, Codable, Sendable, CaseIterable, Hashable {
         case .falling: "Fallender Ton"
         case .high: "Hoher Ton"
         case .rising: "Steigender Ton"
-        }
-    }
-
-    /// Kombinierendes Diakritikum im Paiboon-Stil (leer für Mittelton).
-    public var paiboonMark: String {
-        switch self {
-        case .mid: ""
-        case .low: "\u{0300}"
-        case .falling: "\u{0302}"
-        case .high: "\u{0301}"
-        case .rising: "\u{030C}"
+        case .level: "Hoher, ebener Ton"
+        case .dipping: "Fallend-steigender Ton"
+        case .neutral: "Neutraler Ton"
         }
     }
 }

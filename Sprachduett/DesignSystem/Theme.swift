@@ -175,7 +175,8 @@ struct ThaiText: View {
                 .foregroundStyle(Theme.ink)
                 .multilineTextAlignment(.center)
                 .minimumScaleFactor(0.5)
-            if showRomanization, let romanization, !romanization.isEmpty {
+            if showRomanization, let romanization, !romanization.isEmpty,
+               romanization.lowercased() != script.lowercased() {
                 Text(romanization)
                     .font(.system(size: max(14, size * 0.45), weight: .medium, design: .rounded))
                     .foregroundStyle(Theme.inkSoft)

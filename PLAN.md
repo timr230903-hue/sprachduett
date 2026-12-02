@@ -78,11 +78,13 @@ Container `iCloud.de.timroot.sprachduett`. Der einladende Partner (Rolle A) legt
 | Record-Typ | recordName | Felder | Schreiber |
 |---|---|---|---|
 | `cloudkit.share` | (systemseitig) | Titel „Sprachduett“ | A |
-| `Member` | `member-<memberID>` | memberID, role (A/B), displayName, avatar, dailyGoalMinutes, totalXP, weekKey, weekXP, streak, lastActiveDay, activeDays (String-Liste, 60 Tage), unitsCompleted, handicapEnabled, updatedAt | jeweils selbst |
+| `Member` | `member-<memberID>[-<packID>]` | memberID, role (A/B), displayName, avatar, dailyGoalMinutes, totalXP, weekKey, weekXP, streak, lastActiveDay, activeDays (String-Liste, 60 Tage), unitsCompleted, handicapEnabled, updatedAt | jeweils selbst |
 | `Duel` | `duel-<UUID>` | duelID, createdBy, seed, packVersion, lessonIDs (Liste), createdAt | Herausforderer |
 | `DuelResult` | `duelresult-<duelID>-<memberID>` | duelID, memberID, correct, total, durationMs, answers (Int-Liste), finishedAt | jeweils selbst |
 | `StoryTurn` | `story-<chapterID>-<sceneID>` | chapterID, sceneID, memberID, choiceID?, completedAt | wer am Zug ist |
 | `Nudge` | `nudge-<UUID>` | fromMemberID, toMemberID, kind, message, createdAt | Absender |
+
+Mehrsprachigkeit: `Member`, `Duel` und `StoryTurn` tragen ein Feld `packID` (Thai ohne Suffix im recordName, z. B. `member-<id>-ru-de`, `story-zh-de-<kapitel>-<szene>`). Lokal hat jede Sprache einen eigenen SwiftData-Speicher (`Progress-<packID>.store`, Thai: Standardspeicher); Name, Figur und Erinnerung werden als `SharedProfile` in UserDefaults gespiegelt.
 
 Abgeleitete Werte (nie gespeichert, aus Records berechnet): Paar-Streak, Wochen-Duell-Sieger, gemeinsames Wochenziel, Story-Stand.
 

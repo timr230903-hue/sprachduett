@@ -13,10 +13,15 @@ public struct WidgetSnapshot: Codable, Sendable, Hashable {
     public var coupleStreak: Int
     public var dayKey: String
     public var updatedAt: Date
+    /// Flagge und Name der gerade gelernten Sprache.
+    public var languageFlag: String?
+    public var languageName: String?
 
     public init(myName: String, myAvatar: String, myStreak: Int, meLearnedToday: Bool, partnerName: String?,
                 partnerAvatar: String?, partnerStreak: Int, partnerLearnedToday: Bool, coupleStreak: Int,
-                dayKey: String, updatedAt: Date) {
+                dayKey: String, updatedAt: Date, languageFlag: String? = nil, languageName: String? = nil) {
+        self.languageFlag = languageFlag
+        self.languageName = languageName
         self.myName = myName
         self.myAvatar = myAvatar
         self.myStreak = myStreak
@@ -56,7 +61,7 @@ public struct WidgetSnapshot: Codable, Sendable, Hashable {
 public enum SpeechScoring {
     public static func normalize(_ text: String) -> String {
         let drop = CharacterSet.whitespacesAndNewlines.union(.punctuationCharacters).union(.symbols)
-        return String(String.UnicodeScalarView(text.unicodeScalars.filter { !drop.contains($0) }))
+        return String(String.UnicodeScalarView(text.lowercased().unicodeScalars.filter { !drop.contains($0) }))
     }
 
     /// 0…1, Levenshtein auf Unicode-Skalaren.

@@ -29,22 +29,28 @@ actor SimulatedCoupleSync: CoupleSyncing {
         }
     }
 
-    private static func makePartner(now: Date) -> MemberSnapshot {
+    private static func makePartner(now: Date, packID: String = legacyPackID) -> MemberSnapshot {
         let today = DayKey(now)
         // Etwas Vorgeschichte: an 5 der letzten 7 Tage gelernt.
         let days = [1, 2, 3, 5, 6].map { today.adding(days: -$0).rawValue }.sorted()
         return MemberSnapshot(memberID: partnerID, role: .b, displayName: "Mali", avatar: "lagoon.bun",
                               dailyGoalMinutes: 10, totalXP: 640, weekKey: WeekKey(now).rawValue, weekXP: 180,
                               streak: 3, lastActiveDay: days.last, activeDays: days, lessonsCompleted: 6,
-                              handicapEnabled: false, updatedAt: now)
+                              handicapEnabled: false, updatedAt: now, packID: packID)
     }
 
     private func persist() {
         if let data = try? JSONEncoder().encode(world) { defaults.set(data, forKey: worldKey) }
     }
 
-    private var partner: MemberSnapshot {
-        world.member(Self.partnerID) ?? Self.makePartner(now: .now)
+    /// Sprachen, in denen ich lerne – Mali lernt dieselben.
+    private var activePacks: [String] {
+        let mine = world.members.filter { $0.memberID != Self.partnerID }.map(\.pack)
+        return Array(Set(mine + [legacyPackID])).sorted()
+    }
+
+    private func partner(packID: String) -> MemberSnapshot {
+        world.member(Self.partnerID, packID: packID) ?? Self.makePartner(now: .now, packID: packID)
     }
 
     // MARK: CoupleSyncing
@@ -131,7 +137,11 @@ actor SimulatedCoupleSync: CoupleSyncing {
 
     /// Lernt einmal am Tag ab einer „Lieblingsstunde“, die jeden Tag etwas anders ist.
     private func learn(now: Date, force: Bool) {
-        var p = partner
+        for packID in activePacks { learn(now: now, force: force, packID: packID) }
+    }
+
+    private func learn(now: Date, force: Bool, packID: String) {
+        var p = partner(packID: packID)
         let today = DayKey(now)
         var rng = SeededRandom(seed: SeededRandom.seed(from: today.rawValue))
         let hour = Calendar.duett.component(.hour, from: now)
@@ -183,7 +193,7 @@ actor SimulatedCoupleSync: CoupleSyncing {
             var rng = SeededRandom(seed: SeededRandom.seed(from: next.id))
             let choice = next.choices.isEmpty ? nil : next.choices[Int(rng.next() % UInt64(next.choices.count))].id
             world.upsert(turn: StoryTurnRecord(chapterID: chapter.id, sceneID: next.id, memberID: Self.partnerID,
-                                               choiceID: choice, completedAt: now))
+                                               choiceID: choice, completedAt: now, packID: last.packID))
             world.upsert(nudge: NudgeRecord(id: UUID().uuidString, fromMemberID: Self.partnerID, toMemberID: last.memberID,
                                             kind: .storyTurn, message: "Mali hat „\(next.title)“ gelöst – du bist dran!",
                                             createdAt: now))

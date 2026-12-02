@@ -30,7 +30,9 @@
             "enum": [
               "consonant",
               "vowel",
-              "toneMark"
+              "toneMark",
+              "letter",
+              "character"
             ]
           },
           "consonantClass": {

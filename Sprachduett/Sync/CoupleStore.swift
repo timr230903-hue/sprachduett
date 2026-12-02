@@ -18,6 +18,8 @@ final class CoupleStore {
 
     /// Eigene Member-ID (aus dem Profil).
     var myID: String
+    /// Aktuell gelernte Sprache. Serien, Duelle und Story gelten je Sprache.
+    var packID: String = legacyPackID
     /// Neue eingehende Stupser/Ereignisse.
     var onIncoming: ((NudgeRecord) -> Void)?
 
@@ -45,7 +47,11 @@ final class CoupleStore {
 
     // MARK: Abgeleitet
 
-    var partner: MemberSnapshot? { snapshot.partner(of: myID) }
+    var partner: MemberSnapshot? {
+        snapshot.partner(of: myID, packID: packID, weekKey: WeekKey(.now).rawValue)
+    }
+    var duels: [DuelRecord] { snapshot.duels(packID: packID) }
+    var storyTurns: [StoryTurnRecord] { snapshot.storyTurns(packID: packID) }
     var isSimulated: Bool { sync?.isSimulated ?? false }
     var isPaired: Bool { pairing.isPaired }
     var role: CoupleRole { pairing.role }
@@ -55,14 +61,14 @@ final class CoupleStore {
     }
 
     var openDuels: [DuelRecord] {
-        snapshot.duels.filter { duel in
+        duels.filter { duel in
             if case .finished = snapshot.status(of: duel, me: myID) { return false }
             return true
         }
     }
 
     var finishedDuels: [DuelRecord] {
-        snapshot.duels.filter { duel in
+        duels.filter { duel in
             if case .finished = snapshot.status(of: duel, me: myID) { return true }
             return false
         }
@@ -168,7 +174,7 @@ final class CoupleStore {
     // MARK: Aktionen
 
     func publish(member: MemberSnapshot) async {
-        if let existing = snapshot.member(member.memberID) {
+        if let existing = snapshot.member(member.memberID, packID: member.pack) {
             var a = existing
             var b = member
             a.updatedAt = .distantPast
@@ -218,7 +224,7 @@ final class CoupleStore {
 
     func createDuel(lessonIDs: [String], packVersion: String) async -> DuelRecord {
         let duel = DuelRecord(duelID: UUID().uuidString, createdBy: myID, seed: UInt64.random(in: 1...UInt64.max),
-                              packVersion: packVersion, lessonIDs: lessonIDs, createdAt: .now)
+                              packVersion: packVersion, lessonIDs: lessonIDs, createdAt: .now, packID: packID)
         var records: [SyncRecord] = [.duel(duel)]
         if let partner {
             records.append(.nudge(NudgeRecord(id: UUID().uuidString, fromMemberID: myID, toMemberID: partner.memberID,
@@ -235,7 +241,8 @@ final class CoupleStore {
 
     func completeStoryScene(chapterID: String, sceneID: String, choiceID: String?, sceneTitle: String) async {
         var records: [SyncRecord] = [.storyTurn(StoryTurnRecord(chapterID: chapterID, sceneID: sceneID, memberID: myID,
-                                                                choiceID: choiceID, completedAt: .now))]
+                                                                choiceID: choiceID, completedAt: .now,
+                                                                packID: packID))]
         if let partner {
             records.append(.nudge(NudgeRecord(id: UUID().uuidString, fromMemberID: myID, toMemberID: partner.memberID,
                                               kind: .storyTurn,

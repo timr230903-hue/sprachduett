@@ -228,7 +228,7 @@ struct DuelSection: View {
             .disabled(creating)
             .accessibilityIdentifier("duel.new")
 
-            ForEach(model.couple.snapshot.duels.prefix(8)) { duel in
+            ForEach(model.couple.duels.prefix(8)) { duel in
                 DuelRow(duel: duel, status: model.couple.snapshot.status(of: duel, me: model.couple.myID)) {
                     onPlay(duel)
                 }

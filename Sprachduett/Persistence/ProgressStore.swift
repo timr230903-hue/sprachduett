@@ -36,8 +36,11 @@ final class ProgressStore {
     private(set) var revision = 0
     var now: () -> Date = { .now }
 
-    init(context: ModelContext) {
+    private let shared: UserDefaults
+
+    init(context: ModelContext, shared: UserDefaults = .standard) {
         self.context = context
+        self.shared = shared
         let existing = (try? context.fetch(FetchDescriptor<LearnerProfile>()))?.first
         if let existing {
             profile = existing
@@ -45,8 +48,18 @@ final class ProgressStore {
             let p = LearnerProfile()
             context.insert(p)
             profile = p
-            try? context.save()
         }
+        // Name, Figur, Erinnerung usw. gelten für alle Sprachen – XP, Serien und Karten nicht.
+        if let data = shared.data(forKey: SharedProfile.key),
+           let values = try? JSONDecoder().decode(SharedProfile.self, from: data) {
+            values.apply(to: profile)
+        }
+        try? context.save()
+        storeShared()
+    }
+
+    private func storeShared() {
+        if let data = try? JSONEncoder().encode(SharedProfile(profile)) { shared.set(data, forKey: SharedProfile.key) }
     }
 
     var today: DayKey { DayKey(now()) }
@@ -54,6 +67,7 @@ final class ProgressStore {
 
     func save() {
         do { try context.save() } catch { print("SwiftData-Speichern fehlgeschlagen: \(error)") }
+        storeShared()
         revision += 1
     }
 
@@ -334,13 +348,14 @@ final class ProgressStore {
     // MARK: - Paar-Snapshot
 
     func memberSnapshot(role: CoupleRole, pack: ContentPack) -> MemberSnapshot {
+        let packID = pack.manifest.id
         let days = activeDays.sorted().suffix(60).map(\.rawValue)
         return MemberSnapshot(memberID: profile.memberID, role: role, displayName: profile.name, avatar: profile.avatar,
                               dailyGoalMinutes: profile.dailyGoalMinutes, totalXP: profile.totalXP,
                               weekKey: week.rawValue, weekXP: weekXP(week), streak: streak,
                               lastActiveDay: days.last, activeDays: Array(days),
                               lessonsCompleted: completedLessonIDs.count, handicapEnabled: profile.handicapEnabled,
-                              updatedAt: now())
+                              updatedAt: now(), packID: packID)
     }
 
     // MARK: - Debug
@@ -355,6 +370,7 @@ final class ProgressStore {
         let p = LearnerProfile()
         context.insert(p)
         profile = p
+        shared.removeObject(forKey: SharedProfile.key)
         save()
     }
 

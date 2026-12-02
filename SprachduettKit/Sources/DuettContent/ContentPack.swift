@@ -90,7 +90,7 @@ public enum LearnItem: Sendable, Hashable, Identifiable {
     public var tones: [Tone] {
         switch self {
         case .word(let w): w.tones
-        case .sentence(let s): s.tokens.flatMap { Romanization.tones(of: $0.romanization) }
+        case .sentence: []
         }
     }
     public var audio: String? {

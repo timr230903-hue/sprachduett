@@ -54,7 +54,7 @@ targets:
         INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
         INFOPLIST_KEY_UIRequiresFullScreen: YES
-        INFOPLIST_KEY_NSSpeechRecognitionUsageDescription: "Sprachduett prüft beim Nachsprechen, ob dein Thai verstanden wird. Wenn möglich bleibt die Erkennung auf dem iPhone."
+        INFOPLIST_KEY_NSSpeechRecognitionUsageDescription: "Sprachduett prüft beim Nachsprechen, ob deine Aussprache verstanden wird. Wenn möglich bleibt die Erkennung auf dem iPhone."
         INFOPLIST_KEY_NSMicrophoneUsageDescription: "Das Mikrofon ist nur beim Nachsprechen aktiv."
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor

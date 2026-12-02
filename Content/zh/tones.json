@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "tones": [
+    {
+      "id": "level",
+      "name": "1. Ton (hoch, eben)",
+      "nativeName": "第一声",
+      "mark": "ā",
+      "description": "Hoch ansetzen und gleichmäßig halten – wie ein gesungener Ton.",
+      "contour": [
+        0.85,
+        0.85,
+        0.85,
+        0.85,
+        0.85
+      ],
+      "exampleWordIDs": [
+        "w-zh-mutter",
+        "w-zh-drei"
+      ]
+    },
+    {
+      "id": "rising",
+      "name": "2. Ton (steigend)",
+      "nativeName": "第二声",
+      "mark": "á",
+      "description": "Von der Mitte nach oben ziehen – wie ein erstauntes „Hä?“.",
+      "contour": [
+        0.45,
+        0.5,
+        0.6,
+        0.72,
+        0.85
+      ],
+      "exampleWordIDs": [
+        "w-zh-zehn",
+        "w-zh-kommen"
+      ]
+    },
+    {
+      "id": "dipping",
+      "name": "3. Ton (fallend-steigend)",
+      "nativeName": "第三声",
+      "mark": "ǎ",
+      "description": "Tief absinken und leicht wieder anheben. Vor einem weiteren 3. Ton wird er zum 2. Ton.",
+      "contour": [
+        0.4,
+        0.22,
+        0.12,
+        0.25,
+        0.5
+      ],
+      "exampleWordIDs": [
+        "w-zh-ich",
+        "w-zh-gut"
+      ]
+    },
+    {
+      "id": "falling",
+      "name": "4. Ton (fallend)",
+      "nativeName": "第四声",
+      "mark": "à",
+      "description": "Kräftig von oben nach unten – wie ein entschiedenes „Nein!“.",
+      "contour": [
+        0.9,
+        0.75,
+        0.55,
+        0.35,
+        0.15
+      ],
+      "exampleWordIDs": [
+        "w-zh-vier",
+        "w-zh-gehen"
+      ]
+    },
+    {
+      "id": "neutral",
+      "name": "Neutraler Ton",
+      "nativeName": "轻声",
+      "mark": "a",
+      "description": "Kurz und leicht, ohne eigene Kontur – oft bei Partikeln wie 吗 ma.",
+      "contour": [
+        0.45,
+        0.42,
+        0.4,
+        0.38,
+        0.36
+      ],
+      "exampleWordIDs": []
+    }
+  ],
+  "minimalPairs": [
+    {
+      "id": "mp-zh-ma",
+      "items": [
+        {
+          "script": "妈",
+          "romanization": "mā",
+          "tone": "level",
+          "meaning": "Mutter"
+        },
+        {
+          "script": "麻",
+          "romanization": "má",
+          "tone": "rising",
+          "meaning": "Hanf"
+        },
+        {
+          "script": "马",
+          "romanization": "mǎ",
+          "tone": "dipping",
+          "meaning": "Pferd"
+        },
+        {
+          "script": "骂",
+          "romanization": "mà",
+          "tone": "falling",
+          "meaning": "schimpfen"
+        }
+      ]
+    },
+    {
+      "id": "mp-zh-shi",
+      "items": [
+        {
+          "script": "诗",
+          "romanization": "shī",
+          "tone": "level",
+          "meaning": "Gedicht"
+        },
+        {
+          "script": "十",
+          "romanization": "shí",
+          "tone": "rising",
+          "meaning": "zehn"
+        },
+        {
+          "script": "使",
+          "romanization": "shǐ",
+          "tone": "dipping",
+          "meaning": "benutzen"
+        },
+        {
+          "script": "是",
+          "romanization": "shì",
+          "tone": "falling",
+          "meaning": "sein"
+        }
+      ]
+    },
+    {
+      "id": "mp-zh-tang",
+      "items": [
+        {
+          "script": "汤",
+          "romanization": "tāng",
+          "tone": "level",
+          "meaning": "Suppe"
+        },
+        {
+          "script": "糖",
+          "romanization": "táng",
+          "tone": "rising",
+          "meaning": "Zucker"
+        },
+        {
+          "script": "躺",
+          "romanization": "tǎng",
+          "tone": "dipping",
+          "meaning": "liegen"
+        },
+        {
+          "script": "烫",
+          "romanization": "tàng",
+          "tone": "falling",
+          "meaning": "heiß"
+        }
+      ]
+    },
+    {
+      "id": "mp-zh-mai",
+      "items": [
+        {
+          "script": "买",
+          "romanization": "mǎi",
+          "tone": "dipping",
+          "meaning": "kaufen"
+        },
+        {
+          "script": "卖",
+          "romanization": "mài",
+          "tone": "falling",
+          "meaning": "verkaufen"
+        }
+      ]
+    },
+    {
+      "id": "mp-zh-wen",
+      "items": [
+        {
+          "script": "问",
+          "romanization": "wèn",
+          "tone": "falling",
+          "meaning": "fragen"
+        },
+        {
+          "script": "吻",
+          "romanization": "wěn",
+          "tone": "dipping",
+          "meaning": "Kuss"
+        },
+        {
+          "script": "温",
+          "romanization": "wēn",
+          "tone": "level",
+          "meaning": "warm"
+        }
+      ]
+    }
+  ]
+}

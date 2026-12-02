@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 1,
+  "chapters": [
+    {
+      "id": "zh-ch1",
+      "order": 1,
+      "title": "Ankunft in Peking",
+      "location": "Peking",
+      "emoji": "🏯",
+      "intro": "Eure gemeinsame Reise beginnt – mit Koffern, Herzklopfen und vielen neuen Wörtern.",
+      "unlock": {
+        "type": "start",
+        "chapterID": null
+      },
+      "scenes": [
+        {
+          "id": "zh-ch1-s1",
+          "role": "A",
+          "title": "Angekommen",
+          "narration": "{A} und {B} landen in Peking. Vor dem Flughafen wartet ein Taxifahrer und lächelt euch an.",
+          "variants": [],
+          "task": {
+            "prompt": "Begrüße den Fahrer.",
+            "options": [
+              {
+                "script": "你好！",
+                "romanization": "nǐ hǎo",
+                "meaning": "Hallo!",
+                "correct": true
+              },
+              {
+                "script": "拜拜！",
+                "romanization": "bái bái",
+                "meaning": "Tschüss!",
+                "correct": false
+              },
+              {
+                "script": "谢谢！",
+                "romanization": "xiè xie",
+                "meaning": "Danke!",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [
+            {
+              "id": "zh-ch1-s1-c1",
+              "text": "Erst ins Hotel, Koffer abstellen",
+              "flag": "hotel_first"
+            },
+            {
+              "id": "zh-ch1-s1-c2",
+              "text": "Gleich los zu der Verbotenen Stadt!",
+              "flag": "sights_first"
+            }
+          ],
+          "outro": null
+        },
+        {
+          "id": "zh-ch1-s2",
+          "role": "B",
+          "title": "Wohin?",
+          "narration": "Der Fahrer fragt, wohin es gehen soll. {B} kramt den Zettel mit der Adresse hervor.",
+          "variants": [
+            {
+              "flag": "sights_first",
+              "narration": "Ihr habt die Koffer noch dabei, aber der Verbotenen Stadt ruft. Zuerst aber: der Fahrer will wissen, wo ihr übernachtet."
+            }
+          ],
+          "task": {
+            "prompt": "Sag: zum Hotel, bitte.",
+            "options": [
+              {
+                "script": "去酒店。",
+                "romanization": "qù jiǔ diàn",
+                "meaning": "Zum Hotel, bitte.",
+                "correct": true
+              },
+              {
+                "script": "去火车站。",
+                "romanization": "qù huǒ chē zhàn",
+                "meaning": "Zum Bahnhof, bitte.",
+                "correct": false
+              },
+              {
+                "script": "我不懂。",
+                "romanization": "wǒ bù dǒng",
+                "meaning": "Ich verstehe nicht.",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "zh-ch1-s3",
+          "role": "A",
+          "title": "Hunger!",
+          "narration": "Der erste Abend. Aus einem kleinen Restaurant duftet es verführerisch.",
+          "variants": [],
+          "task": {
+            "prompt": "Bitte um die Speisekarte.",
+            "options": [
+              {
+                "script": "请给我菜单。",
+                "romanization": "qǐng gěi wǒ cài dān",
+                "meaning": "Die Speisekarte, bitte.",
+                "correct": true
+              },
+              {
+                "script": "买单。",
+                "romanization": "mǎi dān",
+                "meaning": "Die Rechnung, bitte.",
+                "correct": false
+              },
+              {
+                "script": "厕所在哪儿？",
+                "romanization": "cè suǒ zài nǎr",
+                "meaning": "Wo ist die Toilette?",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "zh-ch1-s4",
+          "role": "B",
+          "title": "Der erste Bissen",
+          "narration": "Zwei Teller dampfen vor euch.",
+          "variants": [
+            {
+              "flag": "hotel_first",
+              "narration": "Frisch geduscht und ausgeruht sitzt ihr am Tisch. Zwei Teller dampfen vor euch."
+            }
+          ],
+          "task": {
+            "prompt": "Sag: sehr lecker!",
+            "options": [
+              {
+                "script": "非常好吃！",
+                "romanization": "fēi cháng hǎo chī",
+                "meaning": "Sehr lecker!",
+                "correct": true
+              },
+              {
+                "script": "太辣了！",
+                "romanization": "tài là le",
+                "meaning": "Zu scharf!",
+                "correct": false
+              },
+              {
+                "script": "我累了。",
+                "romanization": "wǒ lèi le",
+                "meaning": "Ich bin müde.",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": "Müde und glücklich fallt ihr ins Bett. Willkommen in Peking!"
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "zh-ch2",
+      "order": 2,
+      "title": "Ein Tag in Peking",
+      "location": "Peking",
+      "emoji": "🥟",
+      "intro": "Sehenswürdigkeiten, ein Markt und ein Moment nur für euch zwei.",
+      "unlock": {
+        "type": "afterChapter",
+        "chapterID": "zh-ch1"
+      },
+      "scenes": [
+        {
+          "id": "zh-ch2-s1",
+          "role": "A",
+          "title": "Verlaufen",
+          "narration": "Zwischen den Straßen habt ihr die Orientierung verloren. Eine Frau wartet an der Ampel.",
+          "variants": [],
+          "task": {
+            "prompt": "Frag: Wo ist die U-Bahn?",
+            "options": [
+              {
+                "script": "地铁在哪儿？",
+                "romanization": "dì tiě zài nǎr",
+                "meaning": "Wo ist die U-Bahn?",
+                "correct": true
+              },
+              {
+                "script": "现在几点？",
+                "romanization": "xiàn zài jǐ diǎn",
+                "meaning": "Wie spät ist es?",
+                "correct": false
+              },
+              {
+                "script": "你叫什么名字？",
+                "romanization": "nǐ jiào shén me míng zi",
+                "meaning": "Wie heißt du?",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "zh-ch2-s2",
+          "role": "B",
+          "title": "Geradeaus, dann links",
+          "narration": "Die Frau erklärt euch freundlich den Weg und zeigt die Straße hinunter.",
+          "variants": [],
+          "task": {
+            "prompt": "Bedanke dich.",
+            "options": [
+              {
+                "script": "非常感谢！",
+                "romanization": "fēi cháng gǎn xiè",
+                "meaning": "Vielen Dank!",
+                "correct": true
+              },
+              {
+                "script": "太贵了。",
+                "romanization": "tài guì le",
+                "meaning": "Das ist zu teuer.",
+                "correct": false
+              },
+              {
+                "script": "晚安！",
+                "romanization": "wǎn ān",
+                "meaning": "Gute Nacht!",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [
+            {
+              "id": "zh-ch2-s2-c1",
+              "text": "Ein Foto zu zweit an der Verbotenen Stadt",
+              "flag": "photo"
+            },
+            {
+              "id": "zh-ch2-s2-c2",
+              "text": "Ein Geschenk auf dem Markt suchen",
+              "flag": "gift"
+            }
+          ],
+          "outro": null
+        },
+        {
+          "id": "zh-ch2-s3",
+          "role": "A",
+          "title": "Der Markt",
+          "narration": "Bunte Stände, Stimmengewirr. {B} hat etwas Schönes entdeckt.",
+          "variants": [
+            {
+              "flag": "gift",
+              "narration": "Ihr sucht ein kleines Geschenk füreinander. Bunte Stände, Stimmengewirr – und {B} hat etwas entdeckt."
+            },
+            {
+              "flag": "photo",
+              "narration": "Das Foto ist perfekt geworden. Auf dem Rückweg lockt ein bunter Markt, und {B} entdeckt etwas Schönes."
+            }
+          ],
+          "task": {
+            "prompt": "Frag: Was kostet das?",
+            "options": [
+              {
+                "script": "这个多少钱？",
+                "romanization": "zhè ge duō shao qián",
+                "meaning": "Was kostet das?",
+                "correct": true
+              },
+              {
+                "script": "火车站在哪儿？",
+                "romanization": "huǒ chē zhàn zài nǎr",
+                "meaning": "Wo ist der Bahnhof?",
+                "correct": false
+              },
+              {
+                "script": "我渴了。",
+                "romanization": "wǒ kě le",
+                "meaning": "Ich habe Durst.",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "zh-ch2-s4",
+          "role": "B",
+          "title": "Ein Moment für euch",
+          "narration": "Am Abend sitzt ihr nebeneinander, die Stadt leuchtet.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag {A}: Ich liebe dich.",
+            "options": [
+              {
+                "script": "我爱你。",
+                "romanization": "wǒ ài nǐ",
+                "meaning": "Ich liebe dich.",
+                "correct": true
+              },
+              {
+                "script": "我饿了。",
+                "romanization": "wǒ è le",
+                "meaning": "Ich habe Hunger.",
+                "correct": false
+              },
+              {
+                "script": "回头见。",
+                "romanization": "huí tóu jiàn",
+                "meaning": "Bis später.",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": "Morgen geht es weiter nach Shanghai."
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "zh-ch3",
+      "order": 3,
+      "title": "Unterwegs nach Shanghai",
+      "location": "Shanghai",
+      "emoji": "🚄",
+      "intro": "Bonus-Kapitel: Schaltet es mit eurem gemeinsamen Wochenziel frei.",
+      "unlock": {
+        "type": "weeklyGoal",
+        "chapterID": "zh-ch2"
+      },
+      "scenes": [
+        {
+          "id": "zh-ch3-s1",
+          "role": "A",
+          "title": "Am Bahnhof",
+          "narration": "Mit dem Schnellzug in den Süden geht es weiter. Am Schalter wartet eine lange Schlange.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag: Zwei Fahrkarten, bitte.",
+            "options": [
+              {
+                "script": "两张票。",
+                "romanization": "liǎng zhāng piào",
+                "meaning": "Zwei Fahrkarten, bitte.",
+                "correct": true
+              },
+              {
+                "script": "一杯咖啡。",
+                "romanization": "yì bēi kā fēi",
+                "meaning": "Ein Kaffee, bitte.",
+                "correct": false
+              },
+              {
+                "script": "十张票。",
+                "romanization": "shí zhāng piào",
+                "meaning": "Zehn Fahrkarten, bitte.",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "zh-ch3-s2",
+          "role": "B",
+          "title": "Fensterplatz",
+          "narration": "Draußen ziehen Felder und Dörfer vorbei. {A} schaut verträumt hinaus.",
+          "variants": [],
+          "task": {
+            "prompt": "Frag {A}: Bist du müde?",
+            "options": [
+              {
+                "script": "你累吗？",
+                "romanization": "nǐ lèi ma",
+                "meaning": "Bist du müde?",
+                "correct": true
+              },
+              {
+                "script": "你生气了吗？",
+                "romanization": "nǐ shēng qì le ma",
+                "meaning": "Bist du wütend?",
+                "correct": false
+              },
+              {
+                "script": "你在哪儿？",
+                "romanization": "nǐ zài nǎr",
+                "meaning": "Wo bist du?",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [
+            {
+              "id": "zh-ch3-s2-c1",
+              "text": "Ein Nickerchen an der Schulter des anderen",
+              "flag": "nap"
+            },
+            {
+              "id": "zh-ch3-s2-c2",
+              "text": "Zusammen ein paar Vokabeln üben",
+              "flag": "study"
+            }
+          ],
+          "outro": null
+        },
+        {
+          "id": "zh-ch3-s3",
+          "role": "A",
+          "title": "Ankunft in Shanghai",
+          "narration": "Der Zug rollt in Shanghai ein.",
+          "variants": [
+            {
+              "flag": "nap",
+              "narration": "Ausgeschlafen und Hand in Hand rollt ihr in Shanghai ein."
+            },
+            {
+              "flag": "study",
+              "narration": "Zwanzig neue Wörter später rollt der Zug in Shanghai ein – ihr seid bereit."
+            }
+          ],
+          "task": {
+            "prompt": "Sag: Wir sind da!",
+            "options": [
+              {
+                "script": "我们到了！",
+                "romanization": "wǒ men dào le",
+                "meaning": "Wir sind da!",
+                "correct": true
+              },
+              {
+                "script": "我们回家。",
+                "romanization": "wǒ men huí jiā",
+                "meaning": "Wir gehen nach Hause.",
+                "correct": false
+              },
+              {
+                "script": "我们在等。",
+                "romanization": "wǒ men zài děng",
+                "meaning": "Wir warten.",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "zh-ch3-s4",
+          "role": "B",
+          "title": "In einem Teehaus",
+          "narration": "Ein gemütlicher Ort zum Aufwärmen. Die Bedienung fragt, was ihr möchtet.",
+          "variants": [],
+          "task": {
+            "prompt": "Bestelle zwei Tee.",
+            "options": [
+              {
+                "script": "两杯茶。",
+                "romanization": "liǎng bēi chá",
+                "meaning": "Zwei Tee, bitte.",
+                "correct": true
+              },
+              {
+                "script": "两杯啤酒。",
+                "romanization": "liǎng bēi pí jiǔ",
+                "meaning": "Zwei Bier, bitte.",
+                "correct": false
+              },
+              {
+                "script": "买单。",
+                "romanization": "mǎi dān",
+                "meaning": "Die Rechnung, bitte.",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": "Was für ein Tag. Shanghai hat euch verzaubert."
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "zh-ch4",
+      "order": 4,
+      "title": "Ein Versprechen an den Westsee in Hangzhou",
+      "location": "den Westsee in Hangzhou",
+      "emoji": "🌸",
+      "intro": "Das Finale eurer ersten Reise.",
+      "unlock": {
+        "type": "afterChapter",
+        "chapterID": "zh-ch3"
+      },
+      "scenes": [
+        {
+          "id": "zh-ch4-s1",
+          "role": "A",
+          "title": "Am Wasser",
+          "narration": "Ihr steht am Ufer, der Himmel färbt sich koralle.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag: Wie schön!",
+            "options": [
+              {
+                "script": "真美！",
+                "romanization": "zhēn měi",
+                "meaning": "Wie schön!",
+                "correct": true
+              },
+              {
+                "script": "真贵！",
+                "romanization": "zhēn guì",
+                "meaning": "Wie teuer!",
+                "correct": false
+              },
+              {
+                "script": "真无聊！",
+                "romanization": "zhēn wú liáo",
+                "meaning": "Wie langweilig!",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "zh-ch4-s2",
+          "role": "B",
+          "title": "Ein Geschenk",
+          "narration": "{B} hat heimlich etwas besorgt und hält es hinter dem Rücken.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag: Das ist ein Geschenk für dich.",
+            "options": [
+              {
+                "script": "这是给你的礼物。",
+                "romanization": "zhè shì gěi nǐ de lǐ wù",
+                "meaning": "Das ist ein Geschenk für dich.",
+                "correct": true
+              },
+              {
+                "script": "这是我妈妈。",
+                "romanization": "zhè shì wǒ mā ma",
+                "meaning": "Das ist meine Mutter.",
+                "correct": false
+              },
+              {
+                "script": "太贵了。",
+                "romanization": "tài guì le",
+                "meaning": "Das ist zu teuer.",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [
+            {
+              "id": "zh-ch4-s2-c1",
+              "text": "Zusammen den Sonnenuntergang abwarten",
+              "flag": "sunset"
+            },
+            {
+              "id": "zh-ch4-s2-c2",
+              "text": "Barfuß am Ufer entlang laufen",
+              "flag": "walk"
+            }
+          ],
+          "outro": null
+        },
+        {
+          "id": "zh-ch4-s3",
+          "role": "A",
+          "title": "Goldene Stunde",
+          "narration": "Die Sonne sinkt.",
+          "variants": [
+            {
+              "flag": "sunset",
+              "narration": "Arm in Arm seht ihr zu, wie die Sonne ins Wasser sinkt."
+            },
+            {
+              "flag": "walk",
+              "narration": "Mit nassen Füßen und roten Wangen bleibt ihr stehen, als die Sonne sinkt."
+            }
+          ],
+          "task": {
+            "prompt": "Sag: Für immer zusammen.",
+            "options": [
+              {
+                "script": "永远在一起。",
+                "romanization": "yǒng yuǎn zài yì qǐ",
+                "meaning": "Für immer zusammen.",
+                "correct": true
+              },
+              {
+                "script": "明天见。",
+                "romanization": "míng tiān jiàn",
+                "meaning": "Bis morgen.",
+                "correct": false
+              },
+              {
+                "script": "我累了。",
+                "romanization": "wǒ lèi le",
+                "meaning": "Ich bin müde.",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "zh-ch4-s4",
+          "role": "B",
+          "title": "Versprochen",
+          "narration": "Der Himmel leuchtet koralle, dann tiefblau. Ein Moment, der bleibt.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag: Ich verspreche es.",
+            "options": [
+              {
+                "script": "我保证。",
+                "romanization": "wǒ bǎo zhèng",
+                "meaning": "Ich verspreche es.",
+                "correct": true
+              },
+              {
+                "script": "我不知道。",
+                "romanization": "wǒ bù zhī dào",
+                "meaning": "Ich weiß nicht.",
+                "correct": false
+              },
+              {
+                "script": "请再说一次。",
+                "romanization": "qǐng zài shuō yí cì",
+                "meaning": "Noch einmal, bitte.",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": "Eure erste Reise ist geschafft – Fortsetzung folgt."
+        }
+      ],
+      "reviewed": false
+    }
+  ]
+}

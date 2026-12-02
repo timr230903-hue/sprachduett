@@ -1,0 +1,23 @@
+{
+  "id": "zh-de",
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "language": "zh",
+  "languageName": "Chinesisch",
+  "locale": "zh-CN",
+  "sourceLanguage": "de",
+  "romanization": "Pinyin",
+  "toneSystem": "mandarin",
+  "hasTones": true,
+  "hasScript": true,
+  "scriptName": "Hanzi",
+  "files": {
+    "words": "words.json",
+    "sentences": "sentences.json",
+    "units": "units.json",
+    "story": "story.json",
+    "tones": "tones.json",
+    "script": "script.json"
+  },
+  "reviewed": false
+}

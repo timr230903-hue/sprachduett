@@ -67,7 +67,8 @@ struct DuettWidgetView: View {
                 Image(systemName: "heart.fill").foregroundStyle(Color("Coral"))
                 Text("\(s.coupleStreak)").font(.system(size: 34, weight: .bold, design: .rounded)).foregroundStyle(Color("Ink"))
             }
-            Text(s.partnerName == nil ? "Deine Serie" : "Paar-Serie").font(.caption2).foregroundStyle(Color("InkSoft"))
+            Text("\(s.languageFlag ?? "") \(s.partnerName == nil ? "Deine Serie" : "Paar-Serie")")
+                .font(.caption2).foregroundStyle(Color("InkSoft"))
             HStack(spacing: 10) {
                 person(name: s.myName, learned: s.meLearnedToday, streak: s.myStreak, tint: Color("Coral"))
                 if let partner = s.partnerName {
@@ -82,7 +83,7 @@ struct DuettWidgetView: View {
             VStack(spacing: 4) {
                 Image(systemName: "heart.fill").font(.title).foregroundStyle(Color("Coral"))
                 Text("\(s.coupleStreak)").font(.system(size: 40, weight: .bold, design: .rounded)).foregroundStyle(Color("Ink"))
-                Text("Paar-Serie").font(.caption).foregroundStyle(Color("InkSoft"))
+                Text("\(s.languageFlag ?? "") Paar-Serie").font(.caption).foregroundStyle(Color("InkSoft"))
             }
             Divider()
             VStack(alignment: .leading, spacing: 10) {

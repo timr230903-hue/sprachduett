@@ -21,7 +21,8 @@ import unicodedata
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "Content"
 SCHEMA_DIR = CONTENT / "schema"
-TONES = ["mid", "low", "falling", "high", "rising"]
+TONES = ["mid", "low", "falling", "high", "rising", "level", "dipping", "neutral"]
+MANDARIN = {"\u0304": "level", "\u0301": "rising", "\u030c": "dipping", "\u0300": "falling"}
 KINDS = ["flashcard", "multipleChoice", "listenSelect", "wordOrder", "scriptRecognition",
          "toneDiscrimination", "cloze", "speakRepeat"]
 MARKS = {"̀": "low", "̂": "falling", "́": "high", "̌": "rising"}
@@ -49,11 +50,12 @@ SCHEMAS = {
         "id": ID, "schemaVersion": {"type": "integer", "minimum": 1},
         "version": {"type": "string", "pattern": r"^\d+\.\d+\.\d+$"},
         "language": TEXT, "languageName": TEXT, "locale": TEXT, "sourceLanguage": TEXT, "romanization": TEXT,
-        "hasTones": {"type": "boolean"}, "hasScript": {"type": "boolean"}, "scriptName": OPT_TEXT,
+        "toneSystem": {"enum": ["thai", "mandarin", None]}, "hasTones": {"type": "boolean"}, "hasScript": {"type": "boolean"}, "scriptName": OPT_TEXT,
         "files": obj({"words": TEXT, "sentences": TEXT, "units": TEXT, "story": TEXT,
                       "tones": OPT_TEXT, "script": OPT_TEXT}, ["words", "sentences", "units", "story"]),
         "reviewed": {"type": "boolean"},
-    }),
+    }, ["id", "schemaVersion", "version", "language", "languageName", "locale", "sourceLanguage", "romanization",
+        "hasTones", "hasScript", "files", "reviewed"]),
     "words": wrap("words", obj({
         "id": ID, "script": TEXT, "romanization": TEXT,
         "tones": {"type": "array", "items": {"enum": TONES}},
@@ -86,7 +88,7 @@ SCHEMAS = {
         })},
     }),
     "script": wrap("characters", obj({
-        "id": ID, "character": TEXT, "name": TEXT, "kind": {"enum": ["consonant", "vowel", "toneMark"]},
+        "id": ID, "character": TEXT, "name": TEXT, "kind": {"enum": ["consonant", "vowel", "toneMark", "letter", "character"]},
         "consonantClass": {"enum": ["low", "middle", "high", None]}, "sound": TEXT, "hint": TEXT,
     })),
     "story": wrap("chapters", obj({
@@ -147,16 +149,18 @@ def dupes(ids, kind, where, rep):
     return seen
 
 
-def syllable_tones(roman):
+def syllable_tones(roman, system=None):
+    marks = MANDARIN if system == "mandarin" else MARKS
+    default = "neutral" if system == "mandarin" else "mid"
     out = []
     for part in roman.replace("-", " ").split():
         part = part.strip("?!.,…")
         if not any(c.isalpha() for c in part):
             continue
-        tone = "mid"
+        tone = default
         for ch in unicodedata.normalize("NFD", part):
-            if ch in MARKS:
-                tone = MARKS[ch]
+            if ch in marks:
+                tone = marks[ch]
                 break
         out.append(tone)
     return out
@@ -204,7 +208,9 @@ def validate_pack(entry, rep):
     scripts = {}
     for w in words:
         wid = w.get("id")
-        expected = syllable_tones(w.get("romanization", ""))
+        expected = syllable_tones(w.get("romanization", ""), manifest.get("toneSystem"))
+        if not manifest.get("hasTones") and w.get("tones"):
+            rep.error(f"{where}/words {wid}", "Töne angegeben, obwohl das Pack keine Töne hat")
         if manifest.get("hasTones") and expected != w.get("tones"):
             rep.error(f"{where}/words {wid}", f"Töne {w.get('tones')} passen nicht zur Umschrift „{w.get('romanization')}“ ({expected})")
         key = (w.get("script"), w.get("meaning"))
@@ -215,7 +221,8 @@ def validate_pack(entry, rep):
     for s in sentences:
         sid = s.get("id")
         tokens = s.get("tokens", [])
-        if "".join(t.get("script", "") for t in tokens) != s.get("script"):
+        joined = [sep.join(t.get("script", "") for t in tokens) for sep in ("", " ")]
+        if s.get("script") not in joined:
             rep.error(f"{where}/sentences {sid}", "Schrift ≠ Verkettung der Tokens")
         if " ".join(t.get("romanization", "") for t in tokens) != s.get("romanization"):
             rep.error(f"{where}/sentences {sid}", "Umschrift ≠ Tokens mit Leerzeichen")
@@ -246,7 +253,7 @@ def validate_pack(entry, rep):
                     rep.error(f"{where}/tones {t.get('id')}", f"unbekannte Wort-ID {ref}")
         for p in data["tones"].get("minimalPairs", []):
             for item in p.get("items", []):
-                if syllable_tones(item.get("romanization", "")) != [item.get("tone")]:
+                if syllable_tones(item.get("romanization", ""), manifest.get("toneSystem")) != [item.get("tone")]:
                     rep.error(f"{where}/tones {p.get('id')}", f"Ton von {item.get('romanization')} ≠ {item.get('tone')}")
 
     flags_so_far = set()

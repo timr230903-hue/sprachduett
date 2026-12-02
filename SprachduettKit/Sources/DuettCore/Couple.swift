@@ -5,9 +5,20 @@ import Foundation
 public typealias CoupleRole = StoryRole
 
 /// Öffentlicher Stand einer Person, wie er im `Member`-Record geteilt wird.
+/// Content-Pack, das vor der Mehrsprachigkeit implizit galt (Records ohne packID).
+public let legacyPackID = "th-de"
+
+/// CloudKit-recordName-Suffix je Sprache. Thai behält die alten Namen.
+func packSuffix(_ packID: String?) -> String {
+    guard let packID, packID != legacyPackID else { return "" }
+    return "-\(packID)"
+}
+
 public struct MemberSnapshot: Codable, Sendable, Hashable, Identifiable {
-    public var id: String { memberID }
+    public var id: String { recordName }
     public var memberID: String
+    /// Sprache, zu der dieser Lernstand gehört (nil = Thai, Altbestand).
+    public var packID: String?
     public var role: CoupleRole
     public var displayName: String
     public var avatar: String
@@ -25,8 +36,9 @@ public struct MemberSnapshot: Codable, Sendable, Hashable, Identifiable {
     public init(memberID: String, role: CoupleRole, displayName: String, avatar: String, dailyGoalMinutes: Int,
                 totalXP: Int = 0, weekKey: String, weekXP: Int = 0, streak: Int = 0, lastActiveDay: String? = nil,
                 activeDays: [String] = [], lessonsCompleted: Int = 0, handicapEnabled: Bool = false,
-                updatedAt: Date = .now) {
+                updatedAt: Date = .now, packID: String? = nil) {
         self.memberID = memberID
+        self.packID = packID
         self.role = role
         self.displayName = displayName
         self.avatar = avatar
@@ -40,6 +52,16 @@ public struct MemberSnapshot: Codable, Sendable, Hashable, Identifiable {
         self.lessonsCompleted = lessonsCompleted
         self.handicapEnabled = handicapEnabled
         self.updatedAt = updatedAt
+    }
+
+    public var pack: String { packID ?? legacyPackID }
+    public var recordName: String { "member-\(memberID)\(packSuffix(packID))" }
+
+    /// Gleiche Person, aber ohne Lernstand (für eine Sprache, die sie noch nicht begonnen hat).
+    public func emptied(for packID: String, weekKey: String) -> MemberSnapshot {
+        MemberSnapshot(memberID: memberID, role: role, displayName: displayName, avatar: avatar,
+                       dailyGoalMinutes: dailyGoalMinutes, weekKey: weekKey, handicapEnabled: handicapEnabled,
+                       updatedAt: updatedAt, packID: packID)
     }
 
     public var activeDaySet: Set<DayKey> { Set(activeDays.map(DayKey.init(rawValue:))) }
@@ -58,8 +80,11 @@ public struct DuelRecord: Codable, Sendable, Hashable, Identifiable {
     public var packVersion: String
     public var lessonIDs: [String]
     public var createdAt: Date
+    public var packID: String?
 
-    public init(duelID: String, createdBy: String, seed: UInt64, packVersion: String, lessonIDs: [String], createdAt: Date) {
+    public init(duelID: String, createdBy: String, seed: UInt64, packVersion: String, lessonIDs: [String], createdAt: Date,
+                packID: String? = nil) {
+        self.packID = packID
         self.duelID = duelID
         self.createdBy = createdBy
         self.seed = seed
@@ -91,14 +116,19 @@ public struct DuelResultRecord: Codable, Sendable, Hashable, Identifiable {
 }
 
 public struct StoryTurnRecord: Codable, Sendable, Hashable, Identifiable {
-    public var id: String { "\(chapterID)-\(sceneID)" }
+    public var id: String { recordName }
+    public var recordName: String { "story\(packSuffix(packID))-\(chapterID)-\(sceneID)" }
+    public var pack: String { packID ?? legacyPackID }
+    public var packID: String?
     public var chapterID: String
     public var sceneID: String
     public var memberID: String
     public var choiceID: String?
     public var completedAt: Date
 
-    public init(chapterID: String, sceneID: String, memberID: String, choiceID: String?, completedAt: Date) {
+    public init(chapterID: String, sceneID: String, memberID: String, choiceID: String?, completedAt: Date,
+                packID: String? = nil) {
+        self.packID = packID
         self.chapterID = chapterID
         self.sceneID = sceneID
         self.memberID = memberID
@@ -150,9 +180,23 @@ public struct CoupleSnapshot: Codable, Sendable, Hashable {
     public func member(_ id: String) -> MemberSnapshot? { members.first { $0.memberID == id } }
     public func partner(of id: String) -> MemberSnapshot? { members.first { $0.memberID != id } }
 
+    public func member(_ id: String, packID: String) -> MemberSnapshot? {
+        members.first { $0.memberID == id && $0.pack == packID }
+    }
+
+    /// Partner in dieser Sprache. Hat er sie noch nicht begonnen: gleiche Person mit leerem Lernstand.
+    public func partner(of id: String, packID: String, weekKey: String) -> MemberSnapshot? {
+        if let m = members.first(where: { $0.memberID != id && $0.pack == packID }) { return m }
+        return members.filter { $0.memberID != id }.max { $0.updatedAt < $1.updatedAt }?
+            .emptied(for: packID, weekKey: weekKey)
+    }
+
+    public func duels(packID: String) -> [DuelRecord] { duels.filter { ($0.packID ?? legacyPackID) == packID } }
+    public func storyTurns(packID: String) -> [StoryTurnRecord] { storyTurns.filter { $0.pack == packID } }
+
     /// Fügt Records ein oder ersetzt sie (gleiche ID). Neuere `updatedAt` gewinnt bei Members.
     public mutating func upsert(member m: MemberSnapshot) {
-        if let i = members.firstIndex(where: { $0.memberID == m.memberID }) {
+        if let i = members.firstIndex(where: { $0.recordName == m.recordName }) {
             if members[i].updatedAt <= m.updatedAt { members[i] = m }
         } else {
             members.append(m)
@@ -171,7 +215,7 @@ public struct CoupleSnapshot: Codable, Sendable, Hashable {
     }
 
     public mutating func upsert(turn t: StoryTurnRecord) {
-        storyTurns.removeAll { $0.id == t.id }
+        storyTurns.removeAll { $0.recordName == t.recordName }
         storyTurns.append(t)
         storyTurns.sort { $0.completedAt < $1.completedAt }
     }
@@ -185,10 +229,10 @@ public struct CoupleSnapshot: Codable, Sendable, Hashable {
 
     /// Entfernt einen Record anhand des CloudKit-recordName.
     public mutating func remove(recordName: String) {
-        members.removeAll { "member-\($0.memberID)" == recordName }
+        members.removeAll { $0.recordName == recordName }
         duels.removeAll { "duel-\($0.duelID)" == recordName }
         duelResults.removeAll { "duelresult-\($0.duelID)-\($0.memberID)" == recordName }
-        storyTurns.removeAll { "story-\($0.chapterID)-\($0.sceneID)" == recordName }
+        storyTurns.removeAll { $0.recordName == recordName }
         nudges.removeAll { "nudge-\($0.id)" == recordName }
     }
 }

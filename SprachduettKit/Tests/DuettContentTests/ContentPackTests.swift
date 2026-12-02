@@ -155,3 +155,51 @@ struct ExerciseGeneratorTests {
         #expect(ex.contains { $0.kind == .wordOrder })
     }
 }
+
+@Suite("Alle Sprachpakete")
+struct AllPacksTests {
+    static let packIDs = ["th-de", "ru-de", "en-de", "zh-de"]
+
+    @Test(arguments: packIDs)
+    func packLoadsAndGenerates(_ id: String) throws {
+        let pack = try ContentLoader.load(root: Fixture.contentRoot, packID: id)
+        #expect(pack.manifest.id == id)
+        #expect(pack.units.count >= 10)
+        #expect(pack.chapters.count >= 4)
+        let generator = ExerciseGenerator(pack: pack)
+        for lesson in pack.allLessons {
+            #expect(lesson.wordIDs.allSatisfy { pack.word($0) != nil }, "\(lesson.id)")
+            let ex = generator.lesson(lesson, seed: 9, speechAvailable: false)
+            #expect(ex.filter(\.isScored).count >= 3, "\(lesson.id)")
+            if !pack.manifest.hasScript { #expect(!ex.contains { $0.kind == .scriptRecognition }) }
+            if !pack.manifest.hasTones { #expect(!ex.contains { $0.kind == .toneDiscrimination }) }
+        }
+        let duel = generator.duel(lessonIDs: pack.allLessons.prefix(4).map(\.id), seed: 5)
+        #expect(duel == ExerciseGenerator(pack: pack).duel(lessonIDs: pack.allLessons.prefix(4).map(\.id), seed: 5))
+    }
+
+    @Test func indexListsAllPacks() throws {
+        let index = try ContentLoader.index(at: Fixture.contentRoot)
+        #expect(index.packs.map(\.id) == Self.packIDs)
+    }
+
+    @Test func mandarinTonesFromPinyin() throws {
+        #expect(Romanization.tones(of: "nǐ hǎo ma", system: "mandarin") == [.dipping, .dipping, .neutral])
+        #expect(Romanization.tones(of: "xiè xie", system: "mandarin") == [.falling, .neutral])
+        #expect(Romanization.tones(of: "lǜ sè", system: "mandarin") == [.falling, .falling])
+        let zh = try ContentLoader.load(root: Fixture.contentRoot, packID: "zh-de")
+        for w in zh.words {
+            #expect(Romanization.tones(of: w.romanization, system: "mandarin") == w.tones, "\(w.id)")
+        }
+    }
+
+    @Test func toneExercisesUsePackToneSystem() throws {
+        let zh = try ContentLoader.load(root: Fixture.contentRoot, packID: "zh-de")
+        let gen = ExerciseGenerator(pack: zh)
+        var rng = SeededRandom(seed: 1)
+        let word = try #require(zh.words.first { $0.tones.count == 1 && $0.tones[0] != .neutral })
+        let ex = try #require(gen.wordExercise(.toneDiscrimination, word: word, reverse: false, rng: &rng))
+        guard case .choice(let q) = ex.payload else { Issue.record("Auswahlfrage erwartet"); return }
+        #expect(q.options.allSatisfy { Tone.mandarin.contains($0.tone ?? .mid) })
+    }
+}

@@ -7,6 +7,24 @@
       "path": "th",
       "title": "Thailändisch",
       "flag": "🇹🇭"
+    },
+    {
+      "id": "ru-de",
+      "path": "ru",
+      "title": "Russisch",
+      "flag": "🇷🇺"
+    },
+    {
+      "id": "en-de",
+      "path": "en",
+      "title": "Englisch",
+      "flag": "🇬🇧"
+    },
+    {
+      "id": "zh-de",
+      "path": "zh",
+      "title": "Chinesisch",
+      "flag": "🇨🇳"
     }
   ]
 }

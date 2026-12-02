@@ -8,11 +8,10 @@ struct SprachduettApp: App {
     @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
     @Environment(\.scenePhase) private var scenePhase
     @State private var model: AppModel?
-    private let container: ModelContainer
+    @State private var contentMissing = false
     private let config = LaunchConfig.current()
 
     init() {
-        container = PersistenceSchema.makeContainer(inMemory: config.isUITest)
         if config.isUITest {
             UIView.setAnimationsEnabled(false)
         }
@@ -24,19 +23,21 @@ struct SprachduettApp: App {
                 if let model {
                     RootView()
                         .environment(model)
-                } else if let pack = ContentService.loadDefaultPack() {
+                } else if contentMissing {
+                    ContentUnavailableView("Inhalte fehlen", systemImage: "exclamationmark.triangle",
+                                           description: Text("Das Sprachpaket konnte nicht geladen werden."))
+                } else {
                     LaunchView()
                         .onAppear {
-                            let m = AppModel(config: config, container: container, pack: pack)
+                            guard let m = AppModel.make(config: config) else {
+                                contentMissing = true
+                                return
+                            }
                             model = m
                             m.onLaunch()
                         }
-                } else {
-                    ContentUnavailableView("Inhalte fehlen", systemImage: "exclamationmark.triangle",
-                                           description: Text("Das Sprachpaket konnte nicht geladen werden."))
                 }
             }
-            .modelContainer(container)
             .tint(Theme.coral)
         }
         .onChange(of: scenePhase) { _, phase in

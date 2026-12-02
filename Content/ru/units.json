@@ -1,0 +1,1257 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "id": "ru-u01",
+      "order": 1,
+      "title": "Begrüßung",
+      "subtitle": "Hallo, danke, wie geht's?",
+      "icon": "hand.wave.fill",
+      "color": "coral",
+      "lessons": [
+        {
+          "id": "ru-u01-l1",
+          "title": "Hallo!",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-hallo",
+            "w-ru-guten_tag",
+            "w-ru-danke",
+            "w-ru-bitte"
+          ],
+          "sentenceIDs": [
+            "s-ru-u01-01"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u01-l2",
+          "title": "Danke & Bitte",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-gern",
+            "w-ru-ja",
+            "w-ru-nein",
+            "w-ru-entschuldigung"
+          ],
+          "sentenceIDs": [
+            "s-ru-u01-02"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u01-l3",
+          "title": "Ja & Nein",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-wie_gehts",
+            "w-ru-gut",
+            "w-ru-sehr_gut",
+            "w-ru-nicht_schlecht"
+          ],
+          "sentenceIDs": [
+            "s-ru-u01-03"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u01-l4",
+          "title": "Wie geht's?",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-guten_morgen",
+            "w-ru-guten_abend",
+            "w-ru-gute_nacht",
+            "w-ru-tschuess"
+          ],
+          "sentenceIDs": [
+            "s-ru-u01-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u01-l5",
+          "title": "Tschüss",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-auf_wiedersehen",
+            "w-ru-bis_spaeter",
+            "w-ru-willkommen",
+            "w-ru-okay"
+          ],
+          "sentenceIDs": [
+            "s-ru-u01-05"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru-u02",
+      "order": 2,
+      "title": "Wer bist du?",
+      "subtitle": "Ich, du, woher und welche Sprache",
+      "icon": "person.2.fill",
+      "color": "lagoon",
+      "lessons": [
+        {
+          "id": "ru-u02-l1",
+          "title": "Ich & du",
+          "minutes": 4,
+          "wordIDs": [
+            "w-ru-ich",
+            "w-ru-du",
+            "w-ru-sie_hoeflich",
+            "w-ru-er",
+            "w-ru-sie"
+          ],
+          "sentenceIDs": [
+            "s-ru-u02-01"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u02-l2",
+          "title": "Er, sie, wir",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-wir",
+            "w-ru-sie_plural",
+            "w-ru-name",
+            "w-ru-heissen"
+          ],
+          "sentenceIDs": [
+            "s-ru-u02-02"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u02-l3",
+          "title": "Name & Herkunft",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-woher",
+            "w-ru-deutschland",
+            "w-ru-deutsch",
+            "w-ru-land"
+          ],
+          "sentenceIDs": [
+            "s-ru-u02-03"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u02-l4",
+          "title": "Sprachen",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-stadt",
+            "w-ru-sprache",
+            "w-ru-sprechen",
+            "w-ru-verstehen"
+          ],
+          "sentenceIDs": [
+            "s-ru-u02-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u02-l5",
+          "title": "Verstehen",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-nicht_verstehen",
+            "w-ru-langsam",
+            "w-ru-noch_einmal",
+            "w-ru-freund"
+          ],
+          "sentenceIDs": [
+            "s-ru-u02-05"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru-u03",
+      "order": 3,
+      "title": "Zahlen",
+      "subtitle": "Zählen und bezahlen",
+      "icon": "number",
+      "color": "sunset",
+      "lessons": [
+        {
+          "id": "ru-u03-l1",
+          "title": "Null bis drei",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-null",
+            "w-ru-eins",
+            "w-ru-zwei",
+            "w-ru-drei"
+          ],
+          "sentenceIDs": [
+            "s-ru-u03-01"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u03-l2",
+          "title": "Vier bis sieben",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-vier",
+            "w-ru-fuenf",
+            "w-ru-sechs",
+            "w-ru-sieben"
+          ],
+          "sentenceIDs": [
+            "s-ru-u03-02"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u03-l3",
+          "title": "Acht bis zehn",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-acht",
+            "w-ru-neun",
+            "w-ru-zehn",
+            "w-ru-zwanzig"
+          ],
+          "sentenceIDs": [
+            "s-ru-u03-03"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u03-l4",
+          "title": "Große Zahlen",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-hundert",
+            "w-ru-tausend",
+            "w-ru-wie_viel",
+            "w-ru-geld"
+          ],
+          "sentenceIDs": [
+            "s-ru-u03-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u03-l5",
+          "title": "Wie viel?",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-kosten",
+            "w-ru-zahl",
+            "w-ru-erste",
+            "w-ru-halb"
+          ],
+          "sentenceIDs": [
+            "s-ru-u03-01"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru-u04",
+      "order": 4,
+      "title": "Essen & Trinken",
+      "subtitle": "Im Café und Restaurant",
+      "icon": "fork.knife",
+      "color": "coral",
+      "lessons": [
+        {
+          "id": "ru-u04-l1",
+          "title": "Getränke",
+          "minutes": 4,
+          "wordIDs": [
+            "w-ru-wasser",
+            "w-ru-kaffee",
+            "w-ru-tee",
+            "w-ru-bier",
+            "w-ru-wein"
+          ],
+          "sentenceIDs": [
+            "s-ru-u04-01"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u04-l2",
+          "title": "Grundnahrung",
+          "minutes": 4,
+          "wordIDs": [
+            "w-ru-milch",
+            "w-ru-saft",
+            "w-ru-brot",
+            "w-ru-reis",
+            "w-ru-fleisch"
+          ],
+          "sentenceIDs": [
+            "s-ru-u04-02"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u04-l3",
+          "title": "Im Restaurant",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-fisch",
+            "w-ru-gemuese",
+            "w-ru-obst",
+            "w-ru-suppe"
+          ],
+          "sentenceIDs": [
+            "s-ru-u04-03"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u04-l4",
+          "title": "Wie schmeckt's?",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-speisekarte",
+            "w-ru-rechnung",
+            "w-ru-lecker",
+            "w-ru-scharf"
+          ],
+          "sentenceIDs": [
+            "s-ru-u04-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u04-l5",
+          "title": "Hunger & Durst",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-suess",
+            "w-ru-hunger",
+            "w-ru-durst",
+            "w-ru-restaurant"
+          ],
+          "sentenceIDs": [
+            "s-ru-u04-05"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru-u05",
+      "order": 5,
+      "title": "Familie",
+      "subtitle": "Eltern, Geschwister, Kinder",
+      "icon": "figure.2.and.child.holdinghands",
+      "color": "orchid",
+      "lessons": [
+        {
+          "id": "ru-u05-l1",
+          "title": "Eltern",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-familie",
+            "w-ru-mutter",
+            "w-ru-vater",
+            "w-ru-eltern"
+          ],
+          "sentenceIDs": [
+            "s-ru-u05-01"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u05-l2",
+          "title": "Geschwister",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-bruder",
+            "w-ru-schwester",
+            "w-ru-kind",
+            "w-ru-sohn"
+          ],
+          "sentenceIDs": [
+            "s-ru-u05-02"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u05-l3",
+          "title": "Kinder",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-tochter",
+            "w-ru-oma",
+            "w-ru-opa",
+            "w-ru-ehemann"
+          ],
+          "sentenceIDs": [
+            "s-ru-u05-03"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u05-l4",
+          "title": "Großeltern",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-ehefrau",
+            "w-ru-onkel",
+            "w-ru-tante"
+          ],
+          "sentenceIDs": [
+            "s-ru-u05-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u05-l5",
+          "title": "Ehe & Verwandte",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-baby",
+            "w-ru-verwandte",
+            "w-ru-alter"
+          ],
+          "sentenceIDs": [
+            "s-ru-u05-01"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru-u06",
+      "order": 6,
+      "title": "Gefühle",
+      "subtitle": "Wie es euch geht",
+      "icon": "face.smiling.inverse",
+      "color": "sunset",
+      "lessons": [
+        {
+          "id": "ru-u06-l1",
+          "title": "Froh & traurig",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-froh",
+            "w-ru-gluecklich",
+            "w-ru-traurig",
+            "w-ru-muede"
+          ],
+          "sentenceIDs": [
+            "s-ru-u06-01"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u06-l2",
+          "title": "Müde & wach",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-schlaefrig",
+            "w-ru-wuetend",
+            "w-ru-angst",
+            "w-ru-aufgeregt"
+          ],
+          "sentenceIDs": [
+            "s-ru-u06-02"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u06-l3",
+          "title": "Angst & Mut",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-nervoes",
+            "w-ru-gelangweilt",
+            "w-ru-ueberrascht",
+            "w-ru-ruhig"
+          ],
+          "sentenceIDs": [
+            "s-ru-u06-03"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u06-l4",
+          "title": "Aufgeregt",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-gestresst",
+            "w-ru-stolz",
+            "w-ru-einsam"
+          ],
+          "sentenceIDs": [
+            "s-ru-u06-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u06-l5",
+          "title": "Wie fühlst du dich?",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-lachen",
+            "w-ru-weinen",
+            "w-ru-gefuehl"
+          ],
+          "sentenceIDs": [
+            "s-ru-u06-01"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru-u07",
+      "order": 7,
+      "title": "Unterwegs",
+      "subtitle": "Bahn, Taxi und der Weg",
+      "icon": "tram.fill",
+      "color": "lagoon",
+      "lessons": [
+        {
+          "id": "ru-u07-l1",
+          "title": "Verkehrsmittel",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-bahnhof",
+            "w-ru-flughafen",
+            "w-ru-taxi",
+            "w-ru-bus"
+          ],
+          "sentenceIDs": [
+            "s-ru-u07-01"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u07-l2",
+          "title": "Bahnhof & Flughafen",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-zug",
+            "w-ru-ubahn",
+            "w-ru-flugzeug",
+            "w-ru-ticket"
+          ],
+          "sentenceIDs": [
+            "s-ru-u07-02"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u07-l3",
+          "title": "Links & rechts",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-hotel",
+            "w-ru-links",
+            "w-ru-rechts",
+            "w-ru-geradeaus"
+          ],
+          "sentenceIDs": [
+            "s-ru-u07-03"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u07-l4",
+          "title": "Nah & weit",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-nah",
+            "w-ru-weit",
+            "w-ru-wo",
+            "w-ru-hier"
+          ],
+          "sentenceIDs": [
+            "s-ru-u07-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u07-l5",
+          "title": "Wo ist …?",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-dort",
+            "w-ru-strasse",
+            "w-ru-karte",
+            "w-ru-toilette"
+          ],
+          "sentenceIDs": [
+            "s-ru-u07-05"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru-u08",
+      "order": 8,
+      "title": "Liebe & Alltag als Paar",
+      "subtitle": "Zärtlich, zusammen, zuhause",
+      "icon": "heart.fill",
+      "color": "coral",
+      "lessons": [
+        {
+          "id": "ru-u08-l1",
+          "title": "Ich liebe dich",
+          "minutes": 4,
+          "wordIDs": [
+            "w-ru-ich_liebe_dich",
+            "w-ru-schatz",
+            "w-ru-lieben",
+            "w-ru-liebe",
+            "w-ru-vermissen"
+          ],
+          "sentenceIDs": [
+            "s-ru-u08-01"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u08-l2",
+          "title": "Nähe",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-kuss",
+            "w-ru-umarmen",
+            "w-ru-herz",
+            "w-ru-zusammen"
+          ],
+          "sentenceIDs": [
+            "s-ru-u08-02"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u08-l3",
+          "title": "Zusammen",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-huebsch",
+            "w-ru-suess_niedlich",
+            "w-ru-verabredung",
+            "w-ru-geschenk"
+          ],
+          "sentenceIDs": [
+            "s-ru-u08-03"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u08-l4",
+          "title": "Verabredung",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-heiraten",
+            "w-ru-fuer_immer",
+            "w-ru-versprechen",
+            "w-ru-geburtstag"
+          ],
+          "sentenceIDs": [
+            "s-ru-u08-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u08-l5",
+          "title": "Für immer",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-zuhause",
+            "w-ru-kochen",
+            "w-ru-film",
+            "w-ru-du_fehlst"
+          ],
+          "sentenceIDs": [
+            "s-ru-u08-05"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru-u09",
+      "order": 9,
+      "title": "Einkaufen",
+      "subtitle": "Laden, Markt und Farben",
+      "icon": "bag.fill",
+      "color": "sunset",
+      "lessons": [
+        {
+          "id": "ru-u09-l1",
+          "title": "Kaufen",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-kaufen",
+            "w-ru-verkaufen",
+            "w-ru-laden",
+            "w-ru-markt"
+          ],
+          "sentenceIDs": [
+            "s-ru-u09-01"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u09-l2",
+          "title": "Teuer & billig",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-teuer",
+            "w-ru-billig",
+            "w-ru-kleidung",
+            "w-ru-schuhe"
+          ],
+          "sentenceIDs": [
+            "s-ru-u09-02"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u09-l3",
+          "title": "Kleidung",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-tasche",
+            "w-ru-groesse",
+            "w-ru-gross",
+            "w-ru-klein"
+          ],
+          "sentenceIDs": [
+            "s-ru-u09-03"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u09-l4",
+          "title": "Farben",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-farbe",
+            "w-ru-rot",
+            "w-ru-blau",
+            "w-ru-gruen"
+          ],
+          "sentenceIDs": [
+            "s-ru-u09-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u09-l5",
+          "title": "Größe",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-gelb",
+            "w-ru-weiss",
+            "w-ru-schwarz",
+            "w-ru-anprobieren"
+          ],
+          "sentenceIDs": [
+            "s-ru-u09-01"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru-u10",
+      "order": 10,
+      "title": "Zeit & Alltag",
+      "subtitle": "Heute, morgen und was wir tun",
+      "icon": "clock.fill",
+      "color": "deepblue",
+      "lessons": [
+        {
+          "id": "ru-u10-l1",
+          "title": "Heute & morgen",
+          "minutes": 4,
+          "wordIDs": [
+            "w-ru-heute",
+            "w-ru-morgen",
+            "w-ru-gestern",
+            "w-ru-jetzt",
+            "w-ru-spaeter"
+          ],
+          "sentenceIDs": [
+            "s-ru-u10-01"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u10-l2",
+          "title": "Tag & Woche",
+          "minutes": 4,
+          "wordIDs": [
+            "w-ru-tag",
+            "w-ru-woche",
+            "w-ru-monat",
+            "w-ru-jahr",
+            "w-ru-zeit"
+          ],
+          "sentenceIDs": [
+            "s-ru-u10-02"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u10-l3",
+          "title": "Uhrzeit",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-uhr",
+            "w-ru-morgens",
+            "w-ru-abends",
+            "w-ru-arbeiten"
+          ],
+          "sentenceIDs": [
+            "s-ru-u10-03"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u10-l4",
+          "title": "Alltag",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-schlafen",
+            "w-ru-essen_v",
+            "w-ru-trinken_v",
+            "w-ru-gehen"
+          ],
+          "sentenceIDs": [
+            "s-ru-u10-04"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        },
+        {
+          "id": "ru-u10-l5",
+          "title": "Tun & lassen",
+          "minutes": 3,
+          "wordIDs": [
+            "w-ru-kommen",
+            "w-ru-lernen",
+            "w-ru-warten",
+            "w-ru-helfen"
+          ],
+          "sentenceIDs": [
+            "s-ru-u10-01"
+          ],
+          "exerciseTypes": [
+            "flashcard",
+            "multipleChoice",
+            "listenSelect",
+            "scriptRecognition",
+            "wordOrder",
+            "cloze",
+            "speakRepeat"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "characters": [
+    {
+      "id": "ch-zh-yi",
+      "character": "一",
+      "name": "yī",
+      "kind": "character",
+      "consonantClass": null,
+      "sound": "yī",
+      "hint": "eins – ein Strich"
+    },
+    {
+      "id": "ch-zh-er",
+      "character": "二",
+      "name": "èr",
+      "kind": "character",
+      "consonantClass": null,
+      "sound": "èr",
+      "hint": "zwei – zwei Striche"
+    },
+    {
+      "id": "ch-zh-san",
+      "character": "三",
+      "name": "sān",
+      "kind": "character",
+      "consonantClass": null,
+      "sound": "sān",
+      "hint": "drei – drei Striche"
+    },
+    {
+      "id": "ch-zh-ren",
+      "character": "人",
+      "name": "rén",
+      "kind": "character",
+      "consonantClass": null,
+      "sound": "rén",
+      "hint": "Mensch – zwei Beine"
+    },
+    {
+      "id": "ch-zh-da",
+      "character": "大",
+      "name": "dà",
+      "kind": "character",
+      "consonantClass": null,
+      "sound": "dà",
+      "hint": "groß – ein Mensch mit ausgebreiteten Armen"
+    },
+    {
+      "id": "ch-zh-xiao",
+      "character": "小",
+      "name": "xiǎo",
+      "kind": "character",
+      "consonantClass": null,
+      "sound": "xiǎo",
+      "hint": "klein"
+    },
+    {
+      "id": "ch-zh-kou",
+      "character": "口",
+      "name": "kǒu",
+      "kind": "character",
+      "consonantClass": null,
+      "sound": "kǒu",
+      "hint": "Mund – ein Viereck"
+    },
+    {
+      "id": "ch-zh-ri",
+      "character": "日",
+      "name": "rì",
+      "kind": "character",
+      "consonantClass": null,
+      "sound": "rì",
+      "hint": "Sonne, Tag"
+    },
+    {
+      "id": "ch-zh-yue",
+      "character": "月",
+      "name": "yuè",
+      "kind": "character",
+      "consonantClass": null,
+      "sound": "yuè",
+      "hint": "Mond, Monat"
+    },
+    {
+      "id": "ch-zh-shan",
+      "character": "山",
+      "name": "shān",
+      "kind": "character",
+      "consonantClass": null,
+      "sound": "shān",
+      "hint": "Berg – drei Gipfel"
+    },
+    {
+      "id": "ch-zh-shui",
+      "character": "水",
+      "name": "shuǐ",
+      "kind": "character",
+      "consonantClass": null,
+      "sound": "shuǐ",
+      "hint": "Wasser"
+    },
+    {
+      "id": "ch-zh-huo",
+      "character": "火",
+      "name": "huǒ",
+      "kind": "character",
+      "consonantClass": null,
+      "sound": "huǒ",
+      "hint": "Feuer"
+    },
+    {
+      "id": "ch-zh-mu",
+      "character": "木",
+      "name": "mù",
+      "kind": "character",
+      "consonantClass": null,
+      "sound": "mù",
+      "hint": "Baum, Holz"
+    },
+    {
+      "id": "ch-zh-nv",
+      "character": "女",
+      "name": "nǚ",
+      "kind": "character",
+      "consonantClass": null,
+      "sound": "nǚ",
+      "hint": "Frau"
+    },
+    {
+      "id": "ch-zh-zi",
+      "character": "子",
+      "name": "zǐ",
+      "kind": "character",
+      "consonantClass": null,
+      "sound": "zǐ",
+      "hint": "Kind"
+    },
+    {
+      "id": "ch-zh-hao",
+      "character": "好",
+      "name": "hǎo",
+      "kind": "character",
+      "consonantClass": null,
+      "sound": "hǎo",
+      "hint": "gut – Frau + Kind"
+    },
+    {
+      "id": "ch-zh-zhong",
+      "character": "中",
+      "name": "zhōng",
+      "kind": "character",
+      "consonantClass": null,
+      "sound": "zhōng",
+      "hint": "Mitte – China heißt 中国"
+    },
+    {
+      "id": "ch-zh-xin",
+      "character": "心",
+      "name": "xīn",
+      "kind": "character",
+      "consonantClass": null,
+      "sound": "xīn",
+      "hint": "Herz"
+    },
+    {
+      "id": "ch-zh-ai",
+      "character": "爱",
+      "name": "ài",
+      "kind": "character",
+      "consonantClass": null,
+      "sound": "ài",
+      "hint": "Liebe"
+    },
+    {
+      "id": "ch-zh-jia",
+      "character": "家",
+      "name": "jiā",
+      "kind": "character",
+      "consonantClass": null,
+      "sound": "jiā",
+      "hint": "Zuhause, Familie – Schwein unter einem Dach"
+    }
+  ]
+}
