@@ -1,0 +1,4 @@
+# Sprachduett – App-Store-Connect-Zuordnung
+app_identifier("de.timroot.sprachduett")
+team_id(ENV["TEAM_ID"] || "3YVJ6AK57U")
+itc_team_id(ENV["ITC_TEAM_ID"]) if ENV["ITC_TEAM_ID"]

@@ -1,0 +1,115 @@
+# Sprachduett – fastlane
+#
+# Lanes:
+#   fastlane test      Content prüfen, Fachkern- und App-Tests im Simulator
+#   fastlane beta      Build-Nummer setzen, Archiv bauen, zu TestFlight hochladen
+#
+# App-Store-Connect-API-Key (für beta):
+#   ASC_KEY_ID, ASC_ISSUER_ID und entweder ASC_KEY_PATH (Pfad zur .p8) oder ASC_KEY_P8 (Inhalt)
+#
+# Signierung:
+#   Standard: automatische Signierung über den API-Key (Xcode lädt Zertifikat/Profile selbst).
+#   CI (GitHub Actions): SIGNING=manual, PROFILE_NAME=<Profilname>, Zertifikat liegt im Keychain.
+#   Optional match: MATCH_GIT_URL setzen, dann wird `match(type: "appstore")` verwendet.
+#
+# Widget: Das Widget braucht die App Group group.de.timroot.sprachduett im App-Store-Profil
+#   und ein eigenes Profil für de.timroot.sprachduett.widget. Solange das fehlt: WITH_WIDGET=0.
+
+default_platform(:ios)
+
+TEAM_ID = ENV["TEAM_ID"] || "3YVJ6AK57U"
+BUNDLE_ID = "de.timroot.sprachduett"
+WIDGET_ID = "de.timroot.sprachduett.widget"
+
+platform :ios do
+  private_lane :generate_project do
+    spec = ENV["WITH_WIDGET"] == "0" ? "project-base.yml" : "project.yml"
+    sh("cd .. && xcodegen generate --spec #{spec}")
+  end
+
+  private_lane :asc_key do
+    key_content = ENV["ASC_KEY_P8"]
+    key_path = ENV["ASC_KEY_PATH"]
+    UI.user_error!("ASC_KEY_ID fehlt") if ENV["ASC_KEY_ID"].to_s.empty?
+    UI.user_error!("ASC_ISSUER_ID fehlt") if ENV["ASC_ISSUER_ID"].to_s.empty?
+    UI.user_error!("ASC_KEY_PATH oder ASC_KEY_P8 fehlt") if key_content.to_s.empty? && key_path.to_s.empty?
+    app_store_connect_api_key(
+      key_id: ENV["ASC_KEY_ID"],
+      issuer_id: ENV["ASC_ISSUER_ID"],
+      key_filepath: key_content.to_s.empty? ? key_path : nil,
+      key_content: key_content.to_s.empty? ? nil : key_content,
+      duration: 1200,
+      in_house: false
+    )
+  end
+
+  desc "Content prüfen, Fachkern-Tests, App-Unit- und UI-Tests"
+  lane :test do
+    sh("cd .. && python3 tools/validate_content.py")
+    sh("cd .. && swift test --package-path SprachduettKit")
+    generate_project
+    run_tests(
+      project: "Sprachduett.xcodeproj",
+      scheme: "Sprachduett",
+      device: ENV["TEST_DEVICE"],
+      xcargs: "CODE_SIGNING_ALLOWED=NO SPRACHDUETT_CLOUDKIT=NO",
+      result_bundle: true,
+      output_directory: "fastlane/test_output"
+    )
+  end
+
+  desc "Archiv bauen und zu TestFlight hochladen"
+  lane :beta do |options|
+    api_key = asc_key
+    generate_project
+
+    build_number = options[:build_number] || ENV["BUILD_NUMBER"]
+    if build_number.to_s.empty?
+      latest = latest_testflight_build_number(api_key: api_key, app_identifier: BUNDLE_ID, initial_build_number: 0)
+      build_number = latest + 1
+    end
+    increment_build_number(xcodeproj: "Sprachduett.xcodeproj", build_number: build_number.to_s)
+
+    with_widget = ENV["WITH_WIDGET"] != "0"
+    xcargs = ["DEVELOPMENT_TEAM=#{TEAM_ID}", "CURRENT_PROJECT_VERSION=#{build_number}"]
+
+    if ENV["MATCH_GIT_URL"]
+      ids = with_widget ? [BUNDLE_ID, WIDGET_ID] : [BUNDLE_ID]
+      match(type: "appstore", app_identifier: ids, api_key: api_key, readonly: is_ci)
+    end
+
+    export_options = { method: "app-store", teamID: TEAM_ID }
+    if ENV["SIGNING"] == "manual"
+      profiles = { BUNDLE_ID => ENV.fetch("PROFILE_NAME") }
+      profiles[WIDGET_ID] = ENV.fetch("WIDGET_PROFILE_NAME") if with_widget
+      xcargs += ["CODE_SIGN_STYLE=Manual", "CODE_SIGN_IDENTITY='Apple Distribution'",
+                 "APP_PROFILE_SPECIFIER='#{ENV.fetch('PROFILE_NAME')}'"]
+      xcargs << "WIDGET_PROFILE_SPECIFIER='#{ENV.fetch('WIDGET_PROFILE_NAME')}'" if with_widget
+      xcargs << "OTHER_CODE_SIGN_FLAGS='--keychain #{ENV['KEYCHAIN']}'" if ENV["KEYCHAIN"]
+      export_options[:signingStyle] = "manual"
+      export_options[:provisioningProfiles] = profiles
+    else
+      xcargs << "-allowProvisioningUpdates"
+      export_options[:signingStyle] = "automatic"
+    end
+
+    build_app(
+      project: "Sprachduett.xcodeproj",
+      scheme: "Sprachduett",
+      configuration: "Release",
+      export_method: "app-store",
+      export_options: export_options,
+      xcargs: xcargs.join(" "),
+      output_directory: "build",
+      output_name: "Sprachduett.ipa",
+      include_symbols: true
+    )
+
+    upload_to_testflight(
+      api_key: api_key,
+      app_identifier: BUNDLE_ID,
+      skip_waiting_for_build_processing: true,
+      changelog: options[:changelog] || "Neue Testversion von Sprachduett"
+    )
+  end
+end
