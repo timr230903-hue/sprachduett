@@ -106,7 +106,7 @@ actor SimulatedCoupleSync: CoupleSyncing {
     }
 
     func partnerStoryTurn(myID: String) {
-        playStory(now: .now.addingTimeInterval(reactionDelay + 1), myID: myID, force: true)
+        playStory(now: .now.addingTimeInterval(reactionDelay + 1), force: true)
         persist()
     }
 
@@ -125,9 +125,7 @@ actor SimulatedCoupleSync: CoupleSyncing {
     private func simulate(now: Date) {
         learn(now: now, force: false)
         answerDuels(now: now)
-        if let me = world.members.first(where: { $0.memberID != Self.partnerID }) {
-            playStory(now: now, myID: me.memberID, force: false)
-        }
+        playStory(now: now, force: false)
         replyToNudges(now: now)
     }
 
@@ -172,20 +170,21 @@ actor SimulatedCoupleSync: CoupleSyncing {
         }
     }
 
-    private func playStory(now: Date, myID: String, force: Bool) {
+    /// Antwortet auf Szenen, deren letzter Zug von mir kam (meine ID steht im Zug selbst).
+    private func playStory(now: Date, force: Bool) {
         let engine = StoryEngine(chapters: chapters)
         for chapter in engine.chapters {
             let turns = world.storyTurns.filter { $0.chapterID == chapter.id }
             guard let last = turns.max(by: { $0.completedAt < $1.completedAt }) else { continue }
             guard engine.whoseTurn(in: chapter, turns: world.storyTurns) == .b,
                   let next = chapter.scenes.first(where: { s in !turns.contains { $0.sceneID == s.id } }),
-                  last.memberID == myID,
+                  last.memberID != Self.partnerID,
                   force || now.timeIntervalSince(last.completedAt) > reactionDelay else { continue }
             var rng = SeededRandom(seed: SeededRandom.seed(from: next.id))
             let choice = next.choices.isEmpty ? nil : next.choices[Int(rng.next() % UInt64(next.choices.count))].id
             world.upsert(turn: StoryTurnRecord(chapterID: chapter.id, sceneID: next.id, memberID: Self.partnerID,
                                                choiceID: choice, completedAt: now))
-            world.upsert(nudge: NudgeRecord(id: UUID().uuidString, fromMemberID: Self.partnerID, toMemberID: myID,
+            world.upsert(nudge: NudgeRecord(id: UUID().uuidString, fromMemberID: Self.partnerID, toMemberID: last.memberID,
                                             kind: .storyTurn, message: "Mali hat „\(next.title)“ gelöst – du bist dran!",
                                             createdAt: now))
         }

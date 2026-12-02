@@ -126,6 +126,10 @@ enum PersistenceSchema {
     @MainActor
     static func makeContainer(inMemory: Bool) -> ModelContainer {
         let schema = Schema(models)
+        // Auf frischen Geräten existiert Application Support noch nicht – SwiftData legt ihn nicht selbst an.
+        if let dir = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask).first {
+            try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        }
         let config = ModelConfiguration(schema: schema, isStoredInMemoryOnly: inMemory, cloudKitDatabase: .none)
         do {
             return try ModelContainer(for: schema, configurations: [config])

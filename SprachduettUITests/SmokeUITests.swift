@@ -50,8 +50,10 @@ final class SmokeUITests: XCTestCase {
                 }
                 if app.buttons["wordorder.check"].exists { app.buttons["wordorder.check"].tap() }
             }
-            if app.buttons["feedback.continue"].waitForExistence(timeout: 2) {
-                app.buttons["feedback.continue"].tap()
+            let next = app.buttons["feedback.continue"]
+            if next.waitForExistence(timeout: 2) {
+                // Direkter Tipp auf die Mitte: der Button sitzt in einem safeAreaInset ohne Scroll-Container.
+                next.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
             }
         }
         XCTAssertTrue(app.buttons["summary.done"].waitForExistence(timeout: 5), "Lektion wurde nicht beendet")

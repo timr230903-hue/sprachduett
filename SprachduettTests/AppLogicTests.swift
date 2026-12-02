@@ -10,11 +10,12 @@ import Testing
 @Suite("Lernstand (SwiftData)")
 struct ProgressStoreTests {
     let pack: ContentPack
+    let container: ModelContainer
     let store: ProgressStore
 
     init() throws {
         pack = try #require(ContentService.loadDefaultPack())
-        let container = PersistenceSchema.makeContainer(inMemory: true)
+        container = PersistenceSchema.makeContainer(inMemory: true)
         store = ProgressStore(context: container.mainContext)
     }
 
