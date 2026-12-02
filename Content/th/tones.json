@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 1,
+  "tones": [
+    {
+      "id": "mid",
+      "name": "Mittelton",
+      "nativeName": "เสียงสามัญ",
+      "mark": "ohne Zeichen (a)",
+      "description": "Gleichmäßig in deiner normalen Sprechhöhe, weder steigen noch fallen.",
+      "contour": [
+        0.5,
+        0.5,
+        0.49,
+        0.48,
+        0.47
+      ],
+      "exampleWordIDs": [
+        "w-vrb-01",
+        "w-vrb-02"
+      ]
+    },
+    {
+      "id": "low",
+      "name": "Tiefer Ton",
+      "nativeName": "เสียงเอก",
+      "mark": "à",
+      "description": "Etwas unter der normalen Höhe beginnen und leicht absinken.",
+      "contour": [
+        0.38,
+        0.32,
+        0.27,
+        0.23,
+        0.2
+      ],
+      "exampleWordIDs": [
+        "w-adj-03",
+        "w-ton-12"
+      ]
+    },
+    {
+      "id": "falling",
+      "name": "Fallender Ton",
+      "nativeName": "เสียงโท",
+      "mark": "â",
+      "description": "Hoch ansetzen, kurz anheben und dann deutlich fallen – wie ein entschiedenes „Nein!“.",
+      "contour": [
+        0.62,
+        0.8,
+        0.72,
+        0.45,
+        0.18
+      ],
+      "exampleWordIDs": [
+        "w-ton-03",
+        "w-food-01"
+      ]
+    },
+    {
+      "id": "high",
+      "name": "Hoher Ton",
+      "nativeName": "เสียงตรี",
+      "mark": "á",
+      "description": "Oben beginnen und noch etwas höher werden, leicht angespannt.",
+      "contour": [
+        0.62,
+        0.66,
+        0.72,
+        0.8,
+        0.86
+      ],
+      "exampleWordIDs": [
+        "w-ton-04",
+        "w-ani-06"
+      ]
+    },
+    {
+      "id": "rising",
+      "name": "Steigender Ton",
+      "nativeName": "เสียงจัตวา",
+      "mark": "ǎ",
+      "description": "Tief ansetzen, kurz durchhängen und dann hochziehen – wie eine erstaunte Frage.",
+      "contour": [
+        0.36,
+        0.28,
+        0.3,
+        0.52,
+        0.82
+      ],
+      "exampleWordIDs": [
+        "w-fra-01",
+        "w-ani-01"
+      ]
+    }
+  ],
+  "minimalPairs": [
+    {
+      "id": "mp-mai",
+      "items": [
+        {
+          "script": "ไม่",
+          "romanization": "mâi",
+          "tone": "falling",
+          "meaning": "nicht"
+        },
+        {
+          "script": "ใหม่",
+          "romanization": "mài",
+          "tone": "low",
+          "meaning": "neu"
+        },
+        {
+          "script": "ไม้",
+          "romanization": "máai",
+          "tone": "high",
+          "meaning": "Holz"
+        },
+        {
+          "script": "ไหม",
+          "romanization": "mǎi",
+          "tone": "rising",
+          "meaning": "Fragepartikel"
+        }
+      ]
+    },
+    {
+      "id": "mp-maa",
+      "items": [
+        {
+          "script": "มา",
+          "romanization": "maa",
+          "tone": "mid",
+          "meaning": "kommen"
+        },
+        {
+          "script": "ม้า",
+          "romanization": "máa",
+          "tone": "high",
+          "meaning": "Pferd"
+        },
+        {
+          "script": "หมา",
+          "romanization": "mǎa",
+          "tone": "rising",
+          "meaning": "Hund"
+        }
+      ]
+    },
+    {
+      "id": "mp-khaao",
+      "items": [
+        {
+          "script": "ข้าว",
+          "romanization": "khâao",
+          "tone": "falling",
+          "meaning": "Reis"
+        },
+        {
+          "script": "ขาว",
+          "romanization": "khǎao",
+          "tone": "rising",
+          "meaning": "weiß"
+        },
+        {
+          "script": "ข่าว",
+          "romanization": "khàao",
+          "tone": "low",
+          "meaning": "Nachricht"
+        },
+        {
+          "script": "คาว",
+          "romanization": "khaao",
+          "tone": "mid",
+          "meaning": "fischig riechen"
+        }
+      ]
+    },
+    {
+      "id": "mp-khaa",
+      "items": [
+        {
+          "script": "ขา",
+          "romanization": "khǎa",
+          "tone": "rising",
+          "meaning": "Bein"
+        },
+        {
+          "script": "ข่า",
+          "romanization": "khàa",
+          "tone": "low",
+          "meaning": "Galgant"
+        },
+        {
+          "script": "ค่า",
+          "romanization": "khâa",
+          "tone": "falling",
+          "meaning": "Wert"
+        },
+        {
+          "script": "ค้า",
+          "romanization": "kháa",
+          "tone": "high",
+          "meaning": "handeln"
+        },
+        {
+          "script": "คา",
+          "romanization": "khaa",
+          "tone": "mid",
+          "meaning": "stecken bleiben"
+        }
+      ]
+    },
+    {
+      "id": "mp-suea",
+      "items": [
+        {
+          "script": "เสือ",
+          "romanization": "sʉ̌a",
+          "tone": "rising",
+          "meaning": "Tiger"
+        },
+        {
+          "script": "เสื่อ",
+          "romanization": "sʉ̀a",
+          "tone": "low",
+          "meaning": "Matte"
+        },
+        {
+          "script": "เสื้อ",
+          "romanization": "sʉ̂a",
+          "tone": "falling",
+          "meaning": "Hemd"
+        }
+      ]
+    },
+    {
+      "id": "mp-glai",
+      "items": [
+        {
+          "script": "ใกล้",
+          "romanization": "glâi",
+          "tone": "falling",
+          "meaning": "nah"
+        },
+        {
+          "script": "ไกล",
+          "romanization": "glai",
+          "tone": "mid",
+          "meaning": "weit"
+        }
+      ]
+    },
+    {
+      "id": "mp-suai",
+      "items": [
+        {
+          "script": "สวย",
+          "romanization": "sǔai",
+          "tone": "rising",
+          "meaning": "schön"
+        },
+        {
+          "script": "ซวย",
+          "romanization": "suai",
+          "tone": "mid",
+          "meaning": "Pech haben"
+        }
+      ]
+    }
+  ]
+}

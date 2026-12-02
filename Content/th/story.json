@@ -1,0 +1,1426 @@
+{
+  "schemaVersion": 1,
+  "chapters": [
+    {
+      "id": "ch1",
+      "order": 1,
+      "title": "Ankunft in Bangkok",
+      "location": "Bangkok",
+      "emoji": "🛺",
+      "intro": "Feuchtwarme Luft, Jasminduft und ein Meer aus Lichtern: Eure Reise beginnt.",
+      "unlock": {
+        "type": "start",
+        "chapterID": null
+      },
+      "scenes": [
+        {
+          "id": "ch1-s1",
+          "role": "A",
+          "title": "Gelandet",
+          "narration": "{A} und {B} treten aus dem Flughafen. Am Taxistand wartet ein Fahrer mit einem breiten Lächeln.",
+          "variants": [],
+          "task": {
+            "prompt": "Begrüße den Fahrer.",
+            "options": [
+              {
+                "script": "สวัสดี",
+                "romanization": "sà-wàt-dii",
+                "meaning": "Hallo",
+                "correct": true
+              },
+              {
+                "script": "ลาก่อน",
+                "romanization": "laa-gɔ̀ɔn",
+                "meaning": "Auf Wiedersehen",
+                "correct": false
+              },
+              {
+                "script": "ขอโทษ",
+                "romanization": "khɔ̌ɔ-thôot",
+                "meaning": "Entschuldigung",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch1-s2",
+          "role": "B",
+          "title": "Wohin?",
+          "narration": "„Bpai nǎi?“, fragt der Fahrer. Wohin soll's gehen? {B} kramt den Zettel mit der Adresse hervor.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag ihm, dass ihr zum Hotel wollt.",
+            "options": [
+              {
+                "script": "ไปโรงแรม",
+                "romanization": "bpai roong-rɛɛm",
+                "meaning": "Zum Hotel",
+                "correct": true
+              },
+              {
+                "script": "ไปตลาด",
+                "romanization": "bpai dtà-làat",
+                "meaning": "Zum Markt",
+                "correct": false
+              },
+              {
+                "script": "ไปวัด",
+                "romanization": "bpai wát",
+                "meaning": "Zum Tempel",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [
+            {
+              "id": "ch1-s2-c1",
+              "text": "Erst ins Hotel und die Koffer abstellen",
+              "flag": "hotel_first"
+            },
+            {
+              "id": "ch1-s2-c2",
+              "text": "Unterwegs am Nachtmarkt aussteigen – der Hunger ruft!",
+              "flag": "market_first"
+            }
+          ],
+          "outro": null
+        },
+        {
+          "id": "ch1-s3",
+          "role": "A",
+          "title": "Der Taxameter",
+          "narration": "Kurz nach der Abfahrt bemerkt {A}: Der Taxameter ist aus. Höflich bleiben ist hier alles.",
+          "variants": [],
+          "task": {
+            "prompt": "Bitte den Fahrer, den Taxameter anzumachen.",
+            "options": [
+              {
+                "script": "เปิดมิเตอร์ด้วย",
+                "romanization": "bpə̀ət mii-dtəə dûai",
+                "meaning": "Bitte den Taxameter anmachen",
+                "correct": true
+              },
+              {
+                "script": "จอดตรงนี้",
+                "romanization": "jɔ̀ɔt dtrong-níi",
+                "meaning": "Hier anhalten",
+                "correct": false
+              },
+              {
+                "script": "เลี้ยวขวา",
+                "romanization": "líiao khwǎa",
+                "meaning": "Rechts abbiegen",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch1-s4",
+          "role": "B",
+          "title": "Angekommen",
+          "narration": "Der Wagen hält. Ihr seid da.",
+          "variants": [
+            {
+              "flag": "hotel_first",
+              "narration": "Das Hotel empfängt euch mit Orchideen an der Rezeption und kühler Luft. Der Fahrer hilft {B} noch mit den Koffern."
+            },
+            {
+              "flag": "market_first",
+              "narration": "Mit Koffern zwischen Garküchen: Der Nachtmarkt duftet nach Grillspießen und Zitronengras. Der Fahrer wünscht euch lachend guten Appetit."
+            }
+          ],
+          "task": {
+            "prompt": "Bedanke dich beim Fahrer.",
+            "options": [
+              {
+                "script": "ขอบคุณมาก",
+                "romanization": "khɔ̀ɔp-khun mâak",
+                "meaning": "Vielen Dank",
+                "correct": true
+              },
+              {
+                "script": "ไม่เป็นไร",
+                "romanization": "mâi-bpen-rai",
+                "meaning": "Kein Problem",
+                "correct": false
+              },
+              {
+                "script": "เท่าไหร่",
+                "romanization": "thâo-rài",
+                "meaning": "Wie viel?",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch1-s5",
+          "role": "A",
+          "title": "Hunger!",
+          "narration": "Der erste Abend. {B} schaut sehnsüchtig auf die dampfenden Woks einer Garküche.",
+          "variants": [],
+          "task": {
+            "prompt": "Bestell ein Pad Thai.",
+            "options": [
+              {
+                "script": "เอาผัดไทย",
+                "romanization": "ao phàt-thai",
+                "meaning": "Ein Pad Thai, bitte",
+                "correct": true
+              },
+              {
+                "script": "เอาน้ำ",
+                "romanization": "ao náam",
+                "meaning": "Wasser, bitte",
+                "correct": false
+              },
+              {
+                "script": "ไม่เอา",
+                "romanization": "mâi ao",
+                "meaning": "Möchte ich nicht",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [
+            {
+              "id": "ch1-s5-c1",
+              "text": "Lieber wenig scharf",
+              "flag": "mild"
+            },
+            {
+              "id": "ch1-s5-c2",
+              "text": "Mutig: richtig scharf!",
+              "flag": "spicy"
+            }
+          ],
+          "outro": null
+        },
+        {
+          "id": "ch1-s6",
+          "role": "B",
+          "title": "Der erste Bissen",
+          "narration": "Zwei Teller dampfen vor euch.",
+          "variants": [
+            {
+              "flag": "mild",
+              "narration": "Mild, süßlich, nussig – {A} strahlt, und die Köchin nickt zufrieden."
+            },
+            {
+              "flag": "spicy",
+              "narration": "Feuer! {A} greift nach dem Wasser, {B} lacht Tränen, und die Köchin lacht herzlich mit."
+            }
+          ],
+          "task": {
+            "prompt": "Wie schmeckt es? Sag: sehr lecker!",
+            "options": [
+              {
+                "script": "อร่อยมาก",
+                "romanization": "à-rɔ̀i mâak",
+                "meaning": "Sehr lecker",
+                "correct": true
+              },
+              {
+                "script": "เผ็ดไป",
+                "romanization": "phèt bpai",
+                "meaning": "Zu scharf",
+                "correct": false
+              },
+              {
+                "script": "ไม่อร่อย",
+                "romanization": "mâi à-rɔ̀i",
+                "meaning": "Schmeckt nicht",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": "Müde und glücklich fallt ihr ins Bett. Bangkok hat euch."
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "ch2",
+      "order": 2,
+      "title": "Tempel und Kanäle",
+      "location": "Bangkok",
+      "emoji": "🛕",
+      "intro": "Goldene Dächer, schaukelnde Boote und ein Himmel in Koralle.",
+      "unlock": {
+        "type": "afterChapter",
+        "chapterID": "ch1"
+      },
+      "scenes": [
+        {
+          "id": "ch2-s1",
+          "role": "A",
+          "title": "Am Fluss",
+          "narration": "Das Expressboot auf dem Chao Phraya legt gleich ab. {A} steht am Ticketschalter.",
+          "variants": [],
+          "task": {
+            "prompt": "Frag, was ein Ticket kostet.",
+            "options": [
+              {
+                "script": "ตั๋วเท่าไหร่",
+                "romanization": "dtǔa thâo-rài",
+                "meaning": "Was kostet ein Ticket?",
+                "correct": true
+              },
+              {
+                "script": "ตั๋วอยู่ที่ไหน",
+                "romanization": "dtǔa yùu thîi-nǎi",
+                "meaning": "Wo ist das Ticket?",
+                "correct": false
+              },
+              {
+                "script": "ไม่มีตั๋ว",
+                "romanization": "mâi mii dtǔa",
+                "meaning": "Kein Ticket",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch2-s2",
+          "role": "B",
+          "title": "Im Tempel",
+          "narration": "Räucherstäbchen, Glöckchen, Stille. Ein Mönch nickt euch freundlich zu. {B} hält die Kamera fest.",
+          "variants": [],
+          "task": {
+            "prompt": "Frag, ob man fotografieren darf.",
+            "options": [
+              {
+                "script": "ถ่ายรูปได้ไหม",
+                "romanization": "thàai-rûup dâai mǎi",
+                "meaning": "Darf man fotografieren?",
+                "correct": true
+              },
+              {
+                "script": "ห้องน้ำอยู่ที่ไหน",
+                "romanization": "hɔ̂ɔng-náam yùu thîi-nǎi",
+                "meaning": "Wo ist die Toilette?",
+                "correct": false
+              },
+              {
+                "script": "กินข้าวยัง",
+                "romanization": "gin khâao yang",
+                "meaning": "Schon gegessen?",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [
+            {
+              "id": "ch2-s2-c1",
+              "text": "Leise einen Wunsch für euch beide machen",
+              "flag": "wish"
+            },
+            {
+              "id": "ch2-s2-c2",
+              "text": "Eine Lotusblüte opfern",
+              "flag": "lotus"
+            }
+          ],
+          "outro": null
+        },
+        {
+          "id": "ch2-s3",
+          "role": "A",
+          "title": "Verlaufen",
+          "narration": "Zwischen den Gassen der Altstadt habt ihr die Orientierung verloren. Eine Frau fegt vor ihrem Laden.",
+          "variants": [],
+          "task": {
+            "prompt": "Frag nach dem Weg zur Station.",
+            "options": [
+              {
+                "script": "สถานีอยู่ที่ไหน",
+                "romanization": "sà-thǎa-nii yùu thîi-nǎi",
+                "meaning": "Wo ist die Station?",
+                "correct": true
+              },
+              {
+                "script": "สถานีสวยมาก",
+                "romanization": "sà-thǎa-nii sǔai mâak",
+                "meaning": "Die Station ist sehr schön",
+                "correct": false
+              },
+              {
+                "script": "ไม่ไปสถานี",
+                "romanization": "mâi bpai sà-thǎa-nii",
+                "meaning": "Ich gehe nicht zur Station",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch2-s4",
+          "role": "B",
+          "title": "Geradeaus, dann rechts",
+          "narration": "„Dtrong bpai, lɛ́ɛo líiao khwǎa“, erklärt die Frau und zeigt mit der ganzen Hand die Gasse hinunter.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag ihr, dass du verstanden hast.",
+            "options": [
+              {
+                "script": "เข้าใจแล้ว",
+                "romanization": "khâo-jai lɛ́ɛo",
+                "meaning": "Verstanden",
+                "correct": true
+              },
+              {
+                "script": "ไม่เข้าใจ",
+                "romanization": "mâi khâo-jai",
+                "meaning": "Verstehe ich nicht",
+                "correct": false
+              },
+              {
+                "script": "ไม่รู้",
+                "romanization": "mâi rúu",
+                "meaning": "Weiß ich nicht",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch2-s5",
+          "role": "A",
+          "title": "Schwimmender Markt",
+          "narration": "Boote voller Obst gleiten an euch vorbei. Eine Händlerin hält eine Mango hoch.",
+          "variants": [
+            {
+              "flag": "wish",
+              "narration": "Euer Wunsch aus dem Tempel klingt noch nach, als Boote voller Obst an euch vorbeigleiten. Eine Händlerin hält eine Mango hoch."
+            },
+            {
+              "flag": "lotus",
+              "narration": "{A} trägt noch den Duft der Lotusblüte an den Fingern, als eine Händlerin vom Boot aus eine Mango hochhält."
+            }
+          ],
+          "task": {
+            "prompt": "Kauf zwei Mangos.",
+            "options": [
+              {
+                "script": "เอามะม่วงสองลูก",
+                "romanization": "ao má-mûang sɔ̌ɔng lûuk",
+                "meaning": "Zwei Mangos, bitte",
+                "correct": true
+              },
+              {
+                "script": "เอากล้วยสองลูก",
+                "romanization": "ao glûai sɔ̌ɔng lûuk",
+                "meaning": "Zwei Bananen, bitte",
+                "correct": false
+              },
+              {
+                "script": "เอามะม่วงสิบลูก",
+                "romanization": "ao má-mûang sìp lûuk",
+                "meaning": "Zehn Mangos, bitte",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch2-s6",
+          "role": "B",
+          "title": "Dachterrasse",
+          "narration": "Hoch über der Stadt färbt sich der Himmel koralle und tiefblau. {A} lehnt sich an {B}.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag: Ich bin sehr glücklich.",
+            "options": [
+              {
+                "script": "มีความสุขมาก",
+                "romanization": "mii khwaam-sùk mâak",
+                "meaning": "Ich bin sehr glücklich",
+                "correct": true
+              },
+              {
+                "script": "เหนื่อยมาก",
+                "romanization": "nʉ̀ai mâak",
+                "meaning": "Ich bin sehr müde",
+                "correct": false
+              },
+              {
+                "script": "หิวมาก",
+                "romanization": "hǐu mâak",
+                "meaning": "Ich habe großen Hunger",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [
+            {
+              "id": "ch2-s6-c1",
+              "text": "Den Nachtzug nach Chiang Mai buchen",
+              "flag": "train"
+            },
+            {
+              "id": "ch2-s6-c2",
+              "text": "Einen Flug nach Chiang Mai buchen",
+              "flag": "plane"
+            }
+          ],
+          "outro": "Morgen geht es in den Norden."
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "ch3",
+      "order": 3,
+      "title": "Nachtzug in den Norden",
+      "location": "Unterwegs",
+      "emoji": "🚂",
+      "intro": "Bonus-Kapitel: Schaltet es mit eurem gemeinsamen Wochenziel frei.",
+      "unlock": {
+        "type": "weeklyGoal",
+        "chapterID": "ch2"
+      },
+      "scenes": [
+        {
+          "id": "ch3-s1",
+          "role": "A",
+          "title": "Abfahrt",
+          "narration": "Der Nachtzug rattert aus Bangkok hinaus, die Lichter der Stadt werden kleiner.",
+          "variants": [
+            {
+              "flag": "train",
+              "narration": "Genau wie geplant: Der Nachtzug rattert aus Bangkok hinaus, die Lichter der Stadt werden kleiner."
+            },
+            {
+              "flag": "plane",
+              "narration": "Gewitter über Bangkok, der Flug fällt aus! Kurzerhand springt ihr in den Nachtzug, der gerade aus der Stadt rattert."
+            }
+          ],
+          "task": {
+            "prompt": "Frag den Schaffner, wann ihr ankommt.",
+            "options": [
+              {
+                "script": "ถึงกี่โมง",
+                "romanization": "thʉ̌ng gìi moong",
+                "meaning": "Wann kommen wir an?",
+                "correct": true
+              },
+              {
+                "script": "ไปกี่โมง",
+                "romanization": "bpai gìi moong",
+                "meaning": "Wann fahren wir?",
+                "correct": false
+              },
+              {
+                "script": "กี่บาท",
+                "romanization": "gìi bàat",
+                "meaning": "Wie viel Baht?",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch3-s2",
+          "role": "B",
+          "title": "Betten bauen",
+          "narration": "Mit wenigen Handgriffen verwandelt der Schaffner eure Sitze in gemütliche Betten mit Vorhang.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag ihm, dass er sehr freundlich ist.",
+            "options": [
+              {
+                "script": "ใจดีมาก",
+                "romanization": "jai-dii mâak",
+                "meaning": "Sehr freundlich",
+                "correct": true
+              },
+              {
+                "script": "ใจเย็นๆ",
+                "romanization": "jai-yen yen",
+                "meaning": "Immer mit der Ruhe",
+                "correct": false
+              },
+              {
+                "script": "แพงมาก",
+                "romanization": "phɛɛng mâak",
+                "meaning": "Sehr teuer",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch3-s3",
+          "role": "A",
+          "title": "Mitternacht",
+          "narration": "{B} kann nicht schlafen und schiebt den Vorhang zur Seite.",
+          "variants": [],
+          "task": {
+            "prompt": "Frag {B}, ob alles gut ist.",
+            "options": [
+              {
+                "script": "สบายดีไหม",
+                "romanization": "sà-baai-dii mǎi",
+                "meaning": "Geht es dir gut?",
+                "correct": true
+              },
+              {
+                "script": "หิวไหม",
+                "romanization": "hǐu mǎi",
+                "meaning": "Hast du Hunger?",
+                "correct": false
+              },
+              {
+                "script": "ไปไหนมา",
+                "romanization": "bpai nǎi maa",
+                "meaning": "Wo warst du?",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [
+            {
+              "id": "ch3-s3-c1",
+              "text": "Zusammen aus dem Fenster in die Sterne schauen",
+              "flag": "stars"
+            },
+            {
+              "id": "ch3-s3-c2",
+              "text": "Geschichten aus der Kindheit erzählen",
+              "flag": "stories"
+            }
+          ],
+          "outro": null
+        },
+        {
+          "id": "ch3-s4",
+          "role": "B",
+          "title": "Sonnenaufgang",
+          "narration": "Nebel über Reisfeldern, Berge im ersten Licht. Der Zug fährt langsamer.",
+          "variants": [
+            {
+              "flag": "stars",
+              "narration": "Ihr seid irgendwann Arm in Arm eingeschlafen. Jetzt: Nebel über Reisfeldern, Berge im ersten Licht."
+            },
+            {
+              "flag": "stories",
+              "narration": "Nach einer Nacht voller Geschichten kennt ihr euch noch ein bisschen besser. Draußen: Nebel über Reisfeldern."
+            }
+          ],
+          "task": {
+            "prompt": "Sag: Wie schön!",
+            "options": [
+              {
+                "script": "สวยจัง",
+                "romanization": "sǔai jang",
+                "meaning": "Wie schön!",
+                "correct": true
+              },
+              {
+                "script": "หนาวจัง",
+                "romanization": "nǎao jang",
+                "meaning": "Wie kalt!",
+                "correct": false
+              },
+              {
+                "script": "ง่วงจัง",
+                "romanization": "ngûang jang",
+                "meaning": "So müde!",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch3-s5",
+          "role": "A",
+          "title": "Chiang Mai",
+          "narration": "Am Bahnhof warten rote Sammeltaxis. Ein Fahrer winkt euch heran.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag: in die Altstadt.",
+            "options": [
+              {
+                "script": "ไปเมืองเก่า",
+                "romanization": "bpai mʉang gào",
+                "meaning": "In die Altstadt",
+                "correct": true
+              },
+              {
+                "script": "ไปสนามบิน",
+                "romanization": "bpai sà-naam-bin",
+                "meaning": "Zum Flughafen",
+                "correct": false
+              },
+              {
+                "script": "ไปทะเล",
+                "romanization": "bpai thá-lee",
+                "meaning": "Ans Meer",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch3-s6",
+          "role": "B",
+          "title": "Frühstück",
+          "narration": "Ein kleines Lokal an der Stadtmauer. Es duftet nach Ingwer und Frühlingszwiebeln.",
+          "variants": [],
+          "task": {
+            "prompt": "Bestell zwei Schalen Reisbrei.",
+            "options": [
+              {
+                "script": "ขอโจ๊กสองถ้วย",
+                "romanization": "khɔ̌ɔ jóok sɔ̌ɔng thûai",
+                "meaning": "Zwei Reisbrei, bitte",
+                "correct": true
+              },
+              {
+                "script": "ขอโจ๊กหนึ่งถ้วย",
+                "romanization": "khɔ̌ɔ jóok nʉ̀ng thûai",
+                "meaning": "Einen Reisbrei, bitte",
+                "correct": false
+              },
+              {
+                "script": "ขอกาแฟสองแก้ว",
+                "romanization": "khɔ̌ɔ gaa-fɛɛ sɔ̌ɔng gɛ̂ɛo",
+                "meaning": "Zwei Kaffee, bitte",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": "Willkommen im Norden."
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "ch4",
+      "order": 4,
+      "title": "Laternen über Chiang Mai",
+      "location": "Chiang Mai",
+      "emoji": "🏮",
+      "intro": "Kochkurs, Berge und ein Himmel voller Lichter.",
+      "unlock": {
+        "type": "afterChapter",
+        "chapterID": "ch3"
+      },
+      "scenes": [
+        {
+          "id": "ch4-s1",
+          "role": "A",
+          "title": "Kochkurs",
+          "narration": "Auf einer Farm am Stadtrand beginnt euer Kochkurs. Die Lehrerin fragt, was ihr kochen möchtet.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag: grünes Curry.",
+            "options": [
+              {
+                "script": "แกงเขียวหวาน",
+                "romanization": "gɛɛng-khǐao-wǎan",
+                "meaning": "Grünes Curry",
+                "correct": true
+              },
+              {
+                "script": "ส้มตำ",
+                "romanization": "sôm-dtàm",
+                "meaning": "Papayasalat",
+                "correct": false
+              },
+              {
+                "script": "ข้าวผัด",
+                "romanization": "khâao-phàt",
+                "meaning": "Gebratener Reis",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch4-s2",
+          "role": "B",
+          "title": "Am Wok",
+          "narration": "Die Lehrerin reicht {B} eine Handvoll Chilis und schaut verschmitzt.",
+          "variants": [
+            {
+              "flag": "spicy",
+              "narration": "Die Lehrerin hat gehört, dass ihr in Bangkok mutig wart, und reicht {B} grinsend eine Handvoll Chilis."
+            },
+            {
+              "flag": "mild",
+              "narration": "Die Lehrerin reicht {B} eine Handvoll Chilis – und {A} schaut schon besorgt."
+            }
+          ],
+          "task": {
+            "prompt": "Sag: nur ein bisschen!",
+            "options": [
+              {
+                "script": "นิดหน่อย",
+                "romanization": "nít-nɔ̀i",
+                "meaning": "Ein bisschen",
+                "correct": true
+              },
+              {
+                "script": "มากๆ",
+                "romanization": "mâak mâak",
+                "meaning": "Ganz viel",
+                "correct": false
+              },
+              {
+                "script": "ไม่เอา",
+                "romanization": "mâi ao",
+                "meaning": "Will ich nicht",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch4-s3",
+          "role": "A",
+          "title": "Ausflug",
+          "narration": "Ein freier Nachmittag. Ihr überlegt, was ihr unternehmen wollt.",
+          "variants": [],
+          "task": {
+            "prompt": "Frag: Ist es weit?",
+            "options": [
+              {
+                "script": "ไกลไหม",
+                "romanization": "glai mǎi",
+                "meaning": "Ist es weit?",
+                "correct": true
+              },
+              {
+                "script": "แพงไหม",
+                "romanization": "phɛɛng mǎi",
+                "meaning": "Ist es teuer?",
+                "correct": false
+              },
+              {
+                "script": "เผ็ดไหม",
+                "romanization": "phèt mǎi",
+                "meaning": "Ist es scharf?",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [
+            {
+              "id": "ch4-s3-c1",
+              "text": "Ein Elefanten-Schutzgebiet besuchen (nur beobachten)",
+              "flag": "elephants"
+            },
+            {
+              "id": "ch4-s3-c2",
+              "text": "Zum Tempel auf dem Doi Suthep wandern",
+              "flag": "doi"
+            }
+          ],
+          "outro": null
+        },
+        {
+          "id": "ch4-s4",
+          "role": "B",
+          "title": "Pause",
+          "narration": "Was für ein Nachmittag.",
+          "variants": [
+            {
+              "flag": "elephants",
+              "narration": "Ein junger Elefant hat {B} mit Schlamm bespritzt. Ihr sitzt lachend und schmutzig am Fluss."
+            },
+            {
+              "flag": "doi",
+              "narration": "Über 300 Stufen hinauf zum goldenen Tempel. Oben liegt euch die ganze Stadt zu Füßen."
+            }
+          ],
+          "task": {
+            "prompt": "Sag: Ich bin müde.",
+            "options": [
+              {
+                "script": "เหนื่อยแล้ว",
+                "romanization": "nʉ̀ai lɛ́ɛo",
+                "meaning": "Ich bin müde",
+                "correct": true
+              },
+              {
+                "script": "หิวแล้ว",
+                "romanization": "hǐu lɛ́ɛo",
+                "meaning": "Ich habe Hunger",
+                "correct": false
+              },
+              {
+                "script": "อิ่มแล้ว",
+                "romanization": "ìm lɛ́ɛo",
+                "meaning": "Ich bin satt",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch4-s5",
+          "role": "A",
+          "title": "Yi Peng",
+          "narration": "Am Abend steigen tausende Laternen in den Himmel. Ein Mädchen verkauft sie am Straßenrand.",
+          "variants": [],
+          "task": {
+            "prompt": "Frag, was eine Laterne kostet.",
+            "options": [
+              {
+                "script": "โคมลอยเท่าไหร่",
+                "romanization": "khoom-lɔɔi thâo-rài",
+                "meaning": "Was kostet eine Laterne?",
+                "correct": true
+              },
+              {
+                "script": "โคมลอยอยู่ที่ไหน",
+                "romanization": "khoom-lɔɔi yùu thîi-nǎi",
+                "meaning": "Wo ist die Laterne?",
+                "correct": false
+              },
+              {
+                "script": "ไม่เอาโคมลอย",
+                "romanization": "mâi ao khoom-lɔɔi",
+                "meaning": "Keine Laterne",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch4-s6",
+          "role": "B",
+          "title": "Ein Wunsch",
+          "narration": "Ihr haltet die Laterne gemeinsam, bis sie warm genug ist, und lasst sie los.",
+          "variants": [
+            {
+              "flag": "wish",
+              "narration": "Wie damals im Tempel in Bangkok wünscht ihr euch etwas – und diesmal verratet ihr euch den Wunsch."
+            }
+          ],
+          "task": {
+            "prompt": "Sag {A}: Ich liebe dich.",
+            "options": [
+              {
+                "script": "ผมรักคุณ",
+                "romanization": "phǒm rák khun",
+                "meaning": "Ich liebe dich (Mann spricht)",
+                "correct": true
+              },
+              {
+                "script": "ฉันรักเธอ",
+                "romanization": "chǎn rák thəə",
+                "meaning": "Ich liebe dich (Frau spricht)",
+                "correct": true
+              },
+              {
+                "script": "ฉันหิว",
+                "romanization": "chǎn hǐu",
+                "meaning": "Ich habe Hunger",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": "Eure Laterne wird ein Punkt unter tausend Sternen."
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "ch5",
+      "order": 5,
+      "title": "Ab auf die Inseln",
+      "location": "Ko Lanta",
+      "emoji": "🏝️",
+      "intro": "Türkises Wasser, Hängematten und ein Gewitter zur rechten Zeit.",
+      "unlock": {
+        "type": "afterChapter",
+        "chapterID": "ch4"
+      },
+      "scenes": [
+        {
+          "id": "ch5-s1",
+          "role": "A",
+          "title": "Die Fähre",
+          "narration": "Mit Flieger und Fähre geht es in den Süden. Am Pier verkauft eine Frau Tickets nach Ko Lanta.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag: zwei Tickets, bitte.",
+            "options": [
+              {
+                "script": "ขอตั๋วสองใบ",
+                "romanization": "khɔ̌ɔ dtǔa sɔ̌ɔng bai",
+                "meaning": "Zwei Tickets, bitte",
+                "correct": true
+              },
+              {
+                "script": "ขอตั๋วหนึ่งใบ",
+                "romanization": "khɔ̌ɔ dtǔa nʉ̀ng bai",
+                "meaning": "Ein Ticket, bitte",
+                "correct": false
+              },
+              {
+                "script": "ขอน้ำสองขวด",
+                "romanization": "khɔ̌ɔ náam sɔ̌ɔng khùat",
+                "meaning": "Zwei Flaschen Wasser, bitte",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch5-s2",
+          "role": "B",
+          "title": "Der Bungalow",
+          "narration": "Ein Bungalow direkt am Strand, Hängematte inklusive. Der Besitzer fragt, wie lange ihr bleibt.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag: drei Nächte.",
+            "options": [
+              {
+                "script": "อยู่สามคืน",
+                "romanization": "yùu sǎam khʉʉn",
+                "meaning": "Drei Nächte",
+                "correct": true
+              },
+              {
+                "script": "อยู่สองคืน",
+                "romanization": "yùu sɔ̌ɔng khʉʉn",
+                "meaning": "Zwei Nächte",
+                "correct": false
+              },
+              {
+                "script": "อยู่สามปี",
+                "romanization": "yùu sǎam bpii",
+                "meaning": "Drei Jahre",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch5-s3",
+          "role": "A",
+          "title": "Strandtag",
+          "narration": "Das Meer glitzert. {B} hat schon die Taucherbrille in der Hand.",
+          "variants": [],
+          "task": {
+            "prompt": "Frag {B}: Kannst du schwimmen?",
+            "options": [
+              {
+                "script": "ว่ายน้ำได้ไหม",
+                "romanization": "wâai-náam dâai mǎi",
+                "meaning": "Kannst du schwimmen?",
+                "correct": true
+              },
+              {
+                "script": "กินข้าวได้ไหม",
+                "romanization": "gin khâao dâai mǎi",
+                "meaning": "Kannst du essen?",
+                "correct": false
+              },
+              {
+                "script": "นอนได้ไหม",
+                "romanization": "nɔɔn dâai mǎi",
+                "meaning": "Kannst du schlafen?",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [
+            {
+              "id": "ch5-s3-c1",
+              "text": "Schnorcheltour zu den Korallen",
+              "flag": "snorkel"
+            },
+            {
+              "id": "ch5-s3-c2",
+              "text": "Faulenzen in der Hängematte",
+              "flag": "relax"
+            }
+          ],
+          "outro": null
+        },
+        {
+          "id": "ch5-s4",
+          "role": "B",
+          "title": "Sonnenbrand",
+          "narration": "Ein langer Tag in der Sonne.",
+          "variants": [
+            {
+              "flag": "snorkel",
+              "narration": "Bunte Fische, ein neugieriger Schildkrötenkopf – und ein knallroter Rücken bei {A}."
+            },
+            {
+              "flag": "relax",
+              "narration": "Drei Kapitel in der Hängematte gelesen, zweimal eingeschlafen – und die Nase von {A} ist knallrot."
+            }
+          ],
+          "task": {
+            "prompt": "Sag: Die Sonne ist sehr heiß.",
+            "options": [
+              {
+                "script": "แดดร้อนมาก",
+                "romanization": "dɛ̀ɛt rɔ́ɔn mâak",
+                "meaning": "Die Sonne ist sehr heiß",
+                "correct": true
+              },
+              {
+                "script": "ฝนตกมาก",
+                "romanization": "fǒn dtòk mâak",
+                "meaning": "Es regnet stark",
+                "correct": false
+              },
+              {
+                "script": "หนาวมาก",
+                "romanization": "nǎao mâak",
+                "meaning": "Es ist sehr kalt",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch5-s5",
+          "role": "A",
+          "title": "Strandküche",
+          "narration": "Am Abend brutzelt frischer Fisch über der Glut. Der Koch fragt, was ihr möchtet.",
+          "variants": [],
+          "task": {
+            "prompt": "Bestell gegrillten Fisch.",
+            "options": [
+              {
+                "script": "ขอปลาเผา",
+                "romanization": "khɔ̌ɔ bplaa-phǎo",
+                "meaning": "Gegrillten Fisch, bitte",
+                "correct": true
+              },
+              {
+                "script": "ขอไก่ทอด",
+                "romanization": "khɔ̌ɔ gài-thɔ̂ɔt",
+                "meaning": "Frittiertes Huhn, bitte",
+                "correct": false
+              },
+              {
+                "script": "ขอหมูปิ้ง",
+                "romanization": "khɔ̌ɔ mǔu-bpîng",
+                "meaning": "Grillspieß vom Schwein, bitte",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch5-s6",
+          "role": "B",
+          "title": "Gewitter",
+          "narration": "Plötzlich Tropenregen! Ihr rettet euch unter ein Palmendach, nass bis auf die Haut, und lacht.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag: Es regnet!",
+            "options": [
+              {
+                "script": "ฝนตกแล้ว",
+                "romanization": "fǒn dtòk lɛ́ɛo",
+                "meaning": "Es regnet!",
+                "correct": true
+              },
+              {
+                "script": "แดดออกแล้ว",
+                "romanization": "dɛ̀ɛt ɔ̀ɔk lɛ́ɛo",
+                "meaning": "Die Sonne kommt raus",
+                "correct": false
+              },
+              {
+                "script": "หนาวแล้ว",
+                "romanization": "nǎao lɛ́ɛo",
+                "meaning": "Jetzt ist es kalt",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": "Der Regen hört so schnell auf, wie er kam. Über dem Meer steht ein Regenbogen."
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "ch6",
+      "order": 6,
+      "title": "Ein Versprechen bei Sonnenuntergang",
+      "location": "Ko Lanta",
+      "emoji": "🌅",
+      "intro": "Bonus-Kapitel: Das Finale eurer ersten Reise, freigeschaltet durch euer gemeinsames Wochenziel.",
+      "unlock": {
+        "type": "weeklyGoal",
+        "chapterID": "ch5"
+      },
+      "scenes": [
+        {
+          "id": "ch6-s1",
+          "role": "A",
+          "title": "Der letzte Morgen",
+          "narration": "Der letzte Tag auf der Insel. {B} blinzelt verschlafen in die Sonne.",
+          "variants": [
+            {
+              "flag": "stars",
+              "narration": "Der letzte Tag auf der Insel. Wie damals im Nachtzug liegt ihr nebeneinander, und {B} blinzelt verschlafen in die Sonne."
+            }
+          ],
+          "task": {
+            "prompt": "Frag {B}: Schon wach?",
+            "options": [
+              {
+                "script": "ตื่นแล้วเหรอ",
+                "romanization": "dtʉ̀ʉn lɛ́ɛo rə̌ə",
+                "meaning": "Schon wach?",
+                "correct": true
+              },
+              {
+                "script": "ฝันดีนะ",
+                "romanization": "fǎn-dii ná",
+                "meaning": "Träum süß",
+                "correct": false
+              },
+              {
+                "script": "นอนแล้ว",
+                "romanization": "nɔɔn lɛ́ɛo",
+                "meaning": "Schon schlafen gegangen",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch6-s2",
+          "role": "B",
+          "title": "Ein kleines Geschenk",
+          "narration": "{B} hat auf dem Markt heimlich ein geflochtenes Armband gekauft.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag: Das ist ein Geschenk für dich.",
+            "options": [
+              {
+                "script": "นี่ของขวัญให้คุณ",
+                "romanization": "nîi khɔ̌ɔng-khwǎn hâi khun",
+                "meaning": "Das ist ein Geschenk für dich",
+                "correct": true
+              },
+              {
+                "script": "นี่เงินให้คุณ",
+                "romanization": "nîi ngən hâi khun",
+                "meaning": "Das ist Geld für dich",
+                "correct": false
+              },
+              {
+                "script": "นี่ยาให้คุณ",
+                "romanization": "nîi yaa hâi khun",
+                "meaning": "Das ist Medizin für dich",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch6-s3",
+          "role": "A",
+          "title": "Überraschung",
+          "narration": "{A} bindet sich das Armband ums Handgelenk und wird ein bisschen rot.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag: Wie süß!",
+            "options": [
+              {
+                "script": "น่ารักจัง",
+                "romanization": "nâa-rák jang",
+                "meaning": "Wie süß!",
+                "correct": true
+              },
+              {
+                "script": "น่ากลัวจัง",
+                "romanization": "nâa-glua jang",
+                "meaning": "Wie gruselig!",
+                "correct": false
+              },
+              {
+                "script": "เหนื่อยจัง",
+                "romanization": "nʉ̀ai jang",
+                "meaning": "So müde!",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch6-s4",
+          "role": "B",
+          "title": "Wohin zum Abschied?",
+          "narration": "Die Sonne steht schon tief. Ein letzter Abend auf der Insel.",
+          "variants": [],
+          "task": {
+            "prompt": "Frag: Gehen wir zusammen?",
+            "options": [
+              {
+                "script": "ไปด้วยกันไหม",
+                "romanization": "bpai dûai-gan mǎi",
+                "meaning": "Gehen wir zusammen?",
+                "correct": true
+              },
+              {
+                "script": "ไปคนเดียวไหม",
+                "romanization": "bpai khon-diao mǎi",
+                "meaning": "Gehst du allein?",
+                "correct": false
+              },
+              {
+                "script": "ไปไหนมา",
+                "romanization": "bpai nǎi maa",
+                "meaning": "Wo warst du?",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [
+            {
+              "id": "ch6-s4-c1",
+              "text": "Auf den Aussichtsfelsen klettern",
+              "flag": "rock"
+            },
+            {
+              "id": "ch6-s4-c2",
+              "text": "Am Strand bleiben, die Füße im Wasser",
+              "flag": "beach"
+            }
+          ],
+          "outro": null
+        },
+        {
+          "id": "ch6-s5",
+          "role": "A",
+          "title": "Goldene Stunde",
+          "narration": "Die Sonne sinkt ins Meer.",
+          "variants": [
+            {
+              "flag": "rock",
+              "narration": "Oben auf dem Felsen, außer Atem und Hand in Hand, seht ihr die Sonne ins Meer sinken."
+            },
+            {
+              "flag": "beach",
+              "narration": "Die Wellen umspülen eure Füße, während die Sonne glühend ins Meer sinkt."
+            }
+          ],
+          "task": {
+            "prompt": "Sag: Für immer zusammen.",
+            "options": [
+              {
+                "script": "อยู่ด้วยกันตลอดไป",
+                "romanization": "yùu dûai-gan dtà-lɔ̀ɔt bpai",
+                "meaning": "Für immer zusammen",
+                "correct": true
+              },
+              {
+                "script": "ไปด้วยกันพรุ่งนี้",
+                "romanization": "bpai dûai-gan phrûng-níi",
+                "meaning": "Morgen gehen wir zusammen",
+                "correct": false
+              },
+              {
+                "script": "อยู่คนเดียวตลอดไป",
+                "romanization": "yùu khon-diao dtà-lɔ̀ɔt bpai",
+                "meaning": "Für immer allein",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": null
+        },
+        {
+          "id": "ch6-s6",
+          "role": "B",
+          "title": "Versprochen",
+          "narration": "Der Himmel leuchtet koralle, dann tiefblau. Ein Moment, der bleibt.",
+          "variants": [],
+          "task": {
+            "prompt": "Sag: Versprochen.",
+            "options": [
+              {
+                "script": "สัญญา",
+                "romanization": "sǎn-yaa",
+                "meaning": "Versprochen",
+                "correct": true
+              },
+              {
+                "script": "ไม่รู้",
+                "romanization": "mâi rúu",
+                "meaning": "Weiß nicht",
+                "correct": false
+              },
+              {
+                "script": "เดี๋ยวก่อน",
+                "romanization": "dǐao gɔ̀ɔn",
+                "meaning": "Moment mal",
+                "correct": false
+              }
+            ]
+          },
+          "choices": [],
+          "outro": "Eure erste Reise ist geschafft. Thailand hat aber noch viele Geschichten für euch – Fortsetzung folgt."
+        }
+      ],
+      "reviewed": false
+    }
+  ]
+}

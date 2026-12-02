@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sprachduett sentences",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "sentences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.\\-]*$"
+          },
+          "script": {
+            "type": "string",
+            "minLength": 1
+          },
+          "romanization": {
+            "type": "string",
+            "minLength": 1
+          },
+          "meaning": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tokens": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "script": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "romanization": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "script",
+                "romanization"
+              ]
+            }
+          },
+          "wordIDs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.\\-]*$"
+            }
+          },
+          "note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "audio": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reviewed": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "script",
+          "romanization",
+          "meaning",
+          "tokens",
+          "wordIDs",
+          "note",
+          "audio",
+          "reviewed"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "sentences"
+  ]
+}

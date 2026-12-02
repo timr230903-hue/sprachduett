@@ -1,0 +1,221 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sprachduett story",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "chapters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.\\-]*$"
+          },
+          "order": {
+            "type": "integer"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "location": {
+            "type": "string",
+            "minLength": 1
+          },
+          "emoji": {
+            "type": "string",
+            "minLength": 1
+          },
+          "intro": {
+            "type": "string",
+            "minLength": 1
+          },
+          "unlock": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "enum": [
+                  "start",
+                  "afterChapter",
+                  "weeklyGoal"
+                ]
+              },
+              "chapterID": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "type",
+              "chapterID"
+            ]
+          },
+          "reviewed": {
+            "type": "boolean"
+          },
+          "scenes": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.\\-]*$"
+                },
+                "role": {
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                },
+                "title": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "narration": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "variants": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "flag": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "narration": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "flag",
+                      "narration"
+                    ]
+                  }
+                },
+                "task": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "prompt": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "options": {
+                      "type": "array",
+                      "minItems": 2,
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                          "script": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "romanization": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "meaning": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "correct": {
+                            "type": "boolean"
+                          }
+                        },
+                        "required": [
+                          "script",
+                          "romanization",
+                          "meaning",
+                          "correct"
+                        ]
+                      }
+                    }
+                  },
+                  "required": [
+                    "prompt",
+                    "options"
+                  ]
+                },
+                "choices": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.\\-]*$"
+                      },
+                      "text": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "flag": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "text",
+                      "flag"
+                    ]
+                  }
+                },
+                "outro": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "role",
+                "title",
+                "narration",
+                "variants",
+                "task",
+                "choices",
+                "outro"
+              ]
+            }
+          }
+        },
+        "required": [
+          "id",
+          "order",
+          "title",
+          "location",
+          "emoji",
+          "intro",
+          "unlock",
+          "reviewed",
+          "scenes"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "chapters"
+  ]
+}

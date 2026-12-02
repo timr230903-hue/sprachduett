@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sprachduett manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.\\-]*$"
+    },
+    "schemaVersion": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "language": {
+      "type": "string",
+      "minLength": 1
+    },
+    "languageName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "locale": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sourceLanguage": {
+      "type": "string",
+      "minLength": 1
+    },
+    "romanization": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hasTones": {
+      "type": "boolean"
+    },
+    "hasScript": {
+      "type": "boolean"
+    },
+    "scriptName": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "files": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "words": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sentences": {
+          "type": "string",
+          "minLength": 1
+        },
+        "units": {
+          "type": "string",
+          "minLength": 1
+        },
+        "story": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tones": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "script": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "words",
+        "sentences",
+        "units",
+        "story"
+      ]
+    },
+    "reviewed": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "id",
+    "schemaVersion",
+    "version",
+    "language",
+    "languageName",
+    "locale",
+    "sourceLanguage",
+    "romanization",
+    "hasTones",
+    "hasScript",
+    "scriptName",
+    "files",
+    "reviewed"
+  ]
+}

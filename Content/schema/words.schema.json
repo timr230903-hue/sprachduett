@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sprachduett words",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "words": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.\\-]*$"
+          },
+          "script": {
+            "type": "string",
+            "minLength": 1
+          },
+          "romanization": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tones": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "mid",
+                "low",
+                "falling",
+                "high",
+                "rising"
+              ]
+            }
+          },
+          "meaning": {
+            "type": "string",
+            "minLength": 1
+          },
+          "category": {
+            "type": "string",
+            "minLength": 1
+          },
+          "note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "audio": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reviewed": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "script",
+          "romanization",
+          "tones",
+          "meaning",
+          "category",
+          "note",
+          "audio",
+          "reviewed"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "words"
+  ]
+}

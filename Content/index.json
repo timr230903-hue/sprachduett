@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "defaultPack": "th-de",
+  "packs": [
+    {
+      "id": "th-de",
+      "path": "th",
+      "title": "Thailändisch",
+      "flag": "🇹🇭"
+    }
+  ]
+}

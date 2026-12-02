@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "characters": [
+    {
+      "id": "ch-ko",
+      "character": "ก",
+      "name": "gɔɔ gài",
+      "kind": "consonant",
+      "consonantClass": "middle",
+      "sound": "g",
+      "hint": "ไก่ – Huhn"
+    },
+    {
+      "id": "ch-kho",
+      "character": "ข",
+      "name": "khɔ̌ɔ khài",
+      "kind": "consonant",
+      "consonantClass": "high",
+      "sound": "kh",
+      "hint": "ไข่ – Ei"
+    },
+    {
+      "id": "ch-khokhwai",
+      "character": "ค",
+      "name": "khɔɔ khwaai",
+      "kind": "consonant",
+      "consonantClass": "low",
+      "sound": "kh",
+      "hint": "ควาย – Wasserbüffel"
+    },
+    {
+      "id": "ch-ngo",
+      "character": "ง",
+      "name": "ngɔɔ nguu",
+      "kind": "consonant",
+      "consonantClass": "low",
+      "sound": "ng",
+      "hint": "งู – Schlange"
+    },
+    {
+      "id": "ch-jo",
+      "character": "จ",
+      "name": "jɔɔ jaan",
+      "kind": "consonant",
+      "consonantClass": "middle",
+      "sound": "j",
+      "hint": "จาน – Teller"
+    },
+    {
+      "id": "ch-cho",
+      "character": "ช",
+      "name": "chɔɔ cháang",
+      "kind": "consonant",
+      "consonantClass": "low",
+      "sound": "ch",
+      "hint": "ช้าง – Elefant"
+    },
+    {
+      "id": "ch-so",
+      "character": "ซ",
+      "name": "sɔɔ sôo",
+      "kind": "consonant",
+      "consonantClass": "low",
+      "sound": "s",
+      "hint": "โซ่ – Kette"
+    },
+    {
+      "id": "ch-do",
+      "character": "ด",
+      "name": "dɔɔ dèk",
+      "kind": "consonant",
+      "consonantClass": "middle",
+      "sound": "d",
+      "hint": "เด็ก – Kind"
+    },
+    {
+      "id": "ch-dto",
+      "character": "ต",
+      "name": "dtɔɔ dtào",
+      "kind": "consonant",
+      "consonantClass": "middle",
+      "sound": "dt",
+      "hint": "เต่า – Schildkröte"
+    },
+    {
+      "id": "ch-tho",
+      "character": "ถ",
+      "name": "thɔ̌ɔ thǔng",
+      "kind": "consonant",
+      "consonantClass": "high",
+      "sound": "th",
+      "hint": "ถุง – Beutel"
+    },
+    {
+      "id": "ch-thothahan",
+      "character": "ท",
+      "name": "thɔɔ thá-hǎan",
+      "kind": "consonant",
+      "consonantClass": "low",
+      "sound": "th",
+      "hint": "ทหาร – Soldat"
+    },
+    {
+      "id": "ch-no",
+      "character": "น",
+      "name": "nɔɔ nǔu",
+      "kind": "consonant",
+      "consonantClass": "low",
+      "sound": "n",
+      "hint": "หนู – Maus"
+    },
+    {
+      "id": "ch-bo",
+      "character": "บ",
+      "name": "bɔɔ bai-máai",
+      "kind": "consonant",
+      "consonantClass": "middle",
+      "sound": "b",
+      "hint": "ใบไม้ – Blatt"
+    },
+    {
+      "id": "ch-bpo",
+      "character": "ป",
+      "name": "bpɔɔ bplaa",
+      "kind": "consonant",
+      "consonantClass": "middle",
+      "sound": "bp",
+      "hint": "ปลา – Fisch"
+    },
+    {
+      "id": "ch-pho",
+      "character": "ผ",
+      "name": "phɔ̌ɔ phʉ̂ng",
+      "kind": "consonant",
+      "consonantClass": "high",
+      "sound": "ph",
+      "hint": "ผึ้ง – Biene"
+    },
+    {
+      "id": "ch-fo",
+      "character": "ฝ",
+      "name": "fɔ̌ɔ fǎa",
+      "kind": "consonant",
+      "consonantClass": "high",
+      "sound": "f",
+      "hint": "ฝา – Deckel"
+    },
+    {
+      "id": "ch-phophan",
+      "character": "พ",
+      "name": "phɔɔ phaan",
+      "kind": "consonant",
+      "consonantClass": "low",
+      "sound": "ph",
+      "hint": "พาน – Opferschale"
+    },
+    {
+      "id": "ch-fofan",
+      "character": "ฟ",
+      "name": "fɔɔ fan",
+      "kind": "consonant",
+      "consonantClass": "low",
+      "sound": "f",
+      "hint": "ฟัน – Zahn"
+    },
+    {
+      "id": "ch-mo",
+      "character": "ม",
+      "name": "mɔɔ máa",
+      "kind": "consonant",
+      "consonantClass": "low",
+      "sound": "m",
+      "hint": "ม้า – Pferd"
+    },
+    {
+      "id": "ch-yo",
+      "character": "ย",
+      "name": "yɔɔ yák",
+      "kind": "consonant",
+      "consonantClass": "low",
+      "sound": "y",
+      "hint": "ยักษ์ – Riese"
+    },
+    {
+      "id": "ch-ro",
+      "character": "ร",
+      "name": "rɔɔ rʉa",
+      "kind": "consonant",
+      "consonantClass": "low",
+      "sound": "r",
+      "hint": "เรือ – Boot"
+    },
+    {
+      "id": "ch-lo",
+      "character": "ล",
+      "name": "lɔɔ ling",
+      "kind": "consonant",
+      "consonantClass": "low",
+      "sound": "l",
+      "hint": "ลิง – Affe"
+    },
+    {
+      "id": "ch-wo",
+      "character": "ว",
+      "name": "wɔɔ wɛ̌ɛn",
+      "kind": "consonant",
+      "consonantClass": "low",
+      "sound": "w",
+      "hint": "แหวน – Ring"
+    },
+    {
+      "id": "ch-sosuea",
+      "character": "ส",
+      "name": "sɔ̌ɔ sʉ̌a",
+      "kind": "consonant",
+      "consonantClass": "high",
+      "sound": "s",
+      "hint": "เสือ – Tiger"
+    },
+    {
+      "id": "ch-ho",
+      "character": "ห",
+      "name": "hɔ̌ɔ hìip",
+      "kind": "consonant",
+      "consonantClass": "high",
+      "sound": "h",
+      "hint": "หีบ – Truhe"
+    },
+    {
+      "id": "ch-o",
+      "character": "อ",
+      "name": "ɔɔ àang",
+      "kind": "consonant",
+      "consonantClass": "middle",
+      "sound": "– (stummer Träger)",
+      "hint": "อ่าง – Schüssel"
+    },
+    {
+      "id": "ch-aa",
+      "character": "า",
+      "name": "sà-rà aa",
+      "kind": "vowel",
+      "consonantClass": null,
+      "sound": "aa",
+      "hint": "langes a, steht hinter dem Konsonanten"
+    },
+    {
+      "id": "ch-ii",
+      "character": "ี",
+      "name": "sà-rà ii",
+      "kind": "vowel",
+      "consonantClass": null,
+      "sound": "ii",
+      "hint": "langes i, steht über dem Konsonanten"
+    },
+    {
+      "id": "ch-uu",
+      "character": "ู",
+      "name": "sà-rà uu",
+      "kind": "vowel",
+      "consonantClass": null,
+      "sound": "uu",
+      "hint": "langes u, steht unter dem Konsonanten"
+    },
+    {
+      "id": "ch-ee",
+      "character": "เ",
+      "name": "sà-rà ee",
+      "kind": "vowel",
+      "consonantClass": null,
+      "sound": "ee",
+      "hint": "langes e, steht vor dem Konsonanten"
+    },
+    {
+      "id": "ch-ae",
+      "character": "แ",
+      "name": "sà-rà ɛɛ",
+      "kind": "vowel",
+      "consonantClass": null,
+      "sound": "ɛɛ",
+      "hint": "offenes ä, steht vor dem Konsonanten"
+    },
+    {
+      "id": "ch-oo",
+      "character": "โ",
+      "name": "sà-rà oo",
+      "kind": "vowel",
+      "consonantClass": null,
+      "sound": "oo",
+      "hint": "langes o, steht vor dem Konsonanten"
+    },
+    {
+      "id": "ch-ai",
+      "character": "ไ",
+      "name": "sà-rà ai mai-má-laai",
+      "kind": "vowel",
+      "consonantClass": null,
+      "sound": "ai",
+      "hint": "ai, steht vor dem Konsonanten"
+    },
+    {
+      "id": "ch-am",
+      "character": "ำ",
+      "name": "sà-rà am",
+      "kind": "vowel",
+      "consonantClass": null,
+      "sound": "am",
+      "hint": "am, hinter dem Konsonanten"
+    },
+    {
+      "id": "ch-maiek",
+      "character": "่",
+      "name": "mái èek",
+      "kind": "toneMark",
+      "consonantClass": null,
+      "sound": "Tonzeichen 1",
+      "hint": "macht meist einen tiefen oder fallenden Ton"
+    },
+    {
+      "id": "ch-maitho",
+      "character": "้",
+      "name": "mái thoo",
+      "kind": "toneMark",
+      "consonantClass": null,
+      "sound": "Tonzeichen 2",
+      "hint": "macht meist einen fallenden oder hohen Ton"
+    },
+    {
+      "id": "ch-maitri",
+      "character": "๊",
+      "name": "mái dtrii",
+      "kind": "toneMark",
+      "consonantClass": null,
+      "sound": "Tonzeichen 3",
+      "hint": "hoher Ton (nur bei Mittelklasse)"
+    },
+    {
+      "id": "ch-maijattawa",
+      "character": "๋",
+      "name": "mái jàt-dtà-waa",
+      "kind": "toneMark",
+      "consonantClass": null,
+      "sound": "Tonzeichen 4",
+      "hint": "steigender Ton (nur bei Mittelklasse)"
+    }
+  ]
+}

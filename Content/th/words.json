@@ -1,0 +1,7854 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "w-pol-01",
+      "script": "สวัสดี",
+      "romanization": "sà-wàt-dii",
+      "tones": [
+        "low",
+        "low",
+        "mid"
+      ],
+      "meaning": "Hallo",
+      "category": "hoeflichkeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pol-02",
+      "script": "ครับ",
+      "romanization": "khráp",
+      "tones": [
+        "high"
+      ],
+      "meaning": "höfliche Partikel, männlich",
+      "category": "hoeflichkeit",
+      "note": "Männer beenden höfliche Sätze damit. Gesprochen meist hoch: khráp.",
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pol-03",
+      "script": "ค่ะ",
+      "romanization": "khâ",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "höfliche Partikel, weiblich, Aussage",
+      "category": "hoeflichkeit",
+      "note": "Frauen in Aussagen.",
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pol-04",
+      "script": "คะ",
+      "romanization": "khá",
+      "tones": [
+        "high"
+      ],
+      "meaning": "höfliche Partikel, weiblich, Frage",
+      "category": "hoeflichkeit",
+      "note": "Frauen in Fragen.",
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pol-05",
+      "script": "ขอบคุณ",
+      "romanization": "khɔ̀ɔp-khun",
+      "tones": [
+        "low",
+        "mid"
+      ],
+      "meaning": "danke",
+      "category": "hoeflichkeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pol-06",
+      "script": "ขอบคุณมาก",
+      "romanization": "khɔ̀ɔp-khun mâak",
+      "tones": [
+        "low",
+        "mid",
+        "falling"
+      ],
+      "meaning": "vielen Dank",
+      "category": "hoeflichkeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pol-07",
+      "script": "ไม่เป็นไร",
+      "romanization": "mâi-bpen-rai",
+      "tones": [
+        "falling",
+        "mid",
+        "mid"
+      ],
+      "meaning": "kein Problem, gern geschehen",
+      "category": "hoeflichkeit",
+      "note": "Typisch thailändische Gelassenheit: auch „macht nichts“.",
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pol-08",
+      "script": "ขอโทษ",
+      "romanization": "khɔ̌ɔ-thôot",
+      "tones": [
+        "rising",
+        "falling"
+      ],
+      "meaning": "Entschuldigung",
+      "category": "hoeflichkeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pol-09",
+      "script": "ใช่",
+      "romanization": "châi",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "ja",
+      "category": "hoeflichkeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pol-10",
+      "script": "ไม่ใช่",
+      "romanization": "mâi-châi",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "meaning": "nein, nicht so",
+      "category": "hoeflichkeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pol-11",
+      "script": "ได้",
+      "romanization": "dâai",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "kann, okay, es geht",
+      "category": "hoeflichkeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pol-12",
+      "script": "ไม่ได้",
+      "romanization": "mâi-dâai",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "meaning": "geht nicht",
+      "category": "hoeflichkeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pol-13",
+      "script": "เชิญ",
+      "romanization": "chəən",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "bitte sehr, nur zu",
+      "category": "hoeflichkeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pol-14",
+      "script": "นะ",
+      "romanization": "ná",
+      "tones": [
+        "high"
+      ],
+      "meaning": "weicher Ton am Satzende",
+      "category": "hoeflichkeit",
+      "note": "Macht Sätze weicher und freundlicher.",
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pol-15",
+      "script": "สบายดี",
+      "romanization": "sà-baai-dii",
+      "tones": [
+        "low",
+        "mid",
+        "mid"
+      ],
+      "meaning": "mir geht es gut",
+      "category": "hoeflichkeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pol-16",
+      "script": "สบายดีไหม",
+      "romanization": "sà-baai-dii mǎi",
+      "tones": [
+        "low",
+        "mid",
+        "mid",
+        "rising"
+      ],
+      "meaning": "wie geht es dir?",
+      "category": "hoeflichkeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pol-17",
+      "script": "ยินดีที่ได้รู้จัก",
+      "romanization": "yin-dii thîi dâai rúu-jàk",
+      "tones": [
+        "mid",
+        "mid",
+        "falling",
+        "falling",
+        "high",
+        "low"
+      ],
+      "meaning": "freut mich",
+      "category": "hoeflichkeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pol-18",
+      "script": "ลาก่อน",
+      "romanization": "laa-gɔ̀ɔn",
+      "tones": [
+        "mid",
+        "low"
+      ],
+      "meaning": "auf Wiedersehen",
+      "category": "hoeflichkeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pol-19",
+      "script": "แล้วเจอกัน",
+      "romanization": "lɛ́ɛo jəə gan",
+      "tones": [
+        "high",
+        "mid",
+        "mid"
+      ],
+      "meaning": "bis später",
+      "category": "hoeflichkeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pol-20",
+      "script": "กินข้าวยัง",
+      "romanization": "gin khâao yang",
+      "tones": [
+        "mid",
+        "falling",
+        "mid"
+      ],
+      "meaning": "schon gegessen? (gesprochenes Hallo)",
+      "category": "hoeflichkeit",
+      "note": "Alltagsgruß unter Vertrauten.",
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pol-21",
+      "script": "ฝันดี",
+      "romanization": "fǎn-dii",
+      "tones": [
+        "rising",
+        "mid"
+      ],
+      "meaning": "schlaf gut",
+      "category": "hoeflichkeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pol-22",
+      "script": "โชคดี",
+      "romanization": "chôok-dii",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "meaning": "viel Glück",
+      "category": "hoeflichkeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pro-01",
+      "script": "ผม",
+      "romanization": "phǒm",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "ich (Mann spricht)",
+      "category": "pronomen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pro-02",
+      "script": "ฉัน",
+      "romanization": "chǎn",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "ich, weiblich oder neutral",
+      "category": "pronomen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pro-03",
+      "script": "เรา",
+      "romanization": "rao",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "wir",
+      "category": "pronomen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pro-04",
+      "script": "คุณ",
+      "romanization": "khun",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "du, Sie",
+      "category": "pronomen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pro-06",
+      "script": "เขา",
+      "romanization": "khǎo",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "er, sie",
+      "category": "pronomen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pro-07",
+      "script": "เธอ",
+      "romanization": "thəə",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "du, vertraut",
+      "category": "pronomen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pro-08",
+      "script": "พวกเขา",
+      "romanization": "phûak-khǎo",
+      "tones": [
+        "falling",
+        "rising"
+      ],
+      "meaning": "sie, Plural",
+      "category": "pronomen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pro-09",
+      "script": "ใคร",
+      "romanization": "khrai",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "wer",
+      "category": "pronomen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pro-10",
+      "script": "อะไร",
+      "romanization": "à-rai",
+      "tones": [
+        "low",
+        "mid"
+      ],
+      "meaning": "was",
+      "category": "pronomen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pro-11",
+      "script": "ที่ไหน",
+      "romanization": "thîi-nǎi",
+      "tones": [
+        "falling",
+        "rising"
+      ],
+      "meaning": "wo",
+      "category": "pronomen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pro-12",
+      "script": "เมื่อไหร่",
+      "romanization": "mʉ̂a-rài",
+      "tones": [
+        "falling",
+        "low"
+      ],
+      "meaning": "wann",
+      "category": "pronomen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pro-13",
+      "script": "ทำไม",
+      "romanization": "tham-mai",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "warum",
+      "category": "pronomen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pro-14",
+      "script": "ยังไง",
+      "romanization": "yang-ngai",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "wie",
+      "category": "pronomen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pro-15",
+      "script": "คน",
+      "romanization": "khon",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Mensch, Person",
+      "category": "pronomen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pro-16",
+      "script": "เพื่อน",
+      "romanization": "phʉ̂an",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Freund, Freundin",
+      "category": "pronomen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pro-17",
+      "script": "แฟน",
+      "romanization": "fɛɛn",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Freund, Freundin, fest",
+      "category": "pronomen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-pro-18",
+      "script": "ชื่อ",
+      "romanization": "chʉ̂ʉ",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Name",
+      "category": "pronomen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fra-01",
+      "script": "ไหม",
+      "romanization": "mǎi",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "Fragepartikel (…?)",
+      "category": "fragen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fra-02",
+      "script": "หรือ",
+      "romanization": "rʉ̌ʉ",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "oder",
+      "category": "fragen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fra-03",
+      "script": "กี่",
+      "romanization": "gìi",
+      "tones": [
+        "low"
+      ],
+      "meaning": "wie viele",
+      "category": "fragen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fra-04",
+      "script": "เท่าไหร่",
+      "romanization": "thâo-rài",
+      "tones": [
+        "falling",
+        "low"
+      ],
+      "meaning": "wie viel (kostet das)?",
+      "category": "fragen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fra-05",
+      "script": "อันไหน",
+      "romanization": "an-nǎi",
+      "tones": [
+        "mid",
+        "rising"
+      ],
+      "meaning": "welches",
+      "category": "fragen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fra-08",
+      "script": "ได้ไหม",
+      "romanization": "dâai mǎi",
+      "tones": [
+        "falling",
+        "rising"
+      ],
+      "meaning": "geht das?",
+      "category": "fragen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fra-09",
+      "script": "หรือยัง",
+      "romanization": "rʉ̌ʉ yang",
+      "tones": [
+        "rising",
+        "mid"
+      ],
+      "meaning": "schon?",
+      "category": "fragen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fra-10",
+      "script": "จริงเหรอ",
+      "romanization": "jing rə̌ə",
+      "tones": [
+        "mid",
+        "rising"
+      ],
+      "meaning": "echt?",
+      "category": "fragen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fra-11",
+      "script": "อะไรนะ",
+      "romanization": "à-rai ná",
+      "tones": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "meaning": "wie bitte?",
+      "category": "fragen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fra-12",
+      "script": "อีกที",
+      "romanization": "ìik-thii",
+      "tones": [
+        "low",
+        "mid"
+      ],
+      "meaning": "noch einmal",
+      "category": "fragen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fra-13",
+      "script": "ช้าๆ",
+      "romanization": "cháa cháa",
+      "tones": [
+        "high",
+        "high"
+      ],
+      "meaning": "langsam",
+      "category": "fragen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fra-14",
+      "script": "พูดอีกทีได้ไหม",
+      "romanization": "phûut ìik thii dâai mǎi",
+      "tones": [
+        "falling",
+        "low",
+        "mid",
+        "falling",
+        "rising"
+      ],
+      "meaning": "kannst du das noch einmal sagen?",
+      "category": "fragen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-00",
+      "script": "ศูนย์",
+      "romanization": "sǔun",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "null",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-01",
+      "script": "หนึ่ง",
+      "romanization": "nʉ̀ng",
+      "tones": [
+        "low"
+      ],
+      "meaning": "eins",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-02",
+      "script": "สอง",
+      "romanization": "sɔ̌ɔng",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "zwei",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-03",
+      "script": "สาม",
+      "romanization": "sǎam",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "drei",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-04",
+      "script": "สี่",
+      "romanization": "sìi",
+      "tones": [
+        "low"
+      ],
+      "meaning": "vier",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-05",
+      "script": "ห้า",
+      "romanization": "hâa",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "fünf",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-06",
+      "script": "หก",
+      "romanization": "hòk",
+      "tones": [
+        "low"
+      ],
+      "meaning": "sechs",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-07",
+      "script": "เจ็ด",
+      "romanization": "jèt",
+      "tones": [
+        "low"
+      ],
+      "meaning": "sieben",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-08",
+      "script": "แปด",
+      "romanization": "bpɛ̀ɛt",
+      "tones": [
+        "low"
+      ],
+      "meaning": "acht",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-09",
+      "script": "เก้า",
+      "romanization": "gâao",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "neun",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-10",
+      "script": "สิบ",
+      "romanization": "sìp",
+      "tones": [
+        "low"
+      ],
+      "meaning": "zehn",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-11",
+      "script": "สิบเอ็ด",
+      "romanization": "sìp-èt",
+      "tones": [
+        "low",
+        "low"
+      ],
+      "meaning": "elf",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-12",
+      "script": "สิบสอง",
+      "romanization": "sìp-sɔ̌ɔng",
+      "tones": [
+        "low",
+        "rising"
+      ],
+      "meaning": "zwölf",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-20",
+      "script": "ยี่สิบ",
+      "romanization": "yîi-sìp",
+      "tones": [
+        "falling",
+        "low"
+      ],
+      "meaning": "zwanzig",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-21",
+      "script": "ยี่สิบเอ็ด",
+      "romanization": "yîi-sìp-èt",
+      "tones": [
+        "falling",
+        "low",
+        "low"
+      ],
+      "meaning": "einundzwanzig",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-30",
+      "script": "สามสิบ",
+      "romanization": "sǎam-sìp",
+      "tones": [
+        "rising",
+        "low"
+      ],
+      "meaning": "dreißig",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-40",
+      "script": "สี่สิบ",
+      "romanization": "sìi-sìp",
+      "tones": [
+        "low",
+        "low"
+      ],
+      "meaning": "vierzig",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-50",
+      "script": "ห้าสิบ",
+      "romanization": "hâa-sìp",
+      "tones": [
+        "falling",
+        "low"
+      ],
+      "meaning": "fünfzig",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-60",
+      "script": "หกสิบ",
+      "romanization": "hòk-sìp",
+      "tones": [
+        "low",
+        "low"
+      ],
+      "meaning": "sechzig",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-70",
+      "script": "เจ็ดสิบ",
+      "romanization": "jèt-sìp",
+      "tones": [
+        "low",
+        "low"
+      ],
+      "meaning": "siebzig",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-80",
+      "script": "แปดสิบ",
+      "romanization": "bpɛ̀ɛt-sìp",
+      "tones": [
+        "low",
+        "low"
+      ],
+      "meaning": "achtzig",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-90",
+      "script": "เก้าสิบ",
+      "romanization": "gâao-sìp",
+      "tones": [
+        "falling",
+        "low"
+      ],
+      "meaning": "neunzig",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-100",
+      "script": "ร้อย",
+      "romanization": "rɔ́ɔi",
+      "tones": [
+        "high"
+      ],
+      "meaning": "hundert",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-200",
+      "script": "สองร้อย",
+      "romanization": "sɔ̌ɔng-rɔ́ɔi",
+      "tones": [
+        "rising",
+        "high"
+      ],
+      "meaning": "zweihundert",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-1000",
+      "script": "พัน",
+      "romanization": "phan",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "tausend",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-10000",
+      "script": "หมื่น",
+      "romanization": "mʉ̀ʉn",
+      "tones": [
+        "low"
+      ],
+      "meaning": "zehntausend",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-half",
+      "script": "ครึ่ง",
+      "romanization": "khrʉ̂ng",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "halb",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-num-first",
+      "script": "แรก",
+      "romanization": "rɛ̂ɛk",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "erster",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-cls-khon",
+      "script": "คน",
+      "romanization": "khon",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Zählwort für Personen",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-cls-an",
+      "script": "อัน",
+      "romanization": "an",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Zählwort für Dinge",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-cls-gaew",
+      "script": "แก้ว",
+      "romanization": "gɛ̂ɛo",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Glas, Zählwort für Getränke",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-cls-jaan",
+      "script": "จาน",
+      "romanization": "jaan",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Teller",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-cls-thuai",
+      "script": "ถ้วย",
+      "romanization": "thûai",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Schale",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-cls-khuat",
+      "script": "ขวด",
+      "romanization": "khùat",
+      "tones": [
+        "low"
+      ],
+      "meaning": "Flasche",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-cls-bai",
+      "script": "ใบ",
+      "romanization": "bai",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Zählwort für Tickets und Früchte",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-cls-khan",
+      "script": "คัน",
+      "romanization": "khan",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Zählwort für Fahrzeuge",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-cls-baht",
+      "script": "บาท",
+      "romanization": "bàat",
+      "tones": [
+        "low"
+      ],
+      "meaning": "Baht",
+      "category": "zahlen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-01",
+      "script": "วันนี้",
+      "romanization": "wan-níi",
+      "tones": [
+        "mid",
+        "high"
+      ],
+      "meaning": "heute",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-02",
+      "script": "พรุ่งนี้",
+      "romanization": "phrûng-níi",
+      "tones": [
+        "falling",
+        "high"
+      ],
+      "meaning": "morgen",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-03",
+      "script": "เมื่อวาน",
+      "romanization": "mʉ̂a-waan",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "meaning": "gestern",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-04",
+      "script": "ตอนนี้",
+      "romanization": "tɔɔn-níi",
+      "tones": [
+        "mid",
+        "high"
+      ],
+      "meaning": "jetzt",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-05",
+      "script": "เดี๋ยว",
+      "romanization": "dǐao",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "gleich",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-06",
+      "script": "เช้า",
+      "romanization": "châao",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Morgen",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-07",
+      "script": "สาย",
+      "romanization": "sǎai",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "später Vormittag",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-08",
+      "script": "เที่ยง",
+      "romanization": "thîang",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Mittag",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-09",
+      "script": "บ่าย",
+      "romanization": "bàai",
+      "tones": [
+        "low"
+      ],
+      "meaning": "Nachmittag",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-10",
+      "script": "เย็น",
+      "romanization": "yen",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Abend",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-11",
+      "script": "ค่ำ",
+      "romanization": "khâm",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "früher Abend",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-12",
+      "script": "คืน",
+      "romanization": "khʉʉn",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Nacht",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-13",
+      "script": "กลางวัน",
+      "romanization": "glaang-wan",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "tagsüber",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-14",
+      "script": "กลางคืน",
+      "romanization": "glaang-khʉʉn",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "nachts",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-15",
+      "script": "ชั่วโมง",
+      "romanization": "chûa-moong",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "meaning": "Stunde",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-16",
+      "script": "นาที",
+      "romanization": "naa-thii",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "Minute",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-17",
+      "script": "วินาที",
+      "romanization": "wi-naa-thii",
+      "tones": [
+        "mid",
+        "mid",
+        "mid"
+      ],
+      "meaning": "Sekunde",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-18",
+      "script": "วัน",
+      "romanization": "wan",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Tag",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-19",
+      "script": "สัปดาห์",
+      "romanization": "sàp-daa",
+      "tones": [
+        "low",
+        "mid"
+      ],
+      "meaning": "Woche",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-20",
+      "script": "เดือน",
+      "romanization": "dʉan",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Monat",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-21",
+      "script": "ปี",
+      "romanization": "bpii",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Jahr",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-22",
+      "script": "ก่อน",
+      "romanization": "gɔ̀ɔn",
+      "tones": [
+        "low"
+      ],
+      "meaning": "bevor, vorher",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-23",
+      "script": "หลัง",
+      "romanization": "lǎng",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "nach, danach",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-24",
+      "script": "เสมอ",
+      "romanization": "sà-məə",
+      "tones": [
+        "low",
+        "mid"
+      ],
+      "meaning": "immer",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-25",
+      "script": "เคย",
+      "romanization": "khəəi",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "jemals, schon einmal",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-26",
+      "script": "ไม่เคย",
+      "romanization": "mâi-khəəi",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "meaning": "noch nie",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-27",
+      "script": "วันจันทร์",
+      "romanization": "wan-jan",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "Montag",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-28",
+      "script": "วันอังคาร",
+      "romanization": "wan-ang-khaan",
+      "tones": [
+        "mid",
+        "mid",
+        "mid"
+      ],
+      "meaning": "Dienstag",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-29",
+      "script": "วันพุธ",
+      "romanization": "wan-phút",
+      "tones": [
+        "mid",
+        "high"
+      ],
+      "meaning": "Mittwoch",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-30",
+      "script": "วันพฤหัสบดี",
+      "romanization": "wan-phrʉ́-hàt-sà-bɔɔ-dii",
+      "tones": [
+        "mid",
+        "high",
+        "low",
+        "low",
+        "mid",
+        "mid"
+      ],
+      "meaning": "Donnerstag",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-31",
+      "script": "วันศุกร์",
+      "romanization": "wan-sùk",
+      "tones": [
+        "mid",
+        "low"
+      ],
+      "meaning": "Freitag",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-32",
+      "script": "วันเสาร์",
+      "romanization": "wan-sǎo",
+      "tones": [
+        "mid",
+        "rising"
+      ],
+      "meaning": "Samstag",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-33",
+      "script": "วันอาทิตย์",
+      "romanization": "wan-aa-thít",
+      "tones": [
+        "mid",
+        "mid",
+        "high"
+      ],
+      "meaning": "Sonntag",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-34",
+      "script": "โมง",
+      "romanization": "moong",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Uhr-Stunde, Zählwort",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-35",
+      "script": "หกโมงเย็น",
+      "romanization": "hòk moong yen",
+      "tones": [
+        "low",
+        "mid",
+        "mid"
+      ],
+      "meaning": "sechs Uhr abends",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tim-36",
+      "script": "แปดโมงเช้า",
+      "romanization": "bpɛ̀ɛt moong châao",
+      "tones": [
+        "low",
+        "mid",
+        "falling"
+      ],
+      "meaning": "acht Uhr morgens",
+      "category": "zeit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fam-01",
+      "script": "พ่อ",
+      "romanization": "phɔ̂ɔ",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Vater",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fam-02",
+      "script": "แม่",
+      "romanization": "mɛ̂ɛ",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Mutter",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fam-03",
+      "script": "พี่",
+      "romanization": "phîi",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "älteres Geschwister",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fam-04",
+      "script": "น้อง",
+      "romanization": "nɔ́ɔng",
+      "tones": [
+        "high"
+      ],
+      "meaning": "jüngeres Geschwister",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fam-05",
+      "script": "ลูก",
+      "romanization": "lûuk",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Kind",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fam-06",
+      "script": "ลูกชาย",
+      "romanization": "lûuk-chaai",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "meaning": "Sohn",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fam-07",
+      "script": "ลูกสาว",
+      "romanization": "lûuk-sǎao",
+      "tones": [
+        "falling",
+        "rising"
+      ],
+      "meaning": "Tochter",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fam-08",
+      "script": "ปู่",
+      "romanization": "bpùu",
+      "tones": [
+        "low"
+      ],
+      "meaning": "Großvater väterlicherseits",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fam-09",
+      "script": "ย่า",
+      "romanization": "yâa",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Großmutter väterlicherseits",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fam-10",
+      "script": "ตา",
+      "romanization": "dtaa",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Großvater mütterlicherseits",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fam-11",
+      "script": "ยาย",
+      "romanization": "yaai",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Großmutter mütterlicherseits",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fam-12",
+      "script": "พี่ชาย",
+      "romanization": "phîi-chaai",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "meaning": "großer Bruder",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fam-13",
+      "script": "พี่สาว",
+      "romanization": "phîi-sǎao",
+      "tones": [
+        "falling",
+        "rising"
+      ],
+      "meaning": "große Schwester",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fam-14",
+      "script": "น้องชาย",
+      "romanization": "nɔ́ɔng-chaai",
+      "tones": [
+        "high",
+        "mid"
+      ],
+      "meaning": "kleiner Bruder",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fam-15",
+      "script": "น้องสาว",
+      "romanization": "nɔ́ɔng-sǎao",
+      "tones": [
+        "high",
+        "rising"
+      ],
+      "meaning": "kleine Schwester",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fam-16",
+      "script": "สามี",
+      "romanization": "sǎa-mii",
+      "tones": [
+        "rising",
+        "mid"
+      ],
+      "meaning": "Ehemann",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fam-17",
+      "script": "ภรรยา",
+      "romanization": "phan-rá-yaa",
+      "tones": [
+        "mid",
+        "high",
+        "mid"
+      ],
+      "meaning": "Ehefrau",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-fam-18",
+      "script": "ครอบครัว",
+      "romanization": "khrɔ̂ɔp-khrua",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "meaning": "Familie",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-01",
+      "script": "ข้าว",
+      "romanization": "khâao",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Reis",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-02",
+      "script": "ข้าวเหนียว",
+      "romanization": "khâao-nǐao",
+      "tones": [
+        "falling",
+        "rising"
+      ],
+      "meaning": "Klebreis",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-03",
+      "script": "ข้าวสวย",
+      "romanization": "khâao-sǔai",
+      "tones": [
+        "falling",
+        "rising"
+      ],
+      "meaning": "gekochter Reis",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-04",
+      "script": "ก๋วยเตี๋ยว",
+      "romanization": "gǔai-dtǐao",
+      "tones": [
+        "rising",
+        "rising"
+      ],
+      "meaning": "Nudelsuppe",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-05",
+      "script": "ผัดไทย",
+      "romanization": "phàt-thai",
+      "tones": [
+        "low",
+        "mid"
+      ],
+      "meaning": "Pad Thai",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-06",
+      "script": "ส้มตำ",
+      "romanization": "sôm-dtàm",
+      "tones": [
+        "falling",
+        "low"
+      ],
+      "meaning": "grüner Papayasalat",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-07",
+      "script": "ต้มยำกุ้ง",
+      "romanization": "dtôm-yam-gûng",
+      "tones": [
+        "falling",
+        "mid",
+        "falling"
+      ],
+      "meaning": "sauer-scharfe Suppe mit Garnelen",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-08",
+      "script": "แกงเขียวหวาน",
+      "romanization": "gɛɛng-khǐao-wǎan",
+      "tones": [
+        "mid",
+        "rising",
+        "rising"
+      ],
+      "meaning": "grünes Curry",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-09",
+      "script": "ข้าวผัด",
+      "romanization": "khâao-phàt",
+      "tones": [
+        "falling",
+        "low"
+      ],
+      "meaning": "gebratener Reis",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-10",
+      "script": "ข้าวมันไก่",
+      "romanization": "khâao-man-gài",
+      "tones": [
+        "falling",
+        "mid",
+        "low"
+      ],
+      "meaning": "Hähnchenreis",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-11",
+      "script": "ผัดกะเพรา",
+      "romanization": "phàt-gà-phrao",
+      "tones": [
+        "low",
+        "low",
+        "mid"
+      ],
+      "meaning": "Braten mit Basilikum",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-12",
+      "script": "ไก่ทอด",
+      "romanization": "gài-thɔ̂ɔt",
+      "tones": [
+        "low",
+        "falling"
+      ],
+      "meaning": "frittiertes Huhn",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-13",
+      "script": "หมูปิ้ง",
+      "romanization": "mǔu-bpîng",
+      "tones": [
+        "rising",
+        "falling"
+      ],
+      "meaning": "gegrilltes Schwein",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-14",
+      "script": "ปลาเผา",
+      "romanization": "bplaa-phǎo",
+      "tones": [
+        "mid",
+        "rising"
+      ],
+      "meaning": "gegrillter Fisch",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-15",
+      "script": "ไข่เจียว",
+      "romanization": "khài-jiao",
+      "tones": [
+        "low",
+        "mid"
+      ],
+      "meaning": "Omelett",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-16",
+      "script": "ไข่ดาว",
+      "romanization": "khài-daao",
+      "tones": [
+        "low",
+        "mid"
+      ],
+      "meaning": "Spiegelei",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-17",
+      "script": "หมู",
+      "romanization": "mǔu",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "Schwein",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-18",
+      "script": "ไก่",
+      "romanization": "gài",
+      "tones": [
+        "low"
+      ],
+      "meaning": "Huhn",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-19",
+      "script": "เนื้อ",
+      "romanization": "nʉ́a",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Rind",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-20",
+      "script": "ปลา",
+      "romanization": "bplaa",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Fisch",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-21",
+      "script": "กุ้ง",
+      "romanization": "gûng",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Garnele",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-22",
+      "script": "เต้าหู้",
+      "romanization": "dtâo-hûu",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "meaning": "Tofu",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-23",
+      "script": "ผัก",
+      "romanization": "phàk",
+      "tones": [
+        "low"
+      ],
+      "meaning": "Gemüse",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-24",
+      "script": "ผลไม้",
+      "romanization": "phǒn-lá-máai",
+      "tones": [
+        "rising",
+        "high",
+        "high"
+      ],
+      "meaning": "Obst",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-25",
+      "script": "มะม่วง",
+      "romanization": "má-mûang",
+      "tones": [
+        "high",
+        "falling"
+      ],
+      "meaning": "Mango",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-26",
+      "script": "มะละกอ",
+      "romanization": "má-lá-gɔɔ",
+      "tones": [
+        "high",
+        "high",
+        "mid"
+      ],
+      "meaning": "Papaya",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-27",
+      "script": "กล้วย",
+      "romanization": "glûai",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Banane",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-28",
+      "script": "สับปะรด",
+      "romanization": "sàp-bpà-rót",
+      "tones": [
+        "low",
+        "low",
+        "high"
+      ],
+      "meaning": "Ananas",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-29",
+      "script": "แอปเปิ้ล",
+      "romanization": "ɛ́p-bpə̂ən",
+      "tones": [
+        "high",
+        "falling"
+      ],
+      "meaning": "Apfel",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-30",
+      "script": "น้ำปลา",
+      "romanization": "náam-bplaa",
+      "tones": [
+        "high",
+        "mid"
+      ],
+      "meaning": "Fischsauce",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-31",
+      "script": "พริก",
+      "romanization": "phrík",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Chili",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-32",
+      "script": "กระเทียม",
+      "romanization": "grà-thiam",
+      "tones": [
+        "low",
+        "mid"
+      ],
+      "meaning": "Knoblauch",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-33",
+      "script": "น้ำตาล",
+      "romanization": "náam-dtaan",
+      "tones": [
+        "high",
+        "mid"
+      ],
+      "meaning": "Zucker",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-34",
+      "script": "เกลือ",
+      "romanization": "glʉa",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Salz",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-35",
+      "script": "ไข่",
+      "romanization": "khài",
+      "tones": [
+        "low"
+      ],
+      "meaning": "Ei",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-36",
+      "script": "ขนมปัง",
+      "romanization": "khà-nǒm-bpang",
+      "tones": [
+        "low",
+        "rising",
+        "mid"
+      ],
+      "meaning": "Brot",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-food-37",
+      "script": "โจ๊ก",
+      "romanization": "jóok",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Reisbrei",
+      "category": "essen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-dri-01",
+      "script": "น้ำ",
+      "romanization": "náam",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Wasser",
+      "category": "trinken",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-dri-02",
+      "script": "น้ำเปล่า",
+      "romanization": "náam-bplàao",
+      "tones": [
+        "high",
+        "low"
+      ],
+      "meaning": "Wasser ohne Eis und Zucker",
+      "category": "trinken",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-dri-03",
+      "script": "น้ำแข็ง",
+      "romanization": "náam-khɛ̌ng",
+      "tones": [
+        "high",
+        "rising"
+      ],
+      "meaning": "Eis",
+      "category": "trinken",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-dri-04",
+      "script": "น้ำอัดลม",
+      "romanization": "náam-àt-lom",
+      "tones": [
+        "high",
+        "low",
+        "mid"
+      ],
+      "meaning": "Sprudel",
+      "category": "trinken",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-dri-05",
+      "script": "ชา",
+      "romanization": "chaa",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Tee",
+      "category": "trinken",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-dri-06",
+      "script": "ชาเย็น",
+      "romanization": "chaa-yen",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "Eistee mit Milch",
+      "category": "trinken",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-dri-07",
+      "script": "กาแฟ",
+      "romanization": "gaa-fɛɛ",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "Kaffee",
+      "category": "trinken",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-dri-08",
+      "script": "กาแฟเย็น",
+      "romanization": "gaa-fɛɛ-yen",
+      "tones": [
+        "mid",
+        "mid",
+        "mid"
+      ],
+      "meaning": "Eiskaffee",
+      "category": "trinken",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-dri-09",
+      "script": "นม",
+      "romanization": "nom",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Milch",
+      "category": "trinken",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-dri-10",
+      "script": "น้ำส้ม",
+      "romanization": "náam-sôm",
+      "tones": [
+        "high",
+        "falling"
+      ],
+      "meaning": "Orangensaft",
+      "category": "trinken",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-dri-11",
+      "script": "น้ำมะพร้าว",
+      "romanization": "náam-má-phráao",
+      "tones": [
+        "high",
+        "high",
+        "high"
+      ],
+      "meaning": "Kokoswasser",
+      "category": "trinken",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-dri-12",
+      "script": "เบียร์",
+      "romanization": "bia",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Bier",
+      "category": "trinken",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-dri-13",
+      "script": "เหล้า",
+      "romanization": "lâo",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Schnaps",
+      "category": "trinken",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-dri-14",
+      "script": "ไวน์",
+      "romanization": "wai",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Wein",
+      "category": "trinken",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-dri-15",
+      "script": "หวานน้อย",
+      "romanization": "wǎan nɔ́ɔi",
+      "tones": [
+        "rising",
+        "high"
+      ],
+      "meaning": "wenig süß",
+      "category": "trinken",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-dri-16",
+      "script": "หวานปกติ",
+      "romanization": "wǎan bpòk-gà-dtì",
+      "tones": [
+        "rising",
+        "low",
+        "low",
+        "low"
+      ],
+      "meaning": "normal süß",
+      "category": "trinken",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-dri-17",
+      "script": "ไม่หวาน",
+      "romanization": "mâi wǎan",
+      "tones": [
+        "falling",
+        "rising"
+      ],
+      "meaning": "nicht süß",
+      "category": "trinken",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tas-01",
+      "script": "อร่อย",
+      "romanization": "à-rɔ̀i",
+      "tones": [
+        "low",
+        "low"
+      ],
+      "meaning": "lecker",
+      "category": "geschmack",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tas-02",
+      "script": "ไม่อร่อย",
+      "romanization": "mâi à-rɔ̀i",
+      "tones": [
+        "falling",
+        "low",
+        "low"
+      ],
+      "meaning": "schmeckt nicht",
+      "category": "geschmack",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tas-03",
+      "script": "เผ็ด",
+      "romanization": "phèt",
+      "tones": [
+        "low"
+      ],
+      "meaning": "scharf",
+      "category": "geschmack",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tas-04",
+      "script": "หวาน",
+      "romanization": "wǎan",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "süß",
+      "category": "geschmack",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tas-05",
+      "script": "เค็ม",
+      "romanization": "khem",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "salzig",
+      "category": "geschmack",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tas-06",
+      "script": "เปรี้ยว",
+      "romanization": "bprîao",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "sauer",
+      "category": "geschmack",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tas-07",
+      "script": "จืด",
+      "romanization": "jʉ̀ʉt",
+      "tones": [
+        "low"
+      ],
+      "meaning": "fade, ungewürzt",
+      "category": "geschmack",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tas-08",
+      "script": "มัน",
+      "romanization": "man",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "fettig, ölig",
+      "category": "geschmack",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tas-09",
+      "script": "ขม",
+      "romanization": "khǒm",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "bitter",
+      "category": "geschmack",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tas-10",
+      "script": "หอม",
+      "romanization": "hɔ̌ɔm",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "duftet gut",
+      "category": "geschmack",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tas-11",
+      "script": "อร่อยมาก",
+      "romanization": "à-rɔ̀i mâak",
+      "tones": [
+        "low",
+        "low",
+        "falling"
+      ],
+      "meaning": "sehr lecker",
+      "category": "geschmack",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-tas-12",
+      "script": "เผ็ดไป",
+      "romanization": "phèt bpai",
+      "tones": [
+        "low",
+        "mid"
+      ],
+      "meaning": "zu scharf",
+      "category": "geschmack",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-res-01",
+      "script": "เมนู",
+      "romanization": "mee-nuu",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "Speisekarte",
+      "category": "restaurant",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-res-02",
+      "script": "สั่ง",
+      "romanization": "sàng",
+      "tones": [
+        "low"
+      ],
+      "meaning": "bestellen",
+      "category": "restaurant",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-res-03",
+      "script": "บิล",
+      "romanization": "bin",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Rechnung",
+      "category": "restaurant",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-res-04",
+      "script": "เก็บเงิน",
+      "romanization": "gèp-ngən",
+      "tones": [
+        "low",
+        "mid"
+      ],
+      "meaning": "kassieren, bezahlen",
+      "category": "restaurant",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-res-05",
+      "script": "จอง",
+      "romanization": "jɔɔng",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "reservieren",
+      "category": "restaurant",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-res-06",
+      "script": "โต๊ะ",
+      "romanization": "dtó",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Tisch",
+      "category": "restaurant",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-res-07",
+      "script": "เก้าอี้",
+      "romanization": "gâo-îi",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "meaning": "Stuhl",
+      "category": "restaurant",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-res-08",
+      "script": "ช้อน",
+      "romanization": "chɔ́ɔn",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Löffel",
+      "category": "restaurant",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-res-09",
+      "script": "ส้อม",
+      "romanization": "sɔ̂ɔm",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Gabel",
+      "category": "restaurant",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-res-10",
+      "script": "มีด",
+      "romanization": "mîit",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Messer",
+      "category": "restaurant",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-res-11",
+      "script": "ไม่เผ็ด",
+      "romanization": "mâi-phèt",
+      "tones": [
+        "falling",
+        "low"
+      ],
+      "meaning": "nicht scharf",
+      "category": "restaurant",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-res-12",
+      "script": "เผ็ดน้อย",
+      "romanization": "phèt nɔ́ɔi",
+      "tones": [
+        "low",
+        "high"
+      ],
+      "meaning": "wenig scharf",
+      "category": "restaurant",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-res-13",
+      "script": "เอาด้วย",
+      "romanization": "ao dûai",
+      "tones": [
+        "mid",
+        "falling"
+      ],
+      "meaning": "das auch noch",
+      "category": "restaurant",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-res-14",
+      "script": "พอแล้ว",
+      "romanization": "phɔɔ lɛ́ɛo",
+      "tones": [
+        "mid",
+        "high"
+      ],
+      "meaning": "das reicht",
+      "category": "restaurant",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-res-15",
+      "script": "เชิญชิม",
+      "romanization": "chəən chim",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "guten Appetit, probiert",
+      "category": "restaurant",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-res-16",
+      "script": "เช็คบิล",
+      "romanization": "chék bin",
+      "tones": [
+        "high",
+        "mid"
+      ],
+      "meaning": "die Rechnung bitte",
+      "category": "restaurant",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mar-02",
+      "script": "แพง",
+      "romanization": "phɛɛng",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "teuer",
+      "category": "markt",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mar-03",
+      "script": "แพงไป",
+      "romanization": "phɛɛng bpai",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "zu teuer",
+      "category": "markt",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mar-04",
+      "script": "ถูก",
+      "romanization": "thùuk",
+      "tones": [
+        "low"
+      ],
+      "meaning": "günstig, richtig",
+      "category": "markt",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mar-05",
+      "script": "ลด",
+      "romanization": "lót",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Rabatt, heruntersetzen",
+      "category": "markt",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mar-06",
+      "script": "ลดหน่อย",
+      "romanization": "lót nɔ̀i",
+      "tones": [
+        "high",
+        "low"
+      ],
+      "meaning": "ein bisschen weniger",
+      "category": "markt",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mar-07",
+      "script": "อันนี้",
+      "romanization": "an-níi",
+      "tones": [
+        "mid",
+        "high"
+      ],
+      "meaning": "dieses",
+      "category": "markt",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mar-08",
+      "script": "อันนั้น",
+      "romanization": "an-nán",
+      "tones": [
+        "mid",
+        "high"
+      ],
+      "meaning": "jenes",
+      "category": "markt",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mar-09",
+      "script": "เอาอันนี้",
+      "romanization": "ao an-níi",
+      "tones": [
+        "mid",
+        "mid",
+        "high"
+      ],
+      "meaning": "ich nehme das",
+      "category": "markt",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mar-10",
+      "script": "ไม่เอา",
+      "romanization": "mâi ao",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "meaning": "ich nehme es nicht",
+      "category": "markt",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mar-11",
+      "script": "ดูได้ไหม",
+      "romanization": "duu dâai mǎi",
+      "tones": [
+        "mid",
+        "falling",
+        "rising"
+      ],
+      "meaning": "darf ich das ansehen?",
+      "category": "markt",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mar-12",
+      "script": "สวย",
+      "romanization": "sǔai",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "schön",
+      "category": "markt",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mar-13",
+      "script": "ทำมือ",
+      "romanization": "tham mʉʉ",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "handgemacht",
+      "category": "markt",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mar-14",
+      "script": "สด",
+      "romanization": "sòt",
+      "tones": [
+        "low"
+      ],
+      "meaning": "frisch",
+      "category": "markt",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mar-15",
+      "script": "กิโล",
+      "romanization": "gì-loo",
+      "tones": [
+        "low",
+        "mid"
+      ],
+      "meaning": "Kilo",
+      "category": "markt",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-clo-01",
+      "script": "เสื้อ",
+      "romanization": "sʉ̂a",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Hemd, Oberteil",
+      "category": "kleidung",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-clo-02",
+      "script": "กางเกง",
+      "romanization": "gaang-geeng",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "Hose",
+      "category": "kleidung",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-clo-03",
+      "script": "รองเท้า",
+      "romanization": "rɔɔng-tháao",
+      "tones": [
+        "mid",
+        "high"
+      ],
+      "meaning": "Schuhe",
+      "category": "kleidung",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-clo-04",
+      "script": "หมวก",
+      "romanization": "mùak",
+      "tones": [
+        "low"
+      ],
+      "meaning": "Mütze",
+      "category": "kleidung",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-clo-05",
+      "script": "กระเป๋า",
+      "romanization": "grà-bpǎo",
+      "tones": [
+        "low",
+        "rising"
+      ],
+      "meaning": "Tasche",
+      "category": "kleidung",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-clo-06",
+      "script": "แว่นตา",
+      "romanization": "wɛ̂ɛn-dtaa",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "meaning": "Brille",
+      "category": "kleidung",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-clo-07",
+      "script": "ขนาด",
+      "romanization": "khà-nàat",
+      "tones": [
+        "low",
+        "low"
+      ],
+      "meaning": "Größe",
+      "category": "kleidung",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-clo-08",
+      "script": "เล็ก",
+      "romanization": "lék",
+      "tones": [
+        "high"
+      ],
+      "meaning": "klein",
+      "category": "kleidung",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-clo-09",
+      "script": "ใหญ่",
+      "romanization": "yài",
+      "tones": [
+        "low"
+      ],
+      "meaning": "groß",
+      "category": "kleidung",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-clo-10",
+      "script": "พอดี",
+      "romanization": "phɔɔ-dii",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "passt genau",
+      "category": "kleidung",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-clo-11",
+      "script": "ลอง",
+      "romanization": "lɔɔng",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "ausprobieren",
+      "category": "kleidung",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-clo-12",
+      "script": "ชุด",
+      "romanization": "chút",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Outfit, Set",
+      "category": "kleidung",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-clo-13",
+      "script": "ชุดว่ายน้ำ",
+      "romanization": "chút wâai-náam",
+      "tones": [
+        "high",
+        "falling",
+        "high"
+      ],
+      "meaning": "Badeanzug, Badehose",
+      "category": "kleidung",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-clo-14",
+      "script": "ผ้า",
+      "romanization": "phàa",
+      "tones": [
+        "low"
+      ],
+      "meaning": "Stoff, Tuch",
+      "category": "kleidung",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-col-01",
+      "script": "สี",
+      "romanization": "sǐi",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "Farbe",
+      "category": "farben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-col-02",
+      "script": "แดง",
+      "romanization": "dɛɛng",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "rot",
+      "category": "farben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-col-03",
+      "script": "เขียว",
+      "romanization": "khǐao",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "grün",
+      "category": "farben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-col-04",
+      "script": "เหลือง",
+      "romanization": "lʉ̌ang",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "gelb",
+      "category": "farben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-col-05",
+      "script": "น้ำเงิน",
+      "romanization": "náam-ngən",
+      "tones": [
+        "high",
+        "mid"
+      ],
+      "meaning": "blau",
+      "category": "farben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-col-06",
+      "script": "ดำ",
+      "romanization": "dam",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "schwarz",
+      "category": "farben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-col-07",
+      "script": "ขาว",
+      "romanization": "khǎao",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "weiß",
+      "category": "farben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-col-08",
+      "script": "ส้ม",
+      "romanization": "sôm",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "orange",
+      "category": "farben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-col-09",
+      "script": "ชมพู",
+      "romanization": "chom-phuu",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "rosa",
+      "category": "farben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-col-10",
+      "script": "ม่วง",
+      "romanization": "mûang",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "lila",
+      "category": "farben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-col-11",
+      "script": "น้ำตาล",
+      "romanization": "náam-dtaan",
+      "tones": [
+        "high",
+        "mid"
+      ],
+      "meaning": "braun",
+      "category": "farben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-col-12",
+      "script": "สีฟ้า",
+      "romanization": "sǐi-fáa",
+      "tones": [
+        "rising",
+        "high"
+      ],
+      "meaning": "hellblau",
+      "category": "farben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-adj-01",
+      "script": "ดี",
+      "romanization": "dii",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "gut",
+      "category": "adjektive",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-adj-02",
+      "script": "ไม่ดี",
+      "romanization": "mâi-dii",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "meaning": "nicht gut",
+      "category": "adjektive",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-adj-03",
+      "script": "ใหม่",
+      "romanization": "mài",
+      "tones": [
+        "low"
+      ],
+      "meaning": "neu",
+      "category": "adjektive",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-adj-04",
+      "script": "เก่า",
+      "romanization": "gào",
+      "tones": [
+        "low"
+      ],
+      "meaning": "alt, gebraucht",
+      "category": "adjektive",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-adj-07",
+      "script": "เร็ว",
+      "romanization": "reo",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "schnell",
+      "category": "adjektive",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-adj-08",
+      "script": "ช้า",
+      "romanization": "cháa",
+      "tones": [
+        "high"
+      ],
+      "meaning": "langsam",
+      "category": "adjektive",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-adj-09",
+      "script": "ง่าย",
+      "romanization": "ngâai",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "einfach",
+      "category": "adjektive",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-adj-10",
+      "script": "ยาก",
+      "romanization": "yâak",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "schwierig",
+      "category": "adjektive",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-adj-11",
+      "script": "ไกล",
+      "romanization": "glai",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "weit",
+      "category": "adjektive",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-adj-12",
+      "script": "ใกล้",
+      "romanization": "glâi",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "nah",
+      "category": "adjektive",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-adj-13",
+      "script": "มาก",
+      "romanization": "mâak",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "viel, sehr",
+      "category": "adjektive",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-adj-14",
+      "script": "นิดหน่อย",
+      "romanization": "nít-nɔ̀i",
+      "tones": [
+        "high",
+        "low"
+      ],
+      "meaning": "ein bisschen",
+      "category": "adjektive",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-adj-15",
+      "script": "ว่าง",
+      "romanization": "wâang",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "frei, Zeit haben",
+      "category": "adjektive",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-adj-16",
+      "script": "ยุ่ง",
+      "romanization": "yûng",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "beschäftigt",
+      "category": "adjektive",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-adj-17",
+      "script": "สนุก",
+      "romanization": "sà-nùk",
+      "tones": [
+        "low",
+        "low"
+      ],
+      "meaning": "lustig, macht Spaß",
+      "category": "adjektive",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-adj-18",
+      "script": "สำคัญ",
+      "romanization": "sǎm-khan",
+      "tones": [
+        "rising",
+        "mid"
+      ],
+      "meaning": "wichtig",
+      "category": "adjektive",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-01",
+      "script": "ไป",
+      "romanization": "bpai",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "gehen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-02",
+      "script": "มา",
+      "romanization": "maa",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "kommen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-03",
+      "script": "กิน",
+      "romanization": "gin",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "essen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-04",
+      "script": "ดื่ม",
+      "romanization": "dʉ̀ʉm",
+      "tones": [
+        "low"
+      ],
+      "meaning": "trinken",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-05",
+      "script": "ทำ",
+      "romanization": "tham",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "machen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-06",
+      "script": "ซื้อ",
+      "romanization": "sʉ́ʉ",
+      "tones": [
+        "high"
+      ],
+      "meaning": "kaufen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-07",
+      "script": "ขาย",
+      "romanization": "khǎai",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "verkaufen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-08",
+      "script": "ให้",
+      "romanization": "hâi",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "geben",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-09",
+      "script": "เอา",
+      "romanization": "ao",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "nehmen, haben wollen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-10",
+      "script": "อยาก",
+      "romanization": "yàak",
+      "tones": [
+        "low"
+      ],
+      "meaning": "möchten",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-11",
+      "script": "ใช้",
+      "romanization": "chái",
+      "tones": [
+        "high"
+      ],
+      "meaning": "benutzen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-12",
+      "script": "ดู",
+      "romanization": "duu",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "schauen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-13",
+      "script": "ฟัง",
+      "romanization": "fang",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "hören",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-14",
+      "script": "พูด",
+      "romanization": "phûut",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "sprechen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-15",
+      "script": "อ่าน",
+      "romanization": "àan",
+      "tones": [
+        "low"
+      ],
+      "meaning": "lesen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-16",
+      "script": "เขียน",
+      "romanization": "khǐan",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "schreiben",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-17",
+      "script": "รอ",
+      "romanization": "rɔɔ",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "warten",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-18",
+      "script": "หา",
+      "romanization": "hǎa",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "suchen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-19",
+      "script": "เจอ",
+      "romanization": "jəə",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "treffen, finden",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-20",
+      "script": "รู้",
+      "romanization": "rúu",
+      "tones": [
+        "high"
+      ],
+      "meaning": "wissen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-21",
+      "script": "เข้าใจ",
+      "romanization": "khâo-jai",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "meaning": "verstehen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-22",
+      "script": "นั่ง",
+      "romanization": "nâng",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "sitzen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-23",
+      "script": "ยืน",
+      "romanization": "yʉʉn",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "stehen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-24",
+      "script": "เดิน",
+      "romanization": "dəən",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "zu Fuß gehen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-25",
+      "script": "วิ่ง",
+      "romanization": "wîng",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "rennen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-26",
+      "script": "เปิด",
+      "romanization": "bpə̀ət",
+      "tones": [
+        "low"
+      ],
+      "meaning": "öffnen, anmachen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-27",
+      "script": "ปิด",
+      "romanization": "bpìt",
+      "tones": [
+        "low"
+      ],
+      "meaning": "schließen, ausmachen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-28",
+      "script": "ช่วย",
+      "romanization": "chûai",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "helfen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-29",
+      "script": "รัก",
+      "romanization": "rák",
+      "tones": [
+        "high"
+      ],
+      "meaning": "lieben",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-30",
+      "script": "ชอบ",
+      "romanization": "chɔ̂ɔp",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "mögen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-31",
+      "script": "โทร",
+      "romanization": "thoo",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "anrufen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-32",
+      "script": "ส่ง",
+      "romanization": "sòng",
+      "tones": [
+        "low"
+      ],
+      "meaning": "schicken, reichen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-33",
+      "script": "เห็น",
+      "romanization": "hěn",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "sehen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-vrb-34",
+      "script": "บอก",
+      "romanization": "bɔ̀ɔk",
+      "tones": [
+        "low"
+      ],
+      "meaning": "sagen",
+      "category": "verben",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-plc-01",
+      "script": "บ้าน",
+      "romanization": "bâan",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Haus, Zuhause",
+      "category": "orte",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-plc-02",
+      "script": "ห้อง",
+      "romanization": "hɔ̂ɔng",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Zimmer",
+      "category": "orte",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-plc-03",
+      "script": "ห้องน้ำ",
+      "romanization": "hɔ̂ɔng-náam",
+      "tones": [
+        "falling",
+        "high"
+      ],
+      "meaning": "Toilette",
+      "category": "orte",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-plc-04",
+      "script": "ครัว",
+      "romanization": "khrua",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Küche",
+      "category": "orte",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-plc-05",
+      "script": "ตลาด",
+      "romanization": "dtà-làat",
+      "tones": [
+        "low",
+        "low"
+      ],
+      "meaning": "Markt",
+      "category": "orte",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-plc-06",
+      "script": "ร้าน",
+      "romanization": "ráan",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Laden, Stand",
+      "category": "orte",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-plc-07",
+      "script": "ร้านอาหาร",
+      "romanization": "ráan-aa-hǎan",
+      "tones": [
+        "high",
+        "mid",
+        "rising"
+      ],
+      "meaning": "Restaurant",
+      "category": "orte",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-plc-08",
+      "script": "โรงแรม",
+      "romanization": "roong-rɛɛm",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "Hotel",
+      "category": "orte",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-plc-09",
+      "script": "โรงพยาบาล",
+      "romanization": "roong-phá-yaa-baan",
+      "tones": [
+        "mid",
+        "high",
+        "mid",
+        "mid"
+      ],
+      "meaning": "Krankenhaus",
+      "category": "orte",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-plc-10",
+      "script": "สนามบิน",
+      "romanization": "sà-naam-bin",
+      "tones": [
+        "low",
+        "mid",
+        "mid"
+      ],
+      "meaning": "Flughafen",
+      "category": "orte",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-plc-11",
+      "script": "สถานี",
+      "romanization": "sà-thǎa-nii",
+      "tones": [
+        "low",
+        "rising",
+        "mid"
+      ],
+      "meaning": "Station",
+      "category": "orte",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-plc-12",
+      "script": "วัด",
+      "romanization": "wát",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Tempel",
+      "category": "orte",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-plc-13",
+      "script": "โรงเรียน",
+      "romanization": "roong-rian",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "Schule",
+      "category": "orte",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-plc-14",
+      "script": "ทะเล",
+      "romanization": "thá-lee",
+      "tones": [
+        "high",
+        "mid"
+      ],
+      "meaning": "Meer",
+      "category": "orte",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-plc-15",
+      "script": "หาด",
+      "romanization": "hàat",
+      "tones": [
+        "low"
+      ],
+      "meaning": "Strand",
+      "category": "orte",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-plc-16",
+      "script": "ภูเขา",
+      "romanization": "phuu-khǎo",
+      "tones": [
+        "mid",
+        "rising"
+      ],
+      "meaning": "Berg",
+      "category": "orte",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-plc-17",
+      "script": "เมือง",
+      "romanization": "mʉang",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Stadt",
+      "category": "orte",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-plc-18",
+      "script": "ถนน",
+      "romanization": "thà-nǒn",
+      "tones": [
+        "low",
+        "rising"
+      ],
+      "meaning": "Straße",
+      "category": "orte",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-way-01",
+      "script": "ตรงไป",
+      "romanization": "dtrong bpai",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "geradeaus",
+      "category": "weg",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-way-02",
+      "script": "เลี้ยวซ้าย",
+      "romanization": "líiao sâai",
+      "tones": [
+        "high",
+        "falling"
+      ],
+      "meaning": "links abbiegen",
+      "category": "weg",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-way-03",
+      "script": "เลี้ยวขวา",
+      "romanization": "líiao khwǎa",
+      "tones": [
+        "high",
+        "rising"
+      ],
+      "meaning": "rechts abbiegen",
+      "category": "weg",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-way-04",
+      "script": "ซ้าย",
+      "romanization": "sâai",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "links",
+      "category": "weg",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-way-05",
+      "script": "ขวา",
+      "romanization": "khwǎa",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "rechts",
+      "category": "weg",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-way-06",
+      "script": "ตรงนี้",
+      "romanization": "dtrong-níi",
+      "tones": [
+        "mid",
+        "high"
+      ],
+      "meaning": "hier",
+      "category": "weg",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-way-07",
+      "script": "ตรงนั้น",
+      "romanization": "dtrong-nán",
+      "tones": [
+        "mid",
+        "high"
+      ],
+      "meaning": "dort",
+      "category": "weg",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-way-10",
+      "script": "ข้างหน้า",
+      "romanization": "khâang-nâa",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "meaning": "vorne",
+      "category": "weg",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-way-11",
+      "script": "ข้างหลัง",
+      "romanization": "khâang-lǎng",
+      "tones": [
+        "falling",
+        "rising"
+      ],
+      "meaning": "hinten",
+      "category": "weg",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-way-12",
+      "script": "ตรงข้าม",
+      "romanization": "dtrong-khâam",
+      "tones": [
+        "mid",
+        "falling"
+      ],
+      "meaning": "gegenüber",
+      "category": "weg",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-way-13",
+      "script": "มุม",
+      "romanization": "mum",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Ecke",
+      "category": "weg",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-way-14",
+      "script": "ทางออก",
+      "romanization": "thaang-ɔ̀ɔk",
+      "tones": [
+        "mid",
+        "low"
+      ],
+      "meaning": "Ausgang",
+      "category": "weg",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-way-15",
+      "script": "อยู่ที่ไหน",
+      "romanization": "yùu thîi-nǎi",
+      "tones": [
+        "low",
+        "falling",
+        "rising"
+      ],
+      "meaning": "wo ist das?",
+      "category": "weg",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-way-16",
+      "script": "ไกลไหม",
+      "romanization": "glai mǎi",
+      "tones": [
+        "mid",
+        "rising"
+      ],
+      "meaning": "ist es weit?",
+      "category": "weg",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-trn-01",
+      "script": "รถ",
+      "romanization": "rót",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Auto, Fahrzeug",
+      "category": "transport",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-trn-02",
+      "script": "แท็กซี่",
+      "romanization": "thɛ́k-sîi",
+      "tones": [
+        "high",
+        "falling"
+      ],
+      "meaning": "Taxi",
+      "category": "transport",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-trn-03",
+      "script": "รถเมล์",
+      "romanization": "rót-mee",
+      "tones": [
+        "high",
+        "mid"
+      ],
+      "meaning": "Bus",
+      "category": "transport",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-trn-04",
+      "script": "รถไฟฟ้า",
+      "romanization": "rót-fai-fáa",
+      "tones": [
+        "high",
+        "mid",
+        "high"
+      ],
+      "meaning": "Hochbahn, BTS oder MRT",
+      "category": "transport",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-trn-05",
+      "script": "รถตู้",
+      "romanization": "rót-dtûu",
+      "tones": [
+        "high",
+        "falling"
+      ],
+      "meaning": "Minibus",
+      "category": "transport",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-trn-06",
+      "script": "เรือ",
+      "romanization": "rʉa",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Boot",
+      "category": "transport",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-trn-09",
+      "script": "ตั๋ว",
+      "romanization": "dtǔa",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "Ticket",
+      "category": "transport",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-trn-10",
+      "script": "ขึ้น",
+      "romanization": "khʉ̂n",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "einsteigen",
+      "category": "transport",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-trn-11",
+      "script": "ลง",
+      "romanization": "long",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "aussteigen",
+      "category": "transport",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-trn-12",
+      "script": "จอด",
+      "romanization": "jɔ̀ɔt",
+      "tones": [
+        "low"
+      ],
+      "meaning": "anhalten",
+      "category": "transport",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-trn-13",
+      "script": "เลี้ยว",
+      "romanization": "líiao",
+      "tones": [
+        "high"
+      ],
+      "meaning": "abbiegen",
+      "category": "transport",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-trn-14",
+      "script": "มิเตอร์",
+      "romanization": "mii-dtəə",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "Taxameter",
+      "category": "transport",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-trn-15",
+      "script": "เปิดมิเตอร์",
+      "romanization": "bpə̀ət mii-dtəə",
+      "tones": [
+        "low",
+        "mid",
+        "mid"
+      ],
+      "meaning": "den Taxameter anmachen",
+      "category": "transport",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-trn-16",
+      "script": "ถึง",
+      "romanization": "thʉ̌ng",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "ankommen",
+      "category": "transport",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-trn-18",
+      "script": "ช้าหน่อย",
+      "romanization": "cháa nɔ̀i",
+      "tones": [
+        "high",
+        "low"
+      ],
+      "meaning": "etwas langsamer",
+      "category": "transport",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-hot-01",
+      "script": "ห้องว่าง",
+      "romanization": "hɔ̂ɔng wâang",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "meaning": "freies Zimmer",
+      "category": "hotel",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-hot-02",
+      "script": "คืนกี่คืน",
+      "romanization": "khʉʉn gìi khʉʉn",
+      "tones": [
+        "mid",
+        "low",
+        "mid"
+      ],
+      "meaning": "wie viele Nächte",
+      "category": "hotel",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-hot-03",
+      "script": "เตียง",
+      "romanization": "dtiang",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Bett",
+      "category": "hotel",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-hot-04",
+      "script": "เตียงใหญ่",
+      "romanization": "dtiang yài",
+      "tones": [
+        "mid",
+        "low"
+      ],
+      "meaning": "Doppelbett",
+      "category": "hotel",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-hot-05",
+      "script": "กุญแจ",
+      "romanization": "gun-jɛɛ",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "Schlüssel",
+      "category": "hotel",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-hot-06",
+      "script": "เช็คอิน",
+      "romanization": "chék-in",
+      "tones": [
+        "high",
+        "mid"
+      ],
+      "meaning": "einchecken",
+      "category": "hotel",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-hot-07",
+      "script": "เช็คเอาท์",
+      "romanization": "chék-ao",
+      "tones": [
+        "high",
+        "mid"
+      ],
+      "meaning": "auschecken",
+      "category": "hotel",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-hot-08",
+      "script": "อาหารเช้า",
+      "romanization": "aa-hǎan châao",
+      "tones": [
+        "mid",
+        "rising",
+        "falling"
+      ],
+      "meaning": "Frühstück",
+      "category": "hotel",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-hot-09",
+      "script": "เครื่องปรับอากาศ",
+      "romanization": "khrʉ̂ang bpràp aa-gàat",
+      "tones": [
+        "falling",
+        "low",
+        "mid",
+        "low"
+      ],
+      "meaning": "Klimaanlage",
+      "category": "hotel",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-hot-10",
+      "script": "ผ้าเช็ดตัว",
+      "romanization": "phàa-chét-dtua",
+      "tones": [
+        "low",
+        "high",
+        "mid"
+      ],
+      "meaning": "Handtuch",
+      "category": "hotel",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-hot-11",
+      "script": "ชั้น",
+      "romanization": "chán",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Etage",
+      "category": "hotel",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-hot-12",
+      "script": "ลิฟต์",
+      "romanization": "líf",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Aufzug",
+      "category": "hotel",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-bod-01",
+      "script": "หัว",
+      "romanization": "hǔa",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "Kopf",
+      "category": "koerper",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-bod-02",
+      "script": "ผม",
+      "romanization": "phǒm",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "Haar",
+      "category": "koerper",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-bod-03",
+      "script": "ตา",
+      "romanization": "dtaa",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Auge",
+      "category": "koerper",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-bod-04",
+      "script": "หู",
+      "romanization": "hǔu",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "Ohr",
+      "category": "koerper",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-bod-05",
+      "script": "จมูก",
+      "romanization": "jà-mùuk",
+      "tones": [
+        "low",
+        "low"
+      ],
+      "meaning": "Nase",
+      "category": "koerper",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-bod-06",
+      "script": "ปาก",
+      "romanization": "bpàak",
+      "tones": [
+        "low"
+      ],
+      "meaning": "Mund",
+      "category": "koerper",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-bod-07",
+      "script": "ฟัน",
+      "romanization": "fan",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Zahn",
+      "category": "koerper",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-bod-08",
+      "script": "มือ",
+      "romanization": "mʉʉ",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Hand",
+      "category": "koerper",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-bod-09",
+      "script": "แขน",
+      "romanization": "khɛ̌ɛn",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "Arm",
+      "category": "koerper",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-bod-10",
+      "script": "ขา",
+      "romanization": "khǎa",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "Bein",
+      "category": "koerper",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-bod-11",
+      "script": "เท้า",
+      "romanization": "tháao",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Fuß",
+      "category": "koerper",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-bod-12",
+      "script": "ท้อง",
+      "romanization": "thɔ́ɔng",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Bauch",
+      "category": "koerper",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-bod-13",
+      "script": "หลัง",
+      "romanization": "lǎng",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "Rücken",
+      "category": "koerper",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-bod-14",
+      "script": "หัวใจ",
+      "romanization": "hǔa-jai",
+      "tones": [
+        "rising",
+        "mid"
+      ],
+      "meaning": "Herz",
+      "category": "koerper",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-med-01",
+      "script": "ปวด",
+      "romanization": "bpùat",
+      "tones": [
+        "low"
+      ],
+      "meaning": "schmerzen",
+      "category": "gesundheit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-med-02",
+      "script": "ปวดหัว",
+      "romanization": "bpùat hǔa",
+      "tones": [
+        "low",
+        "rising"
+      ],
+      "meaning": "Kopfschmerzen",
+      "category": "gesundheit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-med-03",
+      "script": "ท้องเสีย",
+      "romanization": "thɔ́ɔng-sǐa",
+      "tones": [
+        "high",
+        "rising"
+      ],
+      "meaning": "Durchfall",
+      "category": "gesundheit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-med-04",
+      "script": "เป็นไข้",
+      "romanization": "bpen-khài",
+      "tones": [
+        "mid",
+        "low"
+      ],
+      "meaning": "Fieber haben",
+      "category": "gesundheit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-med-05",
+      "script": "ไอ",
+      "romanization": "ai",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "husten",
+      "category": "gesundheit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-med-06",
+      "script": "ยา",
+      "romanization": "yaa",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Medizin",
+      "category": "gesundheit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-med-07",
+      "script": "แพ้",
+      "romanization": "phɛ́ɛ",
+      "tones": [
+        "high"
+      ],
+      "meaning": "allergisch sein",
+      "category": "gesundheit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-med-08",
+      "script": "หมอ",
+      "romanization": "mɔ̌ɔ",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "Arzt, Ärztin",
+      "category": "gesundheit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-med-09",
+      "script": "เม็ด",
+      "romanization": "mét",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Tablette",
+      "category": "gesundheit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-med-10",
+      "script": "ครั้ง",
+      "romanization": "khráng",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Mal",
+      "category": "gesundheit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-med-11",
+      "script": "วันละ",
+      "romanization": "wan lá",
+      "tones": [
+        "mid",
+        "high"
+      ],
+      "meaning": "pro Tag",
+      "category": "gesundheit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-med-12",
+      "script": "หลังอาหาร",
+      "romanization": "lǎng aa-hǎan",
+      "tones": [
+        "rising",
+        "mid",
+        "rising"
+      ],
+      "meaning": "nach dem Essen",
+      "category": "gesundheit",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-emg-01",
+      "script": "ช่วยด้วย",
+      "romanization": "chûai dûai",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "meaning": "Hilfe!",
+      "category": "notfall",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-emg-02",
+      "script": "ตำรวจ",
+      "romanization": "dtam-rùat",
+      "tones": [
+        "mid",
+        "low"
+      ],
+      "meaning": "Polizei",
+      "category": "notfall",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-emg-03",
+      "script": "ไฟไหม้",
+      "romanization": "fai-mâi",
+      "tones": [
+        "mid",
+        "falling"
+      ],
+      "meaning": "Feuer, es brennt",
+      "category": "notfall",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-emg-04",
+      "script": "อันตราย",
+      "romanization": "an-dtà-raai",
+      "tones": [
+        "mid",
+        "low",
+        "mid"
+      ],
+      "meaning": "Gefahr",
+      "category": "notfall",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-emg-05",
+      "script": "ระวัง",
+      "romanization": "rá-wang",
+      "tones": [
+        "high",
+        "mid"
+      ],
+      "meaning": "Vorsicht",
+      "category": "notfall",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-emg-06",
+      "script": "ห้าม",
+      "romanization": "hâam",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "verboten, tu das nicht",
+      "category": "notfall",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-emg-08",
+      "script": "หายไป",
+      "romanization": "hǎai bpai",
+      "tones": [
+        "rising",
+        "mid"
+      ],
+      "meaning": "verschwunden",
+      "category": "notfall",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-emg-09",
+      "script": "เจ็บ",
+      "romanization": "jèp",
+      "tones": [
+        "low"
+      ],
+      "meaning": "tut weh, verletzt",
+      "category": "notfall",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-emg-10",
+      "script": "เรียกรถพยาบาล",
+      "romanization": "rîak rót-phá-yaa-baan",
+      "tones": [
+        "falling",
+        "high",
+        "high",
+        "mid",
+        "mid"
+      ],
+      "meaning": "einen Krankenwagen rufen",
+      "category": "notfall",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-wea-01",
+      "script": "อากาศ",
+      "romanization": "aa-gàat",
+      "tones": [
+        "mid",
+        "low"
+      ],
+      "meaning": "Wetter, Luft",
+      "category": "wetter",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-wea-02",
+      "script": "ร้อน",
+      "romanization": "rɔ́ɔn",
+      "tones": [
+        "high"
+      ],
+      "meaning": "heiß",
+      "category": "wetter",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-wea-03",
+      "script": "หนาว",
+      "romanization": "nǎao",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "kalt",
+      "category": "wetter",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-wea-04",
+      "script": "เย็น",
+      "romanization": "yen",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "kühl",
+      "category": "wetter",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-wea-05",
+      "script": "ฝน",
+      "romanization": "fǒn",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "Regen",
+      "category": "wetter",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-wea-06",
+      "script": "ฝนตก",
+      "romanization": "fǒn dtòk",
+      "tones": [
+        "rising",
+        "low"
+      ],
+      "meaning": "es regnet",
+      "category": "wetter",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-wea-07",
+      "script": "แดด",
+      "romanization": "dɛ̀ɛt",
+      "tones": [
+        "low"
+      ],
+      "meaning": "Sonne, Sonnenschein",
+      "category": "wetter",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-wea-08",
+      "script": "ลม",
+      "romanization": "lom",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Wind",
+      "category": "wetter",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-wea-09",
+      "script": "เมฆ",
+      "romanization": "mêek",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Wolke",
+      "category": "wetter",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-wea-10",
+      "script": "อากาศดี",
+      "romanization": "aa-gàat dii",
+      "tones": [
+        "mid",
+        "low",
+        "mid"
+      ],
+      "meaning": "schönes Wetter",
+      "category": "wetter",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-emo-01",
+      "script": "ดีใจ",
+      "romanization": "dii-jai",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "froh",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-emo-02",
+      "script": "เสียใจ",
+      "romanization": "sǐa-jai",
+      "tones": [
+        "rising",
+        "mid"
+      ],
+      "meaning": "traurig",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-emo-03",
+      "script": "โกรธ",
+      "romanization": "gròot",
+      "tones": [
+        "low"
+      ],
+      "meaning": "böse",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-emo-04",
+      "script": "กลัว",
+      "romanization": "glua",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Angst haben",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-emo-06",
+      "script": "คิดถึง",
+      "romanization": "khít-thʉ̌ng",
+      "tones": [
+        "high",
+        "rising"
+      ],
+      "meaning": "vermissen",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-emo-08",
+      "script": "เบื่อ",
+      "romanization": "bʉ̀a",
+      "tones": [
+        "low"
+      ],
+      "meaning": "gelangweilt",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-emo-09",
+      "script": "เหนื่อย",
+      "romanization": "nʉ̀ai",
+      "tones": [
+        "low"
+      ],
+      "meaning": "müde",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-emo-10",
+      "script": "ง่วง",
+      "romanization": "ngûang",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "schläfrig",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-emo-11",
+      "script": "ตกใจ",
+      "romanization": "dtòk-jai",
+      "tones": [
+        "low",
+        "mid"
+      ],
+      "meaning": "erschrocken",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-emo-12",
+      "script": "ภูมิใจ",
+      "romanization": "phuu-mí-jai",
+      "tones": [
+        "mid",
+        "high",
+        "mid"
+      ],
+      "meaning": "stolz",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-emo-13",
+      "script": "หิว",
+      "romanization": "hǐu",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "hungrig",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-emo-14",
+      "script": "อิ่ม",
+      "romanization": "ìm",
+      "tones": [
+        "low"
+      ],
+      "meaning": "satt",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-day-01",
+      "script": "เงิน",
+      "romanization": "ngən",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Geld",
+      "category": "alltag",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-day-02",
+      "script": "โทรศัพท์",
+      "romanization": "thoo-rá-sàp",
+      "tones": [
+        "mid",
+        "high",
+        "low"
+      ],
+      "meaning": "Telefon",
+      "category": "alltag",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-day-03",
+      "script": "มือถือ",
+      "romanization": "mʉʉ-thʉ̌ʉ",
+      "tones": [
+        "mid",
+        "rising"
+      ],
+      "meaning": "Handy",
+      "category": "alltag",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-day-04",
+      "script": "ของ",
+      "romanization": "khɔ̌ɔng",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "Sache",
+      "category": "alltag",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-day-06",
+      "script": "อาหาร",
+      "romanization": "aa-hǎan",
+      "tones": [
+        "mid",
+        "rising"
+      ],
+      "meaning": "Essen",
+      "category": "alltag",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-day-07",
+      "script": "พร้อม",
+      "romanization": "phrɔ́ɔm",
+      "tones": [
+        "high"
+      ],
+      "meaning": "bereit",
+      "category": "alltag",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-day-08",
+      "script": "เดี๋ยวนี้",
+      "romanization": "dǐao-níi",
+      "tones": [
+        "rising",
+        "high"
+      ],
+      "meaning": "jetzt sofort",
+      "category": "alltag",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-day-09",
+      "script": "ทีหลัง",
+      "romanization": "thii-lǎng",
+      "tones": [
+        "mid",
+        "rising"
+      ],
+      "meaning": "später",
+      "category": "alltag",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-day-10",
+      "script": "ด้วยกัน",
+      "romanization": "dûai-gan",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "meaning": "zusammen",
+      "category": "alltag",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-day-11",
+      "script": "คนเดียว",
+      "romanization": "khon-diao",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "allein",
+      "category": "alltag",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-day-12",
+      "script": "อีกครั้ง",
+      "romanization": "ìik khráng",
+      "tones": [
+        "low",
+        "high"
+      ],
+      "meaning": "noch einmal",
+      "category": "alltag",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-day-14",
+      "script": "เก่งมาก",
+      "romanization": "gèng mâak",
+      "tones": [
+        "low",
+        "falling"
+      ],
+      "meaning": "sehr gut gemacht",
+      "category": "alltag",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-day-15",
+      "script": "อีกนิด",
+      "romanization": "ìik nít",
+      "tones": [
+        "low",
+        "high"
+      ],
+      "meaning": "noch ein bisschen",
+      "category": "alltag",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-day-16",
+      "script": "พอ",
+      "romanization": "phɔɔ",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "genug",
+      "category": "alltag",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-ani-01",
+      "script": "หมา",
+      "romanization": "mǎa",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "Hund",
+      "category": "tiere",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-ani-02",
+      "script": "แมว",
+      "romanization": "mɛɛo",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Katze",
+      "category": "tiere",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-ani-03",
+      "script": "ช้าง",
+      "romanization": "cháang",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Elefant",
+      "category": "tiere",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-ani-04",
+      "script": "นก",
+      "romanization": "nók",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Vogel",
+      "category": "tiere",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-ani-06",
+      "script": "ม้า",
+      "romanization": "máa",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Pferd",
+      "category": "tiere",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-ani-07",
+      "script": "ยุง",
+      "romanization": "yung",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Mücke",
+      "category": "tiere",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-ani-08",
+      "script": "วัว",
+      "romanization": "wua",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Rind, Kuh",
+      "category": "tiere",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-ton-03",
+      "script": "ไม่",
+      "romanization": "mâi",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "nicht",
+      "category": "tonreihe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-ton-04",
+      "script": "ไม้",
+      "romanization": "máai",
+      "tones": [
+        "high"
+      ],
+      "meaning": "Holz",
+      "category": "tonreihe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-ton-10",
+      "script": "เข้า",
+      "romanization": "khâo",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "hinein, eintreten",
+      "category": "tonreihe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-ton-12",
+      "script": "ข่าว",
+      "romanization": "khàao",
+      "tones": [
+        "low"
+      ],
+      "meaning": "Nachricht",
+      "category": "tonreihe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mon-01",
+      "script": "มกราคม",
+      "romanization": "mók-gà-raa-khom",
+      "tones": [
+        "high",
+        "low",
+        "mid",
+        "mid"
+      ],
+      "meaning": "Januar",
+      "category": "monate",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mon-02",
+      "script": "กุมภาพันธ์",
+      "romanization": "gum-phaa-phan",
+      "tones": [
+        "mid",
+        "mid",
+        "mid"
+      ],
+      "meaning": "Februar",
+      "category": "monate",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mon-03",
+      "script": "มีนาคม",
+      "romanization": "mii-naa-khom",
+      "tones": [
+        "mid",
+        "mid",
+        "mid"
+      ],
+      "meaning": "März",
+      "category": "monate",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mon-04",
+      "script": "เมษายน",
+      "romanization": "mee-sǎa-yon",
+      "tones": [
+        "mid",
+        "rising",
+        "mid"
+      ],
+      "meaning": "April",
+      "category": "monate",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mon-05",
+      "script": "พฤษภาคม",
+      "romanization": "phrʉ́t-sà-phaa-khom",
+      "tones": [
+        "high",
+        "low",
+        "mid",
+        "mid"
+      ],
+      "meaning": "Mai",
+      "category": "monate",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mon-06",
+      "script": "มิถุนายน",
+      "romanization": "mí-thù-naa-yon",
+      "tones": [
+        "high",
+        "low",
+        "mid",
+        "mid"
+      ],
+      "meaning": "Juni",
+      "category": "monate",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mon-07",
+      "script": "กรกฎาคม",
+      "romanization": "gà-rá-gà-daa-khom",
+      "tones": [
+        "low",
+        "high",
+        "low",
+        "mid",
+        "mid"
+      ],
+      "meaning": "Juli",
+      "category": "monate",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mon-08",
+      "script": "สิงหาคม",
+      "romanization": "sǐng-hǎa-khom",
+      "tones": [
+        "rising",
+        "rising",
+        "mid"
+      ],
+      "meaning": "August",
+      "category": "monate",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mon-09",
+      "script": "กันยายน",
+      "romanization": "gan-yaa-yon",
+      "tones": [
+        "mid",
+        "mid",
+        "mid"
+      ],
+      "meaning": "September",
+      "category": "monate",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mon-10",
+      "script": "ตุลาคม",
+      "romanization": "dtù-laa-khom",
+      "tones": [
+        "low",
+        "mid",
+        "mid"
+      ],
+      "meaning": "Oktober",
+      "category": "monate",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mon-11",
+      "script": "พฤศจิกายน",
+      "romanization": "phrʉ́t-sà-jì-gaa-yon",
+      "tones": [
+        "high",
+        "low",
+        "low",
+        "mid",
+        "mid"
+      ],
+      "meaning": "November",
+      "category": "monate",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-mon-12",
+      "script": "ธันวาคม",
+      "romanization": "than-waa-khom",
+      "tones": [
+        "mid",
+        "mid",
+        "mid"
+      ],
+      "meaning": "Dezember",
+      "category": "monate",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-geo-01",
+      "script": "ไทย",
+      "romanization": "thai",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Thailand, Thai",
+      "category": "laender",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-geo-02",
+      "script": "ภาษาไทย",
+      "romanization": "phaa-sǎa thai",
+      "tones": [
+        "mid",
+        "rising",
+        "mid"
+      ],
+      "meaning": "Thai-Sprache",
+      "category": "laender",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-geo-03",
+      "script": "เยอรมนี",
+      "romanization": "yəə-rá-má-nii",
+      "tones": [
+        "mid",
+        "high",
+        "high",
+        "mid"
+      ],
+      "meaning": "Deutschland",
+      "category": "laender",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-geo-04",
+      "script": "ภาษาเยอรมัน",
+      "romanization": "phaa-sǎa yəə-rá-man",
+      "tones": [
+        "mid",
+        "rising",
+        "mid",
+        "high",
+        "mid"
+      ],
+      "meaning": "Deutsch",
+      "category": "laender",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-geo-05",
+      "script": "กรุงเทพ",
+      "romanization": "grung-thêep",
+      "tones": [
+        "mid",
+        "falling"
+      ],
+      "meaning": "Bangkok",
+      "category": "laender",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-geo-06",
+      "script": "เชียงใหม่",
+      "romanization": "chiang-mài",
+      "tones": [
+        "mid",
+        "low"
+      ],
+      "meaning": "Chiang Mai",
+      "category": "laender",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-geo-07",
+      "script": "ภูเก็ต",
+      "romanization": "phuu-gèt",
+      "tones": [
+        "mid",
+        "low"
+      ],
+      "meaning": "Phuket",
+      "category": "laender",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-geo-08",
+      "script": "มาจาก",
+      "romanization": "maa jàak",
+      "tones": [
+        "mid",
+        "low"
+      ],
+      "meaning": "kommen aus",
+      "category": "laender",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-geo-09",
+      "script": "อยู่ที่",
+      "romanization": "yùu thîi",
+      "tones": [
+        "low",
+        "falling"
+      ],
+      "meaning": "wohnen in, sich befinden",
+      "category": "laender",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-geo-10",
+      "script": "คนไทย",
+      "romanization": "khon thai",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "Thai",
+      "category": "laender",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-geo-11",
+      "script": "คนเยอรมัน",
+      "romanization": "khon yəə-rá-man",
+      "tones": [
+        "mid",
+        "mid",
+        "high",
+        "mid"
+      ],
+      "meaning": "Deutsche, Deutscher",
+      "category": "laender",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-geo-12",
+      "script": "พาสปอร์ต",
+      "romanization": "phâat-bpɔ̀ɔt",
+      "tones": [
+        "falling",
+        "low"
+      ],
+      "meaning": "Reisepass",
+      "category": "laender",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-01",
+      "script": "ที่รัก",
+      "romanization": "thîi-rák",
+      "tones": [
+        "falling",
+        "high"
+      ],
+      "meaning": "Schatz, Liebling",
+      "category": "liebe",
+      "note": "Liebevolle Anrede unter Paaren.",
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-02",
+      "script": "รักนะ",
+      "romanization": "rák ná",
+      "tones": [
+        "high",
+        "high"
+      ],
+      "meaning": "hab dich lieb",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-03",
+      "script": "ผมรักคุณ",
+      "romanization": "phǒm rák khun",
+      "tones": [
+        "rising",
+        "high",
+        "mid"
+      ],
+      "meaning": "ich liebe dich (Mann spricht)",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-04",
+      "script": "ฉันรักเธอ",
+      "romanization": "chǎn rák thəə",
+      "tones": [
+        "rising",
+        "high",
+        "mid"
+      ],
+      "meaning": "ich liebe dich (Frau spricht)",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-05",
+      "script": "คิดถึงนะ",
+      "romanization": "khít-thʉ̌ng ná",
+      "tones": [
+        "high",
+        "rising",
+        "high"
+      ],
+      "meaning": "ich vermisse dich",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-06",
+      "script": "คิดถึงมาก",
+      "romanization": "khít-thʉ̌ng mâak",
+      "tones": [
+        "high",
+        "rising",
+        "falling"
+      ],
+      "meaning": "ich vermisse dich sehr",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-07",
+      "script": "หอมแก้ม",
+      "romanization": "hɔ̌ɔm gɛ̂ɛm",
+      "tones": [
+        "rising",
+        "falling"
+      ],
+      "meaning": "Wangenkuss",
+      "category": "liebe",
+      "note": "Thai-Wangenkuss: an der Wange schnuppern statt küssen.",
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-08",
+      "script": "กอด",
+      "romanization": "gɔ̀ɔt",
+      "tones": [
+        "low"
+      ],
+      "meaning": "umarmen",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-09",
+      "script": "จูบ",
+      "romanization": "jùup",
+      "tones": [
+        "low"
+      ],
+      "meaning": "küssen",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-10",
+      "script": "จับมือ",
+      "romanization": "jàp mʉʉ",
+      "tones": [
+        "low",
+        "mid"
+      ],
+      "meaning": "Händchen halten",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-11",
+      "script": "แต่งงาน",
+      "romanization": "dtɛ̀ng-ngaan",
+      "tones": [
+        "low",
+        "mid"
+      ],
+      "meaning": "heiraten",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-12",
+      "script": "คู่รัก",
+      "romanization": "khûu-rák",
+      "tones": [
+        "falling",
+        "high"
+      ],
+      "meaning": "Liebespaar",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-13",
+      "script": "หวานใจ",
+      "romanization": "wǎan-jai",
+      "tones": [
+        "rising",
+        "mid"
+      ],
+      "meaning": "Herzblatt",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-14",
+      "script": "น่ารัก",
+      "romanization": "nâa-rák",
+      "tones": [
+        "falling",
+        "high"
+      ],
+      "meaning": "süß, niedlich",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-15",
+      "script": "หล่อ",
+      "romanization": "lɔ̀ɔ",
+      "tones": [
+        "low"
+      ],
+      "meaning": "gutaussehend (Mann)",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-16",
+      "script": "ขอบใจนะ",
+      "romanization": "khɔ̀ɔp-jai ná",
+      "tones": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "meaning": "danke dir (vertraut)",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-17",
+      "script": "ฝันดีนะ",
+      "romanization": "fǎn-dii ná",
+      "tones": [
+        "rising",
+        "mid",
+        "high"
+      ],
+      "meaning": "träum süß",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-18",
+      "script": "ตื่นแล้วเหรอ",
+      "romanization": "dtʉ̀ʉn lɛ́ɛo rə̌ə",
+      "tones": [
+        "low",
+        "high",
+        "rising"
+      ],
+      "meaning": "schon wach?",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-19",
+      "script": "ไปไหนมา",
+      "romanization": "bpai nǎi maa",
+      "tones": [
+        "mid",
+        "rising",
+        "mid"
+      ],
+      "meaning": "wo warst du?",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-20",
+      "script": "กลับบ้าน",
+      "romanization": "glàp bâan",
+      "tones": [
+        "low",
+        "falling"
+      ],
+      "meaning": "nach Hause gehen",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-21",
+      "script": "รอนะ",
+      "romanization": "rɔɔ ná",
+      "tones": [
+        "mid",
+        "high"
+      ],
+      "meaning": "warte auf mich, ja?",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-22",
+      "script": "เดี๋ยวมา",
+      "romanization": "dǐao maa",
+      "tones": [
+        "rising",
+        "mid"
+      ],
+      "meaning": "bin gleich zurück",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-23",
+      "script": "กินข้าวด้วยกัน",
+      "romanization": "gin khâao dûai-gan",
+      "tones": [
+        "mid",
+        "falling",
+        "falling",
+        "mid"
+      ],
+      "meaning": "zusammen essen",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-24",
+      "script": "ดูหนัง",
+      "romanization": "duu-nǎng",
+      "tones": [
+        "mid",
+        "rising"
+      ],
+      "meaning": "einen Film schauen",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-25",
+      "script": "ทำอาหาร",
+      "romanization": "tham-aa-hǎan",
+      "tones": [
+        "mid",
+        "mid",
+        "rising"
+      ],
+      "meaning": "kochen",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-26",
+      "script": "ล้างจาน",
+      "romanization": "láang jaan",
+      "tones": [
+        "high",
+        "mid"
+      ],
+      "meaning": "abwaschen",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-27",
+      "script": "ซักผ้า",
+      "romanization": "sák phâa",
+      "tones": [
+        "high",
+        "falling"
+      ],
+      "meaning": "Wäsche waschen",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-28",
+      "script": "นอน",
+      "romanization": "nɔɔn",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "schlafen",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-29",
+      "script": "ตื่น",
+      "romanization": "dtʉ̀ʉn",
+      "tones": [
+        "low"
+      ],
+      "meaning": "aufwachen",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-30",
+      "script": "อาบน้ำ",
+      "romanization": "àap-náam",
+      "tones": [
+        "low",
+        "high"
+      ],
+      "meaning": "duschen, baden",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-31",
+      "script": "เหงา",
+      "romanization": "ngǎo",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "einsam",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-32",
+      "script": "หึง",
+      "romanization": "hʉ̌ng",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "eifersüchtig",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-33",
+      "script": "งอน",
+      "romanization": "ngɔɔn",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "schmollen",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-34",
+      "script": "ง้อ",
+      "romanization": "ngɔ́ɔ",
+      "tones": [
+        "high"
+      ],
+      "meaning": "sich versöhnen wollen",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-35",
+      "script": "ขอโทษนะ",
+      "romanization": "khɔ̌ɔ-thôot ná",
+      "tones": [
+        "rising",
+        "falling",
+        "high"
+      ],
+      "meaning": "tut mir leid",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-36",
+      "script": "ไม่โกรธแล้ว",
+      "romanization": "mâi gròot lɛ́ɛo",
+      "tones": [
+        "falling",
+        "low",
+        "high"
+      ],
+      "meaning": "ich bin nicht mehr böse",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-37",
+      "script": "เป็นห่วง",
+      "romanization": "bpen-hùang",
+      "tones": [
+        "mid",
+        "low"
+      ],
+      "meaning": "sich Sorgen machen um",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-38",
+      "script": "ดูแล",
+      "romanization": "duu-lɛɛ",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "sich kümmern",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-39",
+      "script": "สัญญา",
+      "romanization": "sǎn-yaa",
+      "tones": [
+        "rising",
+        "mid"
+      ],
+      "meaning": "versprechen",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-40",
+      "script": "ตลอดไป",
+      "romanization": "dtà-lɔ̀ɔt bpai",
+      "tones": [
+        "low",
+        "low",
+        "mid"
+      ],
+      "meaning": "für immer",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-41",
+      "script": "วันเกิด",
+      "romanization": "wan-gə̀ət",
+      "tones": [
+        "mid",
+        "low"
+      ],
+      "meaning": "Geburtstag",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-42",
+      "script": "ของขวัญ",
+      "romanization": "khɔ̌ɔng-khwǎn",
+      "tones": [
+        "rising",
+        "rising"
+      ],
+      "meaning": "Geschenk",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-43",
+      "script": "ครบรอบ",
+      "romanization": "khróp-rɔ̂ɔp",
+      "tones": [
+        "high",
+        "falling"
+      ],
+      "meaning": "Jahrestag",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-44",
+      "script": "เดท",
+      "romanization": "dèet",
+      "tones": [
+        "low"
+      ],
+      "meaning": "Date",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-45",
+      "script": "ใจดี",
+      "romanization": "jai-dii",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "gutherzig, lieb",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-46",
+      "script": "ใจเย็นๆ",
+      "romanization": "jai-yen yen",
+      "tones": [
+        "mid",
+        "mid",
+        "mid"
+      ],
+      "meaning": "immer mit der Ruhe",
+      "category": "liebe",
+      "note": "„Kühles Herz“ – ruhig bleiben ist in Thailand eine Tugend.",
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-47",
+      "script": "สู้ๆ",
+      "romanization": "sûu-sûu",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "meaning": "du schaffst das!",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-48",
+      "script": "เก่งจัง",
+      "romanization": "gèng jang",
+      "tones": [
+        "low",
+        "mid"
+      ],
+      "meaning": "du bist toll",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-49",
+      "script": "อยู่ด้วยกัน",
+      "romanization": "yùu dûai-gan",
+      "tones": [
+        "low",
+        "falling",
+        "mid"
+      ],
+      "meaning": "zusammen sein",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-50",
+      "script": "แฟนผม",
+      "romanization": "fɛɛn phǒm",
+      "tones": [
+        "mid",
+        "rising"
+      ],
+      "meaning": "meine Freundin (Mann spricht)",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-51",
+      "script": "แฟนฉัน",
+      "romanization": "fɛɛn chǎn",
+      "tones": [
+        "mid",
+        "rising"
+      ],
+      "meaning": "mein Freund (Frau spricht)",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-52",
+      "script": "สุขสันต์วันเกิด",
+      "romanization": "sùk-sǎn wan-gə̀ət",
+      "tones": [
+        "low",
+        "rising",
+        "mid",
+        "low"
+      ],
+      "meaning": "alles Gute zum Geburtstag",
+      "category": "liebe",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-liebe-53",
+      "script": "เกรงใจ",
+      "romanization": "greeng-jai",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "rücksichtsvoll sein, sich nicht aufdrängen",
+      "category": "liebe",
+      "note": "Rücksicht, um anderen keine Umstände zu machen – sehr thailändisch.",
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-gefuehle-01",
+      "script": "มีความสุข",
+      "romanization": "mii khwaam-sùk",
+      "tones": [
+        "mid",
+        "mid",
+        "low"
+      ],
+      "meaning": "glücklich",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-gefuehle-02",
+      "script": "เครียด",
+      "romanization": "khrîat",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "gestresst",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-gefuehle-03",
+      "script": "ตื่นเต้น",
+      "romanization": "dtʉ̀ʉn-dtên",
+      "tones": [
+        "low",
+        "falling"
+      ],
+      "meaning": "aufgeregt",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-gefuehle-04",
+      "script": "เขิน",
+      "romanization": "khə̌ən",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "verlegen",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-gefuehle-05",
+      "script": "ประหลาดใจ",
+      "romanization": "bprà-làat-jai",
+      "tones": [
+        "low",
+        "low",
+        "mid"
+      ],
+      "meaning": "überrascht",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-gefuehle-06",
+      "script": "สบายใจ",
+      "romanization": "sà-baai-jai",
+      "tones": [
+        "low",
+        "mid",
+        "mid"
+      ],
+      "meaning": "unbeschwert, wohl",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-gefuehle-07",
+      "script": "ผิดหวัง",
+      "romanization": "phìt-wǎng",
+      "tones": [
+        "low",
+        "rising"
+      ],
+      "meaning": "enttäuscht",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-gefuehle-08",
+      "script": "อิจฉา",
+      "romanization": "ìt-chǎa",
+      "tones": [
+        "low",
+        "rising"
+      ],
+      "meaning": "neidisch",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-gefuehle-09",
+      "script": "อบอุ่น",
+      "romanization": "òp-ùn",
+      "tones": [
+        "low",
+        "low"
+      ],
+      "meaning": "warm, geborgen",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-gefuehle-10",
+      "script": "ห่วง",
+      "romanization": "hùang",
+      "tones": [
+        "low"
+      ],
+      "meaning": "besorgt",
+      "category": "gefuehle",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-familie-01",
+      "script": "ลุง",
+      "romanization": "lung",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Onkel (älter als die Eltern)",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-familie-02",
+      "script": "ป้า",
+      "romanization": "bpâa",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Tante (älter als die Eltern)",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-familie-03",
+      "script": "น้า",
+      "romanization": "náa",
+      "tones": [
+        "high"
+      ],
+      "meaning": "jüngere Tante/Onkel (mütterlich)",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-familie-04",
+      "script": "อา",
+      "romanization": "aa",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "jüngere Tante/Onkel (väterlich)",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-familie-05",
+      "script": "หลาน",
+      "romanization": "lǎan",
+      "tones": [
+        "rising"
+      ],
+      "meaning": "Enkel, Nichte, Neffe",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-familie-06",
+      "script": "พ่อแม่",
+      "romanization": "phɔ̂ɔ-mɛ̂ɛ",
+      "tones": [
+        "falling",
+        "falling"
+      ],
+      "meaning": "Eltern",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-familie-07",
+      "script": "พ่อตา",
+      "romanization": "phɔ̂ɔ-dtaa",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "meaning": "Schwiegervater (Vater der Frau)",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-familie-08",
+      "script": "แม่ยาย",
+      "romanization": "mɛ̂ɛ-yaai",
+      "tones": [
+        "falling",
+        "mid"
+      ],
+      "meaning": "Schwiegermutter (Mutter der Frau)",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-familie-09",
+      "script": "ญาติ",
+      "romanization": "yâat",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Verwandte",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-familie-10",
+      "script": "แต่งงานแล้ว",
+      "romanization": "dtɛ̀ng-ngaan lɛ́ɛo",
+      "tones": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "meaning": "verheiratet",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-familie-11",
+      "script": "โสด",
+      "romanization": "sòot",
+      "tones": [
+        "low"
+      ],
+      "meaning": "single",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-familie-12",
+      "script": "มีลูก",
+      "romanization": "mii lûuk",
+      "tones": [
+        "mid",
+        "falling"
+      ],
+      "meaning": "Kinder haben",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-familie-13",
+      "script": "อายุ",
+      "romanization": "aa-yú",
+      "tones": [
+        "mid",
+        "high"
+      ],
+      "meaning": "Alter",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-familie-14",
+      "script": "พี่น้อง",
+      "romanization": "phîi-nɔ́ɔng",
+      "tones": [
+        "falling",
+        "high"
+      ],
+      "meaning": "Geschwister",
+      "category": "familie",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-reisen-01",
+      "script": "เกาะ",
+      "romanization": "gɔ̀",
+      "tones": [
+        "low"
+      ],
+      "meaning": "Insel",
+      "category": "reisen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-reisen-02",
+      "script": "ดอย",
+      "romanization": "dɔɔi",
+      "tones": [
+        "mid"
+      ],
+      "meaning": "Berg (im Norden)",
+      "category": "reisen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-reisen-03",
+      "script": "ตลาดน้ำ",
+      "romanization": "dtà-làat-náam",
+      "tones": [
+        "low",
+        "low",
+        "high"
+      ],
+      "meaning": "schwimmender Markt",
+      "category": "reisen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-reisen-04",
+      "script": "ตุ๊กตุ๊ก",
+      "romanization": "dtúk-dtúk",
+      "tones": [
+        "high",
+        "high"
+      ],
+      "meaning": "Tuk-Tuk",
+      "category": "reisen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-reisen-05",
+      "script": "สงกรานต์",
+      "romanization": "sǒng-graan",
+      "tones": [
+        "rising",
+        "mid"
+      ],
+      "meaning": "Thai-Neujahr (Wasserfest)",
+      "category": "reisen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-reisen-06",
+      "script": "ลอยกระทง",
+      "romanization": "lɔɔi-grà-thong",
+      "tones": [
+        "mid",
+        "low",
+        "mid"
+      ],
+      "meaning": "Lichterfest",
+      "category": "reisen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-reisen-07",
+      "script": "โคมลอย",
+      "romanization": "khoom-lɔɔi",
+      "tones": [
+        "mid",
+        "mid"
+      ],
+      "meaning": "Himmelslaterne",
+      "category": "reisen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-reisen-08",
+      "script": "พระอาทิตย์ตก",
+      "romanization": "phrá-aa-thít-dtòk",
+      "tones": [
+        "high",
+        "mid",
+        "high",
+        "low"
+      ],
+      "meaning": "Sonnenuntergang",
+      "category": "reisen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-reisen-09",
+      "script": "ว่ายน้ำ",
+      "romanization": "wâai-náam",
+      "tones": [
+        "falling",
+        "high"
+      ],
+      "meaning": "schwimmen",
+      "category": "reisen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-reisen-10",
+      "script": "ดำน้ำ",
+      "romanization": "dam-náam",
+      "tones": [
+        "mid",
+        "high"
+      ],
+      "meaning": "tauchen, schnorcheln",
+      "category": "reisen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-reisen-11",
+      "script": "นวด",
+      "romanization": "nûat",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "Massage, massieren",
+      "category": "reisen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-reisen-12",
+      "script": "ถ่ายรูป",
+      "romanization": "thàai-rûup",
+      "tones": [
+        "low",
+        "falling"
+      ],
+      "meaning": "fotografieren",
+      "category": "reisen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-reisen-13",
+      "script": "สวยจัง",
+      "romanization": "sǔai jang",
+      "tones": [
+        "rising",
+        "mid"
+      ],
+      "meaning": "wie schön!",
+      "category": "reisen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-reisen-14",
+      "script": "รถไฟ",
+      "romanization": "rót-fai",
+      "tones": [
+        "high",
+        "mid"
+      ],
+      "meaning": "Zug",
+      "category": "reisen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    },
+    {
+      "id": "w-reisen-15",
+      "script": "เที่ยว",
+      "romanization": "thîao",
+      "tones": [
+        "falling"
+      ],
+      "meaning": "verreisen, ausgehen",
+      "category": "reisen",
+      "note": null,
+      "audio": null,
+      "reviewed": false
+    }
+  ]
+}

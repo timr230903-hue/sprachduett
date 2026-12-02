@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sprachduett script",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.\\-]*$"
+          },
+          "character": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "consonant",
+              "vowel",
+              "toneMark"
+            ]
+          },
+          "consonantClass": {
+            "enum": [
+              "low",
+              "middle",
+              "high",
+              null
+            ]
+          },
+          "sound": {
+            "type": "string",
+            "minLength": 1
+          },
+          "hint": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "character",
+          "name",
+          "kind",
+          "consonantClass",
+          "sound",
+          "hint"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "characters"
+  ]
+}
