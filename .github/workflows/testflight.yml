@@ -131,9 +131,31 @@ jobs:
             echo "WITH_WIDGET=$WITH_WIDGET"
           } >> "$GITHUB_ENV"
 
-      - name: fastlane beta
+      - name: API-Schlüssel schreiben
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          set -euo pipefail
+          [ -n "${ASC_KEY_P8:-}" ] || { echo "::error::Secret ASC_KEY_P8 fehlt."; exit 1; }
+          mkdir -p ~/private_keys
+          KEY=~/private_keys/AuthKey_${ASC_KEY_ID}.p8
+          # Das Secret kann mit oder ohne PEM-Kopfzeilen/Zeilenumbrüche gespeichert sein.
+          if printf '%s' "$ASC_KEY_P8" | grep -q -- '-----BEGIN'; then
+            printf '%s\n' "$ASC_KEY_P8" > "$KEY"
+          else
+            {
+              echo '-----BEGIN PRIVATE KEY-----'
+              printf '%s' "$ASC_KEY_P8" | tr -d ' \r\n\t' | fold -w 64
+              echo
+              echo '-----END PRIVATE KEY-----'
+            } > "$KEY"
+          fi
+          chmod 600 "$KEY"
+          openssl pkey -in "$KEY" -noout
+          echo "ASC_KEY_PATH=$KEY" >> "$GITHUB_ENV"
+
+      - name: fastlane beta
+        env:
           SIGNING: manual
           BUILD_NUMBER: ${{ inputs.build_number }}
         run: |
@@ -157,4 +179,5 @@ jobs:
         if: always()
         run: |
           if [ -n "${KEYCHAIN:-}" ]; then security delete-keychain "$KEYCHAIN" || true; fi
+          rm -rf ~/private_keys
           rm -rf "$HOME/Library/MobileDevice/Provisioning Profiles" "$HOME/Library/Developer/Xcode/UserData/Provisioning Profiles"
