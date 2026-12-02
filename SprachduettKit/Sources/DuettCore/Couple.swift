@@ -1,0 +1,270 @@
+import DuettContent
+import Foundation
+
+/// Rolle im Paar: A hat eingeladen (Zonen-Besitzer), B wurde eingeladen.
+public typealias CoupleRole = StoryRole
+
+/// Öffentlicher Stand einer Person, wie er im `Member`-Record geteilt wird.
+public struct MemberSnapshot: Codable, Sendable, Hashable, Identifiable {
+    public var id: String { memberID }
+    public var memberID: String
+    public var role: CoupleRole
+    public var displayName: String
+    public var avatar: String
+    public var dailyGoalMinutes: Int
+    public var totalXP: Int
+    public var weekKey: String
+    public var weekXP: Int
+    public var streak: Int
+    public var lastActiveDay: String?
+    public var activeDays: [String]
+    public var lessonsCompleted: Int
+    public var handicapEnabled: Bool
+    public var updatedAt: Date
+
+    public init(memberID: String, role: CoupleRole, displayName: String, avatar: String, dailyGoalMinutes: Int,
+                totalXP: Int = 0, weekKey: String, weekXP: Int = 0, streak: Int = 0, lastActiveDay: String? = nil,
+                activeDays: [String] = [], lessonsCompleted: Int = 0, handicapEnabled: Bool = false,
+                updatedAt: Date = .now) {
+        self.memberID = memberID
+        self.role = role
+        self.displayName = displayName
+        self.avatar = avatar
+        self.dailyGoalMinutes = dailyGoalMinutes
+        self.totalXP = totalXP
+        self.weekKey = weekKey
+        self.weekXP = weekXP
+        self.streak = streak
+        self.lastActiveDay = lastActiveDay
+        self.activeDays = activeDays
+        self.lessonsCompleted = lessonsCompleted
+        self.handicapEnabled = handicapEnabled
+        self.updatedAt = updatedAt
+    }
+
+    public var activeDaySet: Set<DayKey> { Set(activeDays.map(DayKey.init(rawValue:))) }
+
+    public func learned(on day: DayKey) -> Bool { activeDays.contains(day.rawValue) }
+
+    /// Wochen-XP nur, wenn sie zur gefragten Woche gehören.
+    public func xp(inWeek week: WeekKey) -> Int { weekKey == week.rawValue ? weekXP : 0 }
+}
+
+public struct DuelRecord: Codable, Sendable, Hashable, Identifiable {
+    public var id: String { duelID }
+    public var duelID: String
+    public var createdBy: String
+    public var seed: UInt64
+    public var packVersion: String
+    public var lessonIDs: [String]
+    public var createdAt: Date
+
+    public init(duelID: String, createdBy: String, seed: UInt64, packVersion: String, lessonIDs: [String], createdAt: Date) {
+        self.duelID = duelID
+        self.createdBy = createdBy
+        self.seed = seed
+        self.packVersion = packVersion
+        self.lessonIDs = lessonIDs
+        self.createdAt = createdAt
+    }
+}
+
+public struct DuelResultRecord: Codable, Sendable, Hashable, Identifiable {
+    public var id: String { "\(duelID)-\(memberID)" }
+    public var duelID: String
+    public var memberID: String
+    public var correct: Int
+    public var total: Int
+    public var durationMs: Int
+    public var answers: [Int]
+    public var finishedAt: Date
+
+    public init(duelID: String, memberID: String, correct: Int, total: Int, durationMs: Int, answers: [Int], finishedAt: Date) {
+        self.duelID = duelID
+        self.memberID = memberID
+        self.correct = correct
+        self.total = total
+        self.durationMs = durationMs
+        self.answers = answers
+        self.finishedAt = finishedAt
+    }
+}
+
+public struct StoryTurnRecord: Codable, Sendable, Hashable, Identifiable {
+    public var id: String { "\(chapterID)-\(sceneID)" }
+    public var chapterID: String
+    public var sceneID: String
+    public var memberID: String
+    public var choiceID: String?
+    public var completedAt: Date
+
+    public init(chapterID: String, sceneID: String, memberID: String, choiceID: String?, completedAt: Date) {
+        self.chapterID = chapterID
+        self.sceneID = sceneID
+        self.memberID = memberID
+        self.choiceID = choiceID
+        self.completedAt = completedAt
+    }
+}
+
+public struct NudgeRecord: Codable, Sendable, Hashable, Identifiable {
+    public enum Kind: String, Codable, Sendable {
+        case nudge, cheer, duelInvite, storyTurn
+    }
+    public var id: String
+    public var fromMemberID: String
+    public var toMemberID: String
+    public var kind: Kind
+    public var message: String
+    public var createdAt: Date
+
+    public init(id: String, fromMemberID: String, toMemberID: String, kind: Kind, message: String, createdAt: Date) {
+        self.id = id
+        self.fromMemberID = fromMemberID
+        self.toMemberID = toMemberID
+        self.kind = kind
+        self.message = message
+        self.createdAt = createdAt
+    }
+}
+
+/// Alles, was das Paar teilt. Wird aus CloudKit gefüllt und lokal zwischengespeichert.
+public struct CoupleSnapshot: Codable, Sendable, Hashable {
+    public var members: [MemberSnapshot]
+    public var duels: [DuelRecord]
+    public var duelResults: [DuelResultRecord]
+    public var storyTurns: [StoryTurnRecord]
+    public var nudges: [NudgeRecord]
+
+    public init(members: [MemberSnapshot] = [], duels: [DuelRecord] = [], duelResults: [DuelResultRecord] = [],
+                storyTurns: [StoryTurnRecord] = [], nudges: [NudgeRecord] = []) {
+        self.members = members
+        self.duels = duels
+        self.duelResults = duelResults
+        self.storyTurns = storyTurns
+        self.nudges = nudges
+    }
+
+    public static let empty = CoupleSnapshot()
+
+    public func member(_ id: String) -> MemberSnapshot? { members.first { $0.memberID == id } }
+    public func partner(of id: String) -> MemberSnapshot? { members.first { $0.memberID != id } }
+
+    /// Fügt Records ein oder ersetzt sie (gleiche ID). Neuere `updatedAt` gewinnt bei Members.
+    public mutating func upsert(member m: MemberSnapshot) {
+        if let i = members.firstIndex(where: { $0.memberID == m.memberID }) {
+            if members[i].updatedAt <= m.updatedAt { members[i] = m }
+        } else {
+            members.append(m)
+        }
+    }
+
+    public mutating func upsert(duel d: DuelRecord) {
+        duels.removeAll { $0.duelID == d.duelID }
+        duels.append(d)
+        duels.sort { $0.createdAt > $1.createdAt }
+    }
+
+    public mutating func upsert(result r: DuelResultRecord) {
+        duelResults.removeAll { $0.id == r.id }
+        duelResults.append(r)
+    }
+
+    public mutating func upsert(turn t: StoryTurnRecord) {
+        storyTurns.removeAll { $0.id == t.id }
+        storyTurns.append(t)
+        storyTurns.sort { $0.completedAt < $1.completedAt }
+    }
+
+    public mutating func upsert(nudge n: NudgeRecord) {
+        nudges.removeAll { $0.id == n.id }
+        nudges.append(n)
+        nudges.sort { $0.createdAt > $1.createdAt }
+        if nudges.count > 50 { nudges = Array(nudges.prefix(50)) }
+    }
+
+    /// Entfernt einen Record anhand des CloudKit-recordName.
+    public mutating func remove(recordName: String) {
+        members.removeAll { "member-\($0.memberID)" == recordName }
+        duels.removeAll { "duel-\($0.duelID)" == recordName }
+        duelResults.removeAll { "duelresult-\($0.duelID)-\($0.memberID)" == recordName }
+        storyTurns.removeAll { "story-\($0.chapterID)-\($0.sceneID)" == recordName }
+        nudges.removeAll { "nudge-\($0.id)" == recordName }
+    }
+}
+
+// MARK: - Abgeleitete Paar-Werte
+
+public struct CoupleSummary: Sendable, Hashable {
+    public var me: MemberSnapshot
+    public var partner: MemberSnapshot?
+    public var today: DayKey
+    public var week: WeekKey
+
+    public init(me: MemberSnapshot, partner: MemberSnapshot?, today: DayKey, week: WeekKey) {
+        self.me = me
+        self.partner = partner
+        self.today = today
+        self.week = week
+    }
+
+    public var coupleStreak: Int {
+        guard let p = partner else { return 0 }
+        return Streaks.couple(me.activeDaySet, p.activeDaySet, today: today)
+    }
+
+    public var meLearnedToday: Bool { me.learned(on: today) }
+    public var partnerLearnedToday: Bool { partner?.learned(on: today) ?? false }
+
+    public var handicapActive: Bool { me.handicapEnabled || (partner?.handicapEnabled ?? false) }
+
+    public var myAdjustedWeekXP: Int {
+        WeeklyDuel.adjustedXP(weekXP: me.xp(inWeek: week), totalXP: me.totalXP,
+                              partnerTotalXP: partner?.totalXP ?? 0, handicap: handicapActive)
+    }
+
+    public var partnerAdjustedWeekXP: Int {
+        guard let p = partner else { return 0 }
+        return WeeklyDuel.adjustedXP(weekXP: p.xp(inWeek: week), totalXP: p.totalXP,
+                                     partnerTotalXP: me.totalXP, handicap: handicapActive)
+    }
+
+    public var weeklyOutcome: WeeklyDuel.Outcome? {
+        guard let p = partner else { return nil }
+        return WeeklyDuel.outcome(aID: me.memberID, aXP: myAdjustedWeekXP, bID: p.memberID, bXP: partnerAdjustedWeekXP)
+    }
+
+    public var coupleWeekGoal: Int {
+        WeeklyDuel.coupleGoal(dailyMinutesA: me.dailyGoalMinutes, dailyMinutesB: partner?.dailyGoalMinutes ?? me.dailyGoalMinutes)
+    }
+
+    public var coupleWeekXP: Int { me.xp(inWeek: week) + (partner?.xp(inWeek: week) ?? 0) }
+
+    public var coupleGoalReached: Bool { coupleWeekXP >= coupleWeekGoal }
+}
+
+// MARK: - Duell-Auswertung
+
+public enum DuelStatus: Equatable, Sendable {
+    case waitingForMe
+    case waitingForPartner(myScore: Int)
+    case finished(myScore: Int, partnerScore: Int, iWon: Bool?)
+}
+
+public extension CoupleSnapshot {
+    func status(of duel: DuelRecord, me: String) -> DuelStatus {
+        let mine = duelResults.first { $0.duelID == duel.duelID && $0.memberID == me }
+        let theirs = duelResults.first { $0.duelID == duel.duelID && $0.memberID != me }
+        guard let mine else { return .waitingForMe }
+        guard let theirs else { return .waitingForPartner(myScore: mine.correct) }
+        let winner: Bool?
+        if mine.correct != theirs.correct {
+            winner = mine.correct > theirs.correct
+        } else if mine.durationMs != theirs.durationMs {
+            winner = mine.durationMs < theirs.durationMs
+        } else {
+            winner = nil
+        }
+        return .finished(myScore: mine.correct, partnerScore: theirs.correct, iWon: winner)
+    }
+}
