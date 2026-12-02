@@ -101,11 +101,16 @@ final class SpeechRecognizerService {
     }
 
     func requestAuthorization() async -> Bool {
-        let speech: SFSpeechRecognizerAuthorizationStatus = await withCheckedContinuation { cont in
-            SFSpeechRecognizer.requestAuthorization { cont.resume(returning: $0) }
-        }
+        let speech = await Self.requestSpeechAuthorization()
         guard speech == .authorized else { return false }
         return await AVAudioApplication.requestRecordPermission()
+    }
+
+    /// Der Callback kommt auf einer beliebigen Queue – deshalb nicht MainActor-isoliert.
+    private nonisolated static func requestSpeechAuthorization() async -> SFSpeechRecognizerAuthorizationStatus {
+        await withCheckedContinuation { cont in
+            SFSpeechRecognizer.requestAuthorization { cont.resume(returning: $0) }
+        }
     }
 
     func start() async {

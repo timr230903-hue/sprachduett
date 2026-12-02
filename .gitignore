@@ -16,5 +16,3 @@ vendor/bundle/
 *.mobileprovision
 *.ipa
 *.dSYM.zip
-Config/Info.plist
-Config/Widget-Info.plist

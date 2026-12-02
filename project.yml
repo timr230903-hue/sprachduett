@@ -22,18 +22,15 @@ targets:
         product: DuettCore
       - sdk: WidgetKit.framework
       - sdk: SwiftUI.framework
-    info:
-      path: Config/Widget-Info.plist
-      properties:
-        CFBundleDisplayName: Sprachduett
-        CFBundleShortVersionString: $(MARKETING_VERSION)
-        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
-        NSExtension:
-          NSExtensionPointIdentifier: com.apple.widgetkit-extension
-        SprachduettAppGroup: $(SPRACHDUETT_APP_GROUP)
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: de.timroot.sprachduett.widget
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: Config/Widget-Info.plist
+        INFOPLIST_KEY_CFBundleDisplayName: Sprachduett
         CODE_SIGN_ENTITLEMENTS: Config/Widget.entitlements
         SKIP_INSTALL: YES
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+      configs:
+        Release:
+          PROVISIONING_PROFILE_SPECIFIER: $(WIDGET_PROFILE_SPECIFIER)

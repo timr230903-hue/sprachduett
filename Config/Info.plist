@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CKSharingSupported</key>
+	<true/>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+	</array>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchBackground</string>
+	</dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>de.timroot.sprachduett</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>sprachduett</string>
+			</array>
+		</dict>
+	</array>
+	<key>SprachduettCloudKitEnabled</key>
+	<string>$(SPRACHDUETT_CLOUDKIT)</string>
+	<key>SprachduettAppGroup</key>
+	<string>$(SPRACHDUETT_APP_GROUP)</string>
+</dict>
+</plist>

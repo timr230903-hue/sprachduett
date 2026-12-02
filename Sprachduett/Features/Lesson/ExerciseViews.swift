@@ -161,14 +161,17 @@ struct ChoiceExerciseView: View {
                     Text(question.promptText).font(Theme.thai(40)).foregroundStyle(Theme.ink)
                 }
                 if revealed, let tone = question.tone {
-                    ToneContourView(contour: model.pack.toneCatalog?.tones.first { $0.id == tone }?.contour ?? tone.defaultContour,
-                                    tint: tone.tint)
+                    ToneContourView(contour: contour(for: tone), tint: tone.tint)
                         .frame(width: 160, height: 60)
                     Text(tone.germanName).font(.duettCaption).foregroundStyle(tone.tint)
                 }
                 SpeakButton(text: question.speakText ?? "", audio: question.audioID, itemID: question.itemID)
             }
         }
+    }
+
+    private func contour(for tone: Tone) -> [Double] {
+        model.pack.toneCatalog?.tones.first(where: { $0.id == tone })?.contour ?? tone.defaultContour
     }
 
     private func optionButton(_ i: Int, _ option: ChoiceOption) -> some View {
